@@ -1,0 +1,223 @@
+citation_key,field,frozen_v1,blind_label,rule_applied,final_v2,rationale
+Ali_2019_ICEEMDANWave,Family,F1,F1,F-1; F-2-F-5,F1,An explicit decomposition runs outside the predictor and its components feed a separately described downstream learner.
+Ali_2019_ICEEMDANWave,Axis1,component-level,component-level,6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Ali_2019_ICEEMDANWave,Axis2,spectral-phase,trend-seasonal,7.3-7.4; 13.9,trend-seasonal,"ICEEMDAN exposes IMFs and a residual, not complex coefficients or a phase-bearing spectral object; the wave-height application domain does not establish spectral-phase content (trend-seasonal)."
+Ali_2019_ICEEMDANWave,Axis3,component-recombination,component-recombination,8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Ali_2019_ICEEMDANWave,Grade,III,III,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Ali_2019_ICEEMDANWave,Layer,--,L1,10.1-10.5; 12.1,--,"The source contributes only a mechanism, algorithm or application example and satisfies none of L1-L4."
+Huang_2022_MEMDPeakLoad,Family,F1,F1,F-1; F-2-F-5,F1,An explicit decomposition runs outside the predictor and its components feed a separately described downstream learner.
+Huang_2022_MEMDPeakLoad,Axis1,component-level,component-level,6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Huang_2022_MEMDPeakLoad,Axis2,trend-seasonal,trend-seasonal,7.1-7.6,trend-seasonal,"Modes, level, trend or seasonal structure are separated without an explicit phase-bearing spectral object."
+Huang_2022_MEMDPeakLoad,Axis3,component-recombination,UNDECIDABLE,8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Huang_2022_MEMDPeakLoad,Grade,III,UNDECIDABLE,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Huang_2022_MEMDPeakLoad,Layer,--,L2,10.1-10.5; 12.1,--,"The source contributes only a mechanism, algorithm or application example and satisfies none of L1-L4."
+Yang_2019_EMDELMWind,Family,F1,F1,F-1; F-2-F-5,F1,An explicit decomposition runs outside the predictor and its components feed a separately described downstream learner.
+Yang_2019_EMDELMWind,Axis1,component-level,component-level,6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Yang_2019_EMDELMWind,Axis2,trend-seasonal,trend-seasonal,7.1-7.6,trend-seasonal,"Modes, level, trend or seasonal structure are separated without an explicit phase-bearing spectral object."
+Yang_2019_EMDELMWind,Axis3,component-recombination,UNDECIDABLE,8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Yang_2019_EMDELMWind,Grade,III,UNDECIDABLE,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Yang_2019_EMDELMWind,Layer,--,L2,10.1-10.5; 12.1,--,"The source contributes only a mechanism, algorithm or application example and satisfies none of L1-L4."
+Fan_2024_DFDL,Family,F2,F3,F-1; F-2-F-5,F2,The source instantiates a normalisation/restoration mechanism or an explicit identity/no-removal anchor.
+Fan_2024_DFDL,Axis1,frequency-band,frequency-band,6.1-6.6,frequency-band,Explicit spectral bands are the removal or processing units.
+Fan_2024_DFDL,Axis2,spectral-phase,spectral-phase,7.1-7.6,spectral-phase,The source explicitly represents complex spectral coefficients or phase-bearing frequency content.
+Fan_2024_DFDL,Axis3,frequency-band-recomposition,frequency-band-recomposition,8.1-8.7,frequency-band-recomposition,Predicted spectral bands are inverse-transformed and recomposed.
+Fan_2024_DFDL,Grade,III,I,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Fan_2024_DFDL,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Urettini_2024_GASNorm,Family,F2,F2,F-1; F-2-F-5,F2,The source instantiates a normalisation/restoration mechanism or an explicit identity/no-removal anchor.
+Urettini_2024_GASNorm,Axis1,global-instance,global-instance,6.1-6.6,global-instance,One statistic or map is estimated over the whole input instance.
+Urettini_2024_GASNorm,Axis2,position-scale,position-scale,7.1-7.6,position-scale,"The removed object is a location, scale or affine statistic."
+Urettini_2024_GASNorm,Axis3,affine,affine,8.1-8.7,affine,Stored location and scale state are restored through an affine map.
+Urettini_2024_GASNorm,Grade,II,II,9.1-9.4,II,"Restoration is learned, partial or data-dependent but is not a full re-prediction."
+Urettini_2024_GASNorm,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Zhang_2025_MultiPeriodNorm,Family,F2,F2,F-1; F-2-F-5,F2,The source instantiates a normalisation/restoration mechanism or an explicit identity/no-removal anchor.
+Zhang_2025_MultiPeriodNorm,Axis1,local-slice,component-level,6.1-6.6,local-slice,Statistics or maps are estimated on local slices or patches within an instance.
+Zhang_2025_MultiPeriodNorm,Axis2,position-scale,position-scale,7.1-7.6,position-scale,"The removed object is a location, scale or affine statistic."
+Zhang_2025_MultiPeriodNorm,Axis3,affine,distribution-parameter,8.1-8.7,affine,Stored location and scale state are restored through an affine map.
+Zhang_2025_MultiPeriodNorm,Grade,II,II,9.1-9.4,II,"Restoration is learned, partial or data-dependent but is not a full re-prediction."
+Zhang_2025_MultiPeriodNorm,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Kim_2025_TAFAS,Family,F2,F4,F-3 condition 3; 13.6,F2,TAFAS is retained as an identity/no-removal anchor in the adaptation lineage; no target-series structure is removed (F2).
+Kim_2025_TAFAS,Axis1,none,n/a (evidence),6.1-6.6,none,The identity/no-removal coordinate receives none by Rule 6.1.
+Kim_2025_TAFAS,Axis2,none,n/a (evidence),7.1-7.6,none,The identity/no-removal coordinate receives none by Rule 7.1.
+Kim_2025_TAFAS,Axis3,identity,n/a (evidence),8.1-8.7,identity,The identity/no-removal coordinate receives identity by Rule 8.1.
+Kim_2025_TAFAS,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Kim_2025_TAFAS,Layer,L3,L3,10.1-10.5; 12.1,L3,"With/without-adaptation evidence establishes a design-encoded applicability condition, not a removal-versus-identity contrast; therefore L3 rather than L1."
+Hu_2025_AMSD,Family,F3,F3,F-1; F-2-F-5,F3,The decomposition is model-internal or jointly optimised with the prediction objective.
+Hu_2025_AMSD,Axis1,component-level,component-level,6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Hu_2025_AMSD,Axis2,trend-seasonal,trend-seasonal,7.1-7.6,trend-seasonal,"Modes, level, trend or seasonal structure are separated without an explicit phase-bearing spectral object."
+Hu_2025_AMSD,Axis3,component-recombination,component-recombination,8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Hu_2025_AMSD,Grade,III,III,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Hu_2025_AMSD,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+An_2026_FreDN,Family,F3,F3,F-1; F-2-F-5,F3,The decomposition is model-internal or jointly optimised with the prediction objective.
+An_2026_FreDN,Axis1,frequency-band,frequency-band,6.1-6.6,frequency-band,Explicit spectral bands are the removal or processing units.
+An_2026_FreDN,Axis2,spectral-phase,spectral-phase,7.1-7.6,spectral-phase,The source explicitly represents complex spectral coefficients or phase-bearing frequency content.
+An_2026_FreDN,Axis3,frequency-band-recomposition,UNDECIDABLE,8.1-8.7,frequency-band-recomposition,Predicted spectral bands are inverse-transformed and recomposed.
+An_2026_FreDN,Grade,III,UNDECIDABLE,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+An_2026_FreDN,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Kreuzer_2025_UnpackTrend,Family,F3,F4,F-1; F-2-F-5,F3,The decomposition is model-internal or jointly optimised with the prediction objective.
+Kreuzer_2025_UnpackTrend,Axis1,component-level,n/a (evidence),6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Kreuzer_2025_UnpackTrend,Axis2,trend-seasonal,n/a (evidence),7.1-7.6,trend-seasonal,"Modes, level, trend or seasonal structure are separated without an explicit phase-bearing spectral object."
+Kreuzer_2025_UnpackTrend,Axis3,component-recombination,n/a (evidence),8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Kreuzer_2025_UnpackTrend,Grade,III,-,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Kreuzer_2025_UnpackTrend,Layer,L1,L1,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Li_2023_HeatLoadMEMD,Family,F3,UNDECIDABLE,F-2.1-F-2.4; 12.1; 13.4,F1,"MEMD is invoked before the forecasting stage; modal components are reconstructed after separate handling, with no evidence of joint optimisation (F1, not F3)."
+Li_2023_HeatLoadMEMD,Axis1,component-level,UNDECIDABLE,6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Li_2023_HeatLoadMEMD,Axis2,trend-seasonal,UNDECIDABLE,7.1-7.6,trend-seasonal,"Modes, level, trend or seasonal structure are separated without an explicit phase-bearing spectral object."
+Li_2023_HeatLoadMEMD,Axis3,component-recombination,UNDECIDABLE,8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Li_2023_HeatLoadMEMD,Grade,III,UNDECIDABLE,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Li_2023_HeatLoadMEMD,Layer,--,UNDECIDABLE,10.1-10.5; 12.1,--,"The source contributes only a mechanism, algorithm or application example and satisfies none of L1-L4."
+Sulaiman_2022_ResidentialEMD,Family,F3,UNDECIDABLE,F-2.1-F-2.4; 12.1; 13.2,F1,"EMD is an external preprocessing decomposition; separately predicted components enter the forecasting task and no joint optimisation with the learner is reported (F1, not F3)."
+Sulaiman_2022_ResidentialEMD,Axis1,component-level,UNDECIDABLE,6.1-6.6,component-level,Named modes or trend-seasonal components are the removal or consumption units.
+Sulaiman_2022_ResidentialEMD,Axis2,trend-seasonal,UNDECIDABLE,7.1-7.6,trend-seasonal,"Modes, level, trend or seasonal structure are separated without an explicit phase-bearing spectral object."
+Sulaiman_2022_ResidentialEMD,Axis3,component-recombination,UNDECIDABLE,8.1-8.7,component-recombination,"Separately handled components are summed, concatenated or structurally recombined."
+Sulaiman_2022_ResidentialEMD,Grade,III,UNDECIDABLE,9.1-9.4,III,The removed content is re-predicted or structurally recombined.
+Sulaiman_2022_ResidentialEMD,Layer,--,UNDECIDABLE,10.1-10.5; 12.1,--,"The source contributes only a mechanism, algorithm or application example and satisfies none of L1-L4."
+Zeng_2023_TransformersEffective,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Zeng_2023_TransformersEffective,Axis1,global-instance,n/a (evidence),6.1-6.6,global-instance,One statistic or map is estimated over the whole input instance.
+Zeng_2023_TransformersEffective,Axis2,position-scale,n/a (evidence),7.1-7.6,position-scale,"The removed object is a location, scale or affine statistic."
+Zeng_2023_TransformersEffective,Axis3,affine,n/a (evidence),8.1-8.7,affine,Stored location and scale state are restored through an affine map.
+Zeng_2023_TransformersEffective,Grade,I,-,9.1-9.4,I,The restoration map has an exact analytic inverse using stored input state.
+Zeng_2023_TransformersEffective,Layer,L1,L4,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Li_2026_OverStationBus,Family,F4,F2,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Li_2026_OverStationBus,Axis1,global-instance,global-instance,6.1-6.6,global-instance,One statistic or map is estimated over the whole input instance.
+Li_2026_OverStationBus,Axis2,position-scale,position-scale,7.1-7.6,position-scale,"The removed object is a location, scale or affine statistic."
+Li_2026_OverStationBus,Axis3,affine,affine,8.1-8.7,affine,Stored location and scale state are restored through an affine map.
+Li_2026_OverStationBus,Grade,I,II,9.1-9.4,I,The restoration map has an exact analytic inverse using stored input state.
+Li_2026_OverStationBus,Layer,L1,L1,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Walczewski_2024_StationarSolar,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Walczewski_2024_StationarSolar,Axis1,global-instance,n/a (evidence),6.1-6.6,global-instance,One statistic or map is estimated over the whole input instance.
+Walczewski_2024_StationarSolar,Axis2,position-scale,n/a (evidence),7.1-7.6,position-scale,"The removed object is a location, scale or affine statistic."
+Walczewski_2024_StationarSolar,Axis3,affine,n/a (evidence),8.1-8.7,affine,Stored location and scale state are restored through an affine map.
+Walczewski_2024_StationarSolar,Grade,I,-,9.1-9.4,I,The restoration map has an exact analytic inverse using stored input state.
+Walczewski_2024_StationarSolar,Layer,L1,L2,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Yang_2024_EMDLeakage,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Yang_2024_EMDLeakage,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Yang_2024_EMDLeakage,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Yang_2024_EMDLeakage,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Yang_2024_EMDLeakage,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Yang_2024_EMDLeakage,Layer,L1,L1,10.1; 10.5; 13.7,L1,"A leakage-safe decomposition protocol is compared with the ordinary protocol under a common downstream model and metrics, satisfying L1 at source level even when a method row displays ""--""."
+Ryan_2025_StochDetTrend,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Ryan_2025_StochDetTrend,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Ryan_2025_StochDetTrend,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Ryan_2025_StochDetTrend,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Ryan_2025_StochDetTrend,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Ryan_2025_StochDetTrend,Layer,L2,L2,10.1-10.5; 12.1,L2,"The source supplies mechanism, taxonomy or application explanation without a controlled measurement."
+Bayram_2022_DriftToDegradation,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Bayram_2022_DriftToDegradation,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Bayram_2022_DriftToDegradation,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Bayram_2022_DriftToDegradation,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Bayram_2022_DriftToDegradation,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Bayram_2022_DriftToDegradation,Layer,L4,L2,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+Qiu_2024_TFB,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Qiu_2024_TFB,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Qiu_2024_TFB,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Qiu_2024_TFB,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Qiu_2024_TFB,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Qiu_2024_TFB,Layer,L4,L4,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+Zhao_2025_ProactiveAdapt,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Zhao_2025_ProactiveAdapt,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Zhao_2025_ProactiveAdapt,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Zhao_2025_ProactiveAdapt,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Zhao_2025_ProactiveAdapt,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Zhao_2025_ProactiveAdapt,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Li_2026_AffineMapping,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Li_2026_AffineMapping,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Li_2026_AffineMapping,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Li_2026_AffineMapping,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Li_2026_AffineMapping,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Li_2026_AffineMapping,Layer,L1,L1,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Chen_2024_SSMDetrend,Family,F4,F3,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Chen_2024_SSMDetrend,Axis1,n/a (evidence),component-level,6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Chen_2024_SSMDetrend,Axis2,n/a (evidence),trend-seasonal,7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Chen_2024_SSMDetrend,Axis3,n/a (evidence),UNDECIDABLE,8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Chen_2024_SSMDetrend,Grade,-,UNDECIDABLE,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Chen_2024_SSMDetrend,Layer,L1,L1,10.1; 13.8,L1,The controlled detrending comparison supports L1 only for anomaly detection; condition 5 bars transferring that result to forecasting benefit.
+Cabral_2026_FinNonStationarity,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Cabral_2026_FinNonStationarity,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Cabral_2026_FinNonStationarity,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Cabral_2026_FinNonStationarity,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Cabral_2026_FinNonStationarity,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Cabral_2026_FinNonStationarity,Layer,L2,L4,10.1-10.5; 12.1,L2,"The source supplies mechanism, taxonomy or application explanation without a controlled measurement."
+Wu_2026_OODSurvey,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Wu_2026_OODSurvey,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Wu_2026_OODSurvey,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Wu_2026_OODSurvey,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Wu_2026_OODSurvey,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Wu_2026_OODSurvey,Layer,L2,L2,10.1-10.5; 12.1,L2,"The source supplies mechanism, taxonomy or application explanation without a controlled measurement."
+Aizpurua_2022_ProbRUL,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Aizpurua_2022_ProbRUL,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Aizpurua_2022_ProbRUL,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Aizpurua_2022_ProbRUL,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Aizpurua_2022_ProbRUL,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Aizpurua_2022_ProbRUL,Layer,L2,L2,10.1-10.5; 12.1,L2,"The source supplies mechanism, taxonomy or application explanation without a controlled measurement."
+Zhou_2026_StationarityRAG,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Zhou_2026_StationarityRAG,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Zhou_2026_StationarityRAG,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Zhou_2026_StationarityRAG,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Zhou_2026_StationarityRAG,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Zhou_2026_StationarityRAG,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Liu_2021_RegionDriftEnsemble,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Liu_2021_RegionDriftEnsemble,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Liu_2021_RegionDriftEnsemble,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Liu_2021_RegionDriftEnsemble,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Liu_2021_RegionDriftEnsemble,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Liu_2021_RegionDriftEnsemble,Layer,L4,L1,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+SuarezCetrulo_2023_RecurringDriftSurvey,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+SuarezCetrulo_2023_RecurringDriftSurvey,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+SuarezCetrulo_2023_RecurringDriftSurvey,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+SuarezCetrulo_2023_RecurringDriftSurvey,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+SuarezCetrulo_2023_RecurringDriftSurvey,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+SuarezCetrulo_2023_RecurringDriftSurvey,Layer,L4,L2,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+Yuan_2022_DriftAdaptDL,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Yuan_2022_DriftAdaptDL,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Yuan_2022_DriftAdaptDL,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Yuan_2022_DriftAdaptDL,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Yuan_2022_DriftAdaptDL,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Yuan_2022_DriftAdaptDL,Layer,L4,L2,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+Hinder_2024_ConceptDriftPartA,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Hinder_2024_ConceptDriftPartA,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Hinder_2024_ConceptDriftPartA,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Hinder_2024_ConceptDriftPartA,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Hinder_2024_ConceptDriftPartA,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Hinder_2024_ConceptDriftPartA,Layer,L4,L4,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+Mahdi_2024_DriftRoadmap,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Mahdi_2024_DriftRoadmap,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Mahdi_2024_DriftRoadmap,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Mahdi_2024_DriftRoadmap,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Mahdi_2024_DriftRoadmap,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Mahdi_2024_DriftRoadmap,Layer,L4,L2,10.1-10.5; 12.1,L4,"The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology."
+Gul_2026_DiffLSTM,Family,F4,F2,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Gul_2026_DiffLSTM,Axis1,n/a (evidence),global-instance,6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Gul_2026_DiffLSTM,Axis2,n/a (evidence),trend-seasonal,7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Gul_2026_DiffLSTM,Axis3,n/a (evidence),state-recursion,8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Gul_2026_DiffLSTM,Grade,-,III,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Gul_2026_DiffLSTM,Layer,L3,L1,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Ahmed_2026_NormTSFM,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Ahmed_2026_NormTSFM,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Ahmed_2026_NormTSFM,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Ahmed_2026_NormTSFM,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Ahmed_2026_NormTSFM,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Ahmed_2026_NormTSFM,Layer,L1,L1,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Cai_2023_MemDA,Family,F2+F4,F2+F4,F-1; F-2-F-5,F2+F4,The source independently supports a normalisation mechanism and a distinct evidence role.
+Cai_2023_MemDA,Axis1,n/a,n/a,6.1-6.6,n/a,The dual-role row has no single mechanism coordinate.
+Cai_2023_MemDA,Axis2,n/a,n/a,7.1-7.6,n/a,The dual-role row has no single mechanism coordinate.
+Cai_2023_MemDA,Axis3,n/a,n/a,8.1-8.7,n/a,The dual-role row has no single mechanism coordinate.
+Cai_2023_MemDA,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Cai_2023_MemDA,Layer,L1,L1,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."
+Duan_2023_HypernetDistShift,Family,F4,F4,F-1.2; F-3; 11.1; 12.1; 13.5,F4,The central contribution is a hypernetwork adaptation package without a single declared removal-and-restoration coordinate; a learned representation or L1 result does not convert it to F2 or F3 (F4).
+Duan_2023_HypernetDistShift,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Duan_2023_HypernetDistShift,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Duan_2023_HypernetDistShift,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Duan_2023_HypernetDistShift,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Duan_2023_HypernetDistShift,Layer,L1,L1,10.1-10.5; 12.1,L1,"HTSF is compared with corresponding base forecasters on the same forecasting task and reports metrics; this is an L1 direct treatment comparison, while the family remains F4."
+Deng_2023_TTSNorm,Family,F2+F4,F3,F-1; F-2-F-5,F2+F4,The source independently supports a normalisation mechanism and a distinct evidence role.
+Deng_2023_TTSNorm,Axis1,local-slice,component-level,6.1-6.6,local-slice,Statistics or maps are estimated on local slices or patches within an instance.
+Deng_2023_TTSNorm,Axis2,position-scale,position-scale,7.1-7.6,position-scale,"The removed object is a location, scale or affine statistic."
+Deng_2023_TTSNorm,Axis3,affine,UNDECIDABLE,8.1-8.7,affine,Stored location and scale state are restored through an affine map.
+Deng_2023_TTSNorm,Grade,II,UNDECIDABLE,9.1-9.4,II,"Restoration is learned, partial or data-dependent but is not a full re-prediction."
+Deng_2023_TTSNorm,Layer,L3,L2,10.1-10.5; 12.1,L3,The design encodes an applicability condition but does not supply the direct treatment contrast required by L1.
+Malla_2026_StationarityTransformEval,Family,F4,F4,F-1; F-2-F-5,F4,"The central contribution is evidence, evaluation or auxiliary adaptation without a single established contract coordinate."
+Malla_2026_StationarityTransformEval,Axis1,n/a (evidence),n/a (evidence),6.1-6.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Malla_2026_StationarityTransformEval,Axis2,n/a (evidence),n/a (evidence),7.1-7.6,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Malla_2026_StationarityTransformEval,Axis3,n/a (evidence),n/a (evidence),8.1-8.7,n/a (evidence),The F4 evidence role has no single mechanism coordinate; the three-axis evidence marker applies together.
+Malla_2026_StationarityTransformEval,Grade,-,-,9.1-9.4,-,No restoration grade applies because the row has no applicable restoration coordinate.
+Malla_2026_StationarityTransformEval,Layer,L1,L1,10.1-10.5; 12.1,L1,"The six-slot L1 gate is complete: evaluated task, treatment, comparator, metric, reported result and source location."

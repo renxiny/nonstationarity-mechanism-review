@@ -1,0 +1,26 @@
+source_file,source_line,citation_key,historical_pattern,mechanism_note,conflict_status,author_confirmation
+data/r21fix8_pre/manuscript_body.tex,245,Guo_2022_CEEMDANTCN,P2,Feature-extractor example in the historical prose,conflict_with_consolidated_row,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,266,Guo_2022_CEEMDANTCN,P2 / P3,Grouped historical row gives two patterns,conflict_with_single_pattern,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,270,Guo_2022_CEEMDANTCN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+draft/ch03_decomposition.md,34,Guo_2022_CEEMDANTCN,P2,Feature-extractor table,conflict_with_dual_pattern,pending_member_level_reconstruction
+draft/ch03_decomposition.md,52,Guo_2022_CEEMDANTCN,P2 / P3,Expanded historical table gives two patterns,conflict_with_single_pattern,pending_member_level_reconstruction
+draft/ch03_decomposition.md,56,Guo_2022_CEEMDANTCN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,23,Guo_2022_CEEMDANTCN,P2 / P3,Script text carries the same dual pattern,conflict_with_single_pattern,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,27,Guo_2022_CEEMDANTCN,P1--P5,Script text carries the consolidated row,not_member_level_resolved,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,245,Fang_2020_EEMDAgri,P3,Hybrid statistical--learned example,conflict_with_consolidated_row,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,265,Fang_2020_EEMDAgri,P3,Expanded historical table,conflict_with_consolidated_row,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,270,Fang_2020_EEMDAgri,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+draft/ch03_decomposition.md,35,Fang_2020_EEMDAgri,P3,Structural-prior table,conflict_with_consolidated_row,pending_member_level_reconstruction
+draft/ch03_decomposition.md,56,Fang_2020_EEMDAgri,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,22,Fang_2020_EEMDAgri,P3,Script text carries the single pattern,conflict_with_consolidated_row,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,27,Fang_2020_EEMDAgri,P1--P5,Script text carries the consolidated row,not_member_level_resolved,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,266,Ali_2020_CEEMDANRain,P2 / P3,Grouped historical row gives two patterns,conflict_with_single_pattern,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,270,Ali_2020_CEEMDANRain,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+draft/ch03_decomposition.md,35,Ali_2020_CEEMDANRain,P3,Structural-prior table,conflict_with_dual_pattern,pending_member_level_reconstruction
+draft/ch03_decomposition.md,56,Ali_2020_CEEMDANRain,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,23,Ali_2020_CEEMDANRain,P2 / P3,Script text carries the same dual pattern,conflict_with_single_pattern,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,27,Ali_2020_CEEMDANRain,P1--P5,Script text carries the consolidated row,not_member_level_resolved,pending_member_level_reconstruction
+draft/ch03_decomposition.md,33,Li_2023_ParkingICEEMDAN,P1,Pattern P1 table,conflict_with_consolidated_row,pending_member_level_reconstruction
+draft/ch03_decomposition.md,56,Li_2023_ParkingICEEMDAN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+scripts/s4_ch03c.mjs,27,Li_2023_ParkingICEEMDAN,P1--P5,Script text carries the consolidated row,not_member_level_resolved,pending_member_level_reconstruction
+data/r21fix8_pre/manuscript_body.tex,270,Li_2023_ParkingICEEMDAN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
