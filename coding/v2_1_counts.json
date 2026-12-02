@@ -1,0 +1,73 @@
+{
+  "version": "2.1",
+  "freeze_date": "2026-11-30",
+  "rows": 97,
+  "source_version": "2.0",
+  "source_file": "frozen_assignment_v2.csv",
+  "source_sha256": "B9B6026D25CECC993BD01F2A1DA6E222AA91D7CDC73D82EDAF38A7499F05EAE3",
+  "output_file": "frozen_assignment_v2_1.csv",
+  "output_sha256": "EA055D8AABCE01AD0764E38023CF5EF2EA64E2222EE6A81AA9B5C540B29020C9",
+  "changes": [
+    "Removed Malla_2026_StationarityTransformEval",
+    "Changed Chen_2024_SSMDetrend.layer_v2 from L1 to L2",
+    "Renumbered row_index from 1 to 97",
+    "Set version to 2.1 and freeze_date to 2026-11-30"
+  ],
+  "family": {
+    "F1": 24,
+    "F2": 23,
+    "F3": 23,
+    "F4": 22,
+    "F2+F4": 2,
+    "F5 (out-of-family)": 3
+  },
+  "mechanism_composition": {
+    "mechanism_application": 72,
+    "evidence_auxiliary": 22,
+    "alignment": 3
+  },
+  "axis1": {
+    "component-level": 44,
+    "frequency-band": 7,
+    "global-instance": 15,
+    "local-slice": 7,
+    "n/a": 1,
+    "n/a (evidence)": 19,
+    "n/a (out-of-family)": 3,
+    "none": 1
+  },
+  "axis2": {
+    "alignment (out-of-family)": 3,
+    "n/a": 1,
+    "n/a (evidence)": 19,
+    "none": 1,
+    "position-scale": 22,
+    "spectral-phase": 7,
+    "trend-seasonal": 44
+  },
+  "axis3": {
+    "affine": 13,
+    "component-recombination": 44,
+    "distribution-parameter": 2,
+    "frequency-band-recomposition": 7,
+    "identity": 1,
+    "n/a": 1,
+    "n/a (evidence)": 19,
+    "n/a (out-of-family)": 3,
+    "state-recursion": 7
+  },
+  "grade": {
+    "-": 24,
+    "I": 8,
+    "II": 7,
+    "III": 58
+  },
+  "layer": {
+    "--": 66,
+    "L1": 9,
+    "L2": 5,
+    "L3": 10,
+    "L4": 7
+  },
+  "mechanism_coordinates": 74
+}

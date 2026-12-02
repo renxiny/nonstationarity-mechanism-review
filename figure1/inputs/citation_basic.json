@@ -1,0 +1,32 @@
+{
+ "deep_anchors": [
+  "NTT",
+  "SAN",
+  "FAN",
+  "DishTS"
+ ],
+ "signal_anchors": [
+  "EMD",
+  "VMD",
+  "CEEMDAN"
+ ],
+ "N_deep": 1803,
+ "N_signal": 32452,
+ "X": 43,
+ "universe": 34212,
+ "snapshot": "2026-11-19",
+ "per_pair": {
+  "NTT|EMD": 23,
+  "NTT|VMD": 21,
+  "NTT|CEEMDAN": 4,
+  "SAN|EMD": 6,
+  "SAN|VMD": 2,
+  "SAN|CEEMDAN": 0,
+  "FAN|EMD": 2,
+  "FAN|VMD": 1,
+  "FAN|CEEMDAN": 0,
+  "DishTS|EMD": 4,
+  "DishTS|VMD": 3,
+  "DishTS|CEEMDAN": 0
+ }
+}

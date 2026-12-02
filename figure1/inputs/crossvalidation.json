@@ -1,0 +1,1059 @@
+{
+ "snapshot": "2026-11-19",
+ "n_pos": 43,
+ "n_neg": 43,
+ "TP": 33,
+ "FN": 10,
+ "FP": 1,
+ "TN": 35,
+ "adjudicable": 71,
+ "unadjudicable": 15,
+ "rows": [
+  {
+   "label": "POS",
+   "id": "W4388854590",
+   "doi": "10.1109/tkde.2023.3335240",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 70
+  },
+  {
+   "label": "POS",
+   "id": "W4399695543",
+   "doi": "10.1145/3637528.3671928",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 50
+  },
+  {
+   "label": "POS",
+   "id": "W4401024693",
+   "doi": "10.24963/ijcai.2024/436",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "POS",
+   "id": "W4399558006",
+   "doi": "10.1016/j.knosys.2024.112037",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 83
+  },
+  {
+   "label": "POS",
+   "id": "W4403210859",
+   "doi": "10.1109/tgrs.2024.3476285",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 46
+  },
+  {
+   "label": "POS",
+   "id": "W4398765799",
+   "doi": "10.1016/j.knosys.2024.111986",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 50
+  },
+  {
+   "label": "POS",
+   "id": "W4390891965",
+   "doi": "10.1016/j.oceaneng.2024.116694",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 40
+  },
+  {
+   "label": "POS",
+   "id": "W4399800760",
+   "doi": "10.1016/j.compeleceng.2024.109393",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 89
+  },
+  {
+   "label": "POS",
+   "id": "W4405107098",
+   "doi": "10.3390/electronics13234829",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 38
+  },
+  {
+   "label": "POS",
+   "id": "W4404562952",
+   "doi": "10.1109/tfuzz.2024.3502775",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 68
+  },
+  {
+   "label": "POS",
+   "id": "W4403212126",
+   "doi": "10.1109/eei63073.2024.10696804",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 29
+  },
+  {
+   "label": "POS",
+   "id": "W4403160631",
+   "doi": "10.48550/arxiv.2408.16122",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "POS",
+   "id": "W4404261791",
+   "doi": "10.48550/arxiv.2410.17159",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "POS",
+   "id": "W4402712305",
+   "doi": "10.48550/arxiv.2408.16707",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "POS",
+   "id": "W4391850371",
+   "doi": "10.1016/j.cnsns.2024.107917",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 65
+  },
+  {
+   "label": "POS",
+   "id": "W4409695029",
+   "doi": "10.1007/s10462-025-11223-9",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT",
+    "SAN",
+    "DishTS"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 312
+  },
+  {
+   "label": "POS",
+   "id": "W4412525554",
+   "doi": "10.1007/s10618-025-01120-8",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 42
+  },
+  {
+   "label": "POS",
+   "id": "W4410239416",
+   "doi": "10.1016/j.energy.2025.136457",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD",
+    "CEEMDAN"
+   ],
+   "n_refs": 59
+  },
+  {
+   "label": "POS",
+   "id": "W4416016611",
+   "doi": "10.1145/3746252.3761045",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 61
+  },
+  {
+   "label": "POS",
+   "id": "W4407411443",
+   "doi": "10.1016/j.epsr.2025.111479",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 44
+  },
+  {
+   "label": "POS",
+   "id": "W4415019970",
+   "doi": "10.1016/j.neunet.2025.108188",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 79
+  },
+  {
+   "label": "POS",
+   "id": "W4408934895",
+   "doi": "10.1109/tim.2025.3550624",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 37
+  },
+  {
+   "label": "POS",
+   "id": "W4411599127",
+   "doi": "10.1007/s13042-025-02704-y",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD",
+    "CEEMDAN"
+   ],
+   "n_refs": 39
+  },
+  {
+   "label": "POS",
+   "id": "W4417311684",
+   "doi": "10.1007/s41060-025-00897-7",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 37
+  },
+  {
+   "label": "POS",
+   "id": "W4409325933",
+   "doi": "10.1109/tkde.2026.3736707",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT",
+    "SAN",
+    "DishTS"
+   ],
+   "hit_signal": [],
+   "n_refs": 222
+  },
+  {
+   "label": "POS",
+   "id": "W7126408311",
+   "doi": "10.1016/j.est.2026.120733",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 66
+  },
+  {
+   "label": "POS",
+   "id": "W7162256776",
+   "doi": "10.3390/jrfm19060377",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 42
+  },
+  {
+   "label": "POS",
+   "id": "W7133917761",
+   "doi": "10.3390/app16052512",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 34
+  },
+  {
+   "label": "POS",
+   "id": "W7166097995",
+   "doi": "10.1016/j.oceaneng.2026.126744",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 61
+  },
+  {
+   "label": "POS",
+   "id": "W7161727531",
+   "doi": "10.48550/arxiv.2605.16793",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "POS",
+   "id": "W7160260650",
+   "doi": "10.7717/peerj-cs.3812",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 43
+  },
+  {
+   "label": "POS",
+   "id": "W7163908281",
+   "doi": "10.1109/tkde.2026.3701273",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT",
+    "FAN"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 65
+  },
+  {
+   "label": "POS",
+   "id": "W7203797374",
+   "doi": "10.3390/sym18081398",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 52
+  },
+  {
+   "label": "POS",
+   "id": "W7204539315",
+   "doi": "10.1016/j.egyai.2026.100883",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [
+    "VMD",
+    "CEEMDAN"
+   ],
+   "n_refs": 35
+  },
+  {
+   "label": "POS",
+   "id": "W7214063067",
+   "doi": "10.21203/rs.3.rs-10860609/v1",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "POS",
+   "id": "W7221018732",
+   "doi": "10.48550/arxiv.2610.07430",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "POS",
+   "id": "W7221041263",
+   "doi": "10.2139/ssrn.7583826",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 58
+  },
+  {
+   "label": "POS",
+   "id": "W7222847807",
+   "doi": "10.2139/ssrn.7624658",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "POS",
+   "id": "W7131385239",
+   "doi": "10.1109/tim.2026.3667307",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "SAN"
+   ],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 39
+  },
+  {
+   "label": "POS",
+   "id": "W7224101589",
+   "doi": "10.15244/pjoes/220417",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "SAN"
+   ],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 56
+  },
+  {
+   "label": "POS",
+   "id": "W7155039022",
+   "doi": "10.1109/icassp55912.2026.11463356",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "FAN"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 22
+  },
+  {
+   "label": "POS",
+   "id": "W4414997100",
+   "doi": "10.1016/j.ecmx.2025.101315",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "DishTS"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 45
+  },
+  {
+   "label": "POS",
+   "id": "W7161155786",
+   "doi": "10.1016/j.ghm.2026.05.002",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "DishTS"
+   ],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 47
+  },
+  {
+   "label": "NEG",
+   "id": "W3215379342",
+   "doi": "10.1007/s10479-021-04392-7",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 60
+  },
+  {
+   "label": "NEG",
+   "id": "W3194574587",
+   "doi": "10.1088/1361-6501/ac1edf",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 40
+  },
+  {
+   "label": "NEG",
+   "id": "W4407899994",
+   "doi": "10.1109/lgrs.2025.3544658",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 19
+  },
+  {
+   "label": "NEG",
+   "id": "W4221114729",
+   "doi": "10.1002/stc.2966",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD",
+    "CEEMDAN"
+   ],
+   "n_refs": 51
+  },
+  {
+   "label": "NEG",
+   "id": "W7116172228",
+   "doi": "10.70413/zdit-v04-i41-s90545",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "NEG",
+   "id": "W2901798948",
+   "doi": "10.1016/j.bbe.2018.11.001",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 41
+  },
+  {
+   "label": "NEG",
+   "id": "W4378695731",
+   "doi": "10.1016/b978-0-323-88652-9.00001-7",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 10
+  },
+  {
+   "label": "NEG",
+   "id": "W2257352980",
+   "doi": "10.1515/acgeo-2015-0052",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 18
+  },
+  {
+   "label": "NEG",
+   "id": "W4398786060",
+   "doi": "10.1109/acpee60788.2024.10532634",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD",
+    "CEEMDAN"
+   ],
+   "n_refs": 10
+  },
+  {
+   "label": "NEG",
+   "id": "W7170077012",
+   "doi": "10.1109/icesep70386.2026.11607974",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 12
+  },
+  {
+   "label": "NEG",
+   "id": "W4385496092",
+   "doi": "10.1007/s12206-023-0709-x",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 27
+  },
+  {
+   "label": "NEG",
+   "id": "W2165349155",
+   "doi": "10.1016/j.soildyn.2006.11.007",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 32
+  },
+  {
+   "label": "NEG",
+   "id": "W2562639619",
+   "doi": "10.1080/14498596.2016.1266972",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 44
+  },
+  {
+   "label": "NEG",
+   "id": "W4389284049",
+   "doi": "10.1016/j.oceaneng.2023.116275",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 43
+  },
+  {
+   "label": "NEG",
+   "id": "W4411179054",
+   "doi": "10.3390/s25123639",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD",
+    "VMD"
+   ],
+   "n_refs": 41
+  },
+  {
+   "label": "NEG",
+   "id": "W3096179404",
+   "doi": "10.1051/matecconf/202032703003",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 6
+  },
+  {
+   "label": "NEG",
+   "id": "W2993502289",
+   "doi": "10.1109/access.2019.2957602",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 52
+  },
+  {
+   "label": "NEG",
+   "id": "W4396976818",
+   "doi": "10.3390/en17102395",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "VMD"
+   ],
+   "n_refs": 44
+  },
+  {
+   "label": "NEG",
+   "id": "W2111507608",
+   "doi": "10.1109/iti.2009.5196088",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD"
+   ],
+   "n_refs": 29
+  },
+  {
+   "label": "NEG",
+   "id": "W2754129725",
+   "doi": "10.1016/j.asoc.2017.09.001",
+   "adjudicable": true,
+   "verdict": "signal_only",
+   "hit_deep": [],
+   "hit_signal": [
+    "EMD",
+    "CEEMDAN"
+   ],
+   "n_refs": 65
+  },
+  {
+   "label": "NEG",
+   "id": "W7167634104",
+   "doi": "10.1016/j.asoc.2026.115896",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 57
+  },
+  {
+   "label": "NEG",
+   "id": "W4399360251",
+   "doi": "10.1016/j.eswa.2024.124286",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 53
+  },
+  {
+   "label": "NEG",
+   "id": "W7214082371",
+   "doi": "10.1016/j.neucom.2026.135223",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 58
+  },
+  {
+   "label": "NEG",
+   "id": "W7213433488",
+   "doi": "10.24963/ijcai.2026/833",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "NEG",
+   "id": "W4414360587",
+   "doi": "10.24963/ijcai.2025/401",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "NEG",
+   "id": "W4392222741",
+   "doi": "10.1145/3637528.3671855",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "SAN"
+   ],
+   "hit_signal": [],
+   "n_refs": 54
+  },
+  {
+   "label": "NEG",
+   "id": "W4412564327",
+   "doi": "10.1016/j.comnet.2025.111557",
+   "adjudicable": true,
+   "verdict": "neither",
+   "hit_deep": [],
+   "hit_signal": [],
+   "n_refs": 36
+  },
+  {
+   "label": "NEG",
+   "id": "W4387561305",
+   "doi": "10.48550/arxiv.2310.06625",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "NEG",
+   "id": "W7167467916",
+   "doi": "10.1109/cscwd68734.2026.11582642",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 21
+  },
+  {
+   "label": "NEG",
+   "id": "W7162329411",
+   "doi": "10.1109/jiot.2026.3696402",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 36
+  },
+  {
+   "label": "NEG",
+   "id": "W7172433537",
+   "doi": "10.48550/arxiv.2608.01857",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "NEG",
+   "id": "W4415594481",
+   "doi": "10.1109/tim.2025.3625243",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 29
+  },
+  {
+   "label": "NEG",
+   "id": "W4416251467",
+   "doi": "10.1109/ijcnn64981.2025.11227951",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 29
+  },
+  {
+   "label": "NEG",
+   "id": "W4392873187",
+   "doi": "10.32604/cmc.2024.048008",
+   "adjudicable": true,
+   "verdict": "both",
+   "hit_deep": [
+    "DishTS"
+   ],
+   "hit_signal": [
+    "CEEMDAN"
+   ],
+   "n_refs": 42
+  },
+  {
+   "label": "NEG",
+   "id": "W7159975047",
+   "doi": "10.1109/tvt.2026.3688587",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 44
+  },
+  {
+   "label": "NEG",
+   "id": "W7151488360",
+   "doi": "10.1007/978-3-032-21168-2_24",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 49
+  },
+  {
+   "label": "NEG",
+   "id": "W4416390113",
+   "doi": "10.1038/s41598-025-24559-7",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 61
+  },
+  {
+   "label": "NEG",
+   "id": "W7135156081",
+   "doi": "10.48550/arxiv.2405.11124",
+   "adjudicable": false,
+   "reason": "Crossref record not retrievable"
+  },
+  {
+   "label": "NEG",
+   "id": "W7133202060",
+   "doi": "10.52202/075280-3118",
+   "adjudicable": false,
+   "reason": "Crossref record carries no reference list"
+  },
+  {
+   "label": "NEG",
+   "id": "W7117374787",
+   "doi": "10.1016/j.knosys.2025.115233",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 84
+  },
+  {
+   "label": "NEG",
+   "id": "W4416410438",
+   "doi": "10.1016/j.knosys.2025.114904",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT",
+    "DishTS"
+   ],
+   "hit_signal": [],
+   "n_refs": 76
+  },
+  {
+   "label": "NEG",
+   "id": "W7152959973",
+   "doi": "10.3390/en19081855",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 46
+  },
+  {
+   "label": "NEG",
+   "id": "W4400228460",
+   "doi": "10.1109/tai.2024.3421175",
+   "adjudicable": true,
+   "verdict": "deep_only",
+   "hit_deep": [
+    "NTT"
+   ],
+   "hit_signal": [],
+   "n_refs": 51
+  }
+ ]
+}

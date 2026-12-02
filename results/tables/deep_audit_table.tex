@@ -1,0 +1,39 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}llllllp{0.20\linewidth}@{}}
+\caption{The 23 cells with a non-finite round-trip audit error but finite forecasts and finite MASE/sMAPE. They remain successful under the primary definition. One additional audit anomaly is already listed among the five failed cells, so the audit total is 24 rather than 23.}\label{tab:deep-audit}\\\toprule
+DGP & Transform & Model & $h$ & Rep. & Status & Audit condition \\
+\midrule
+\endfirsthead
+\toprule
+DGP & Transform & Model & $h$ & Rep. & Status & Audit condition \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & boxcox & GRU & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & log & GRU & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & log & MLP & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & log+difference & GRU & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & log+difference & MLP & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & log+seasonal\_\hspace{0pt}difference & GRU & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & log+seasonal\_\hspace{0pt}difference & MLP & 24 & 20 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & boxcox & GRU & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & boxcox & GRU & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & boxcox & MLP & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & boxcox & MLP & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log & GRU & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log & GRU & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log & MLP & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log & MLP & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+difference & GRU & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+difference & GRU & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+difference & MLP & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+difference & MLP & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+seasonal\_\hspace{0pt}difference & GRU & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+seasonal\_\hspace{0pt}difference & GRU & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+seasonal\_\hspace{0pt}difference & MLP & 12 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+stationary\_\hspace{0pt}ar2 & log+seasonal\_\hspace{0pt}difference & MLP & 24 & 18 & ok & nonfinite\_\hspace{0pt}roundtrip\_\hspace{0pt}audit \\
+\end{longtable}
+\endgroup

@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="452.748703pt" height="195.246pt" viewBox="0 0 452.748703 195.246" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-27T17:48:41.919173</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 195.246 
+L 452.748703 195.246 
+L 452.748703 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 58.196622 82.373377 
+C 112.599556 82.373377 133.324483 73.143075 187.727418 73.143075 
+L 187.727418 58.279765 
+C 133.324483 58.279765 112.599556 63.676336 58.196622 63.676336 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #c1121f; opacity: 0.27"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 58.196622 132.692836 
+C 112.599556 132.692836 133.324483 58.279765 187.727418 58.279765 
+L 187.727418 43.823395 
+C 133.324483 43.823395 112.599556 112.134495 58.196622 112.134495 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #c1121f; opacity: 0.27"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 58.196622 63.676336 
+C 112.599556 63.676336 133.324483 178.11432 187.727418 178.11432 
+L 187.727418 161.352592 
+C 133.324483 161.352592 112.599556 52.228209 58.196622 52.228209 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #6d597a; opacity: 0.27"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 58.196622 178.11432 
+C 112.599556 178.11432 133.324483 43.823395 187.727418 43.823395 
+L 187.727418 36.29628 
+C 133.324483 36.29628 112.599556 141.316906 58.196622 141.316906 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #c1121f; opacity: 0.27"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 58.196622 52.228209 
+C 112.599556 52.228209 133.324483 109.82661 187.727418 109.82661 
+L 187.727418 94.751843 
+C 133.324483 94.751843 112.599556 42.759607 58.196622 42.759607 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #e76f51; opacity: 0.27"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 58.196622 112.134495 
+C 112.599556 112.134495 133.324483 94.751843 187.727418 94.751843 
+L 187.727418 81.767145 
+C 133.324483 81.767145 112.599556 102.914334 58.196622 102.914334 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #e76f51; opacity: 0.27"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 58.196622 42.759607 
+C 112.599556 42.759607 133.324483 143.265269 187.727418 143.265269 
+L 187.727418 128.050274 
+C 133.324483 128.050274 112.599556 36.29628 58.196622 36.29628 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #8e7dbe; opacity: 0.27"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 58.196622 102.914334 
+C 112.599556 102.914334 133.324483 161.352592 187.727418 161.352592 
+L 187.727418 151.889339 
+C 133.324483 151.889339 112.599556 95.607528 58.196622 95.607528 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #6d597a; opacity: 0.27"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 58.196622 95.607528 
+C 112.599556 95.607528 133.324483 128.050274 187.727418 128.050274 
+L 187.727418 118.45068 
+C 133.324483 118.45068 112.599556 90.997447 58.196622 90.997447 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #8e7dbe; opacity: 0.27"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 46.421095 82.373377 
+L 58.196622 82.373377 
+L 58.196622 36.29628 
+L 46.421095 36.29628 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #2a9d8f"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 46.421095 132.692836 
+L 58.196622 132.692836 
+L 58.196622 90.997447 
+L 46.421095 90.997447 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #2a9d8f"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 46.421095 178.11432 
+L 58.196622 178.11432 
+L 58.196622 141.316906 
+L 46.421095 141.316906 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #2a9d8f"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 187.727418 73.143075 
+L 199.502944 73.143075 
+L 199.502944 36.29628 
+L 187.727418 36.29628 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #c1121f"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 187.727418 109.82661 
+L 199.502944 109.82661 
+L 199.502944 81.767145 
+L 187.727418 81.767145 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #e76f51"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 187.727418 143.265269 
+L 199.502944 143.265269 
+L 199.502944 118.45068 
+L 187.727418 118.45068 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #8e7dbe"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 187.727418 178.11432 
+L 199.502944 178.11432 
+L 199.502944 151.889339 
+L 187.727418 151.889339 
+z
+" clip-path="url(#pcd3204f3c5)" style="fill: #6d597a"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #2a9d8f" x="46.421095" y="15.392621" transform="rotate(-0 46.421095 15.392621)">Signal side</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Serif', serif; text-anchor: end; fill: #c1121f" x="199.502944" y="15.392621" transform="rotate(-0 199.502944 15.392621)">Deep side</text>
+   </g>
+   <g id="text_3">
+    <text style="font-style: italic; font-size: 7px; font-family: 'DejaVu Serif', serif; text-anchor: middle; fill: #555555" x="146.513074" y="189.847899" transform="rotate(-0 146.513074 189.847899)">Ribbon width follows the recorded pairwise cross-citations</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(24.683344 58.14736)">EMD</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(17.701906 65.461797)">25,024</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(24.741156 110.657673)">VMD</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(22.410156 117.97211)">9,552</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(1.8 158.524097)">CEEMDAN</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(22.410156 165.842582)">3,255</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 53.479599)">NTT</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 60.846646)">1,521</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 94.67069)">Dish-TS</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 102.375362)">265</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 129.617897)">FAN</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 137.436459)">139</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 163.810314)">SAN</text>
+    <text style="font-size: 7.4px; font-family: 'DejaVu Serif', serif; fill: #264653" transform="translate(202.329071 171.580314)">184</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="line2d_1">
+    <path d="M 274.757953 102.41415 
+L 413.463545 102.41415 
+" clip-path="url(#p6cc453d3ed)" style="fill: none; stroke: #bbbbbb; stroke-width: 0.6; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 7.9px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #264653" x="274.757953" y="15.468606" transform="rotate(-0 274.757953 15.468606)">Cross-lineage counts</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 7.8px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #264653" x="274.757953" y="41.264831" transform="rotate(-0 274.757953 41.264831)">43 papers cite both lineages</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.3px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #264653" x="274.757953" y="61.965969" transform="rotate(-0 274.757953 61.965969)">20 of the 43 are in Computer Science</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7.1px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #264653" x="274.757953" y="79.062141" transform="rotate(-0 274.757953 79.062141)">20 / 1,111 = 1.80%  (deep pool)</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7.1px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #264653" x="274.757953" y="94.393821" transform="rotate(-0 274.757953 94.393821)">20 / 3,740 = 0.53%  (signal pool)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #555555" x="274.757953" y="119.383785" transform="rotate(-0 274.757953 119.383785)">All values are descriptive counts or proportions.</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 7.2px; font-family: 'DejaVu Serif', serif; text-anchor: start; fill: #555555" x="274.757953" y="134.715465" transform="rotate(-0 274.757953 134.715465)">No hypothesis test is reported.</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 7px; font-family: 'DejaVu Serif', serif; fill: #555555" transform="translate(274.757953 171.712032)">OpenAlex snapshot 2026-11-19</text>
+    <text style="font-size: 7px; font-family: 'DejaVu Serif', serif; fill: #555555" transform="translate(274.757953 180.412267)">Descriptive; not a research-gap test</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pcd3204f3c5">
+   <rect x="28.757805" y="1.8" width="235.510537" height="191.646"/>
+  </clipPath>
+  <clipPath id="p6cc453d3ed">
+   <rect x="271.868253" y="1.8" width="144.484992" height="191.646"/>
+  </clipPath>
+ </defs>
+</svg>

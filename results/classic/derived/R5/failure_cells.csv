@@ -1,0 +1,3 @@
+dgp,transform,model,horizon,status,n
+random_walk,boxcox,ucm,12,nonfinite_forecast,1
+random_walk,boxcox,ucm,24,nonfinite_forecast,1

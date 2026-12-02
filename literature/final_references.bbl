@@ -1,0 +1,1116 @@
+\begin{thebibliography}{100}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{CSURClassic2026}
+F.~Emmert-Streib, S.~Tripathi, O.~Yli-Harja, {Time Series Forecasting Methods:
+  A Systematic Review from Classical Models to Deep Learning}, ACM Computing
+  Surveys 58 (2026) 1--39.
+\newblock \href {https://doi.org/10.1145/3828164} {\path{doi:10.1145/3828164}}.
+
+\bibitem{Ryan_2025_StochDetTrend}
+O.~Ryan, J.~M.~B. Haslbeck, L.~J. Waldorp,
+  \href{http://dx.doi.org/10.1080/00273171.2024.2436413}{{Non-Stationarity in
+  Time-Series Analysis: Modeling Stochastic and Deterministic Trends}},
+  Multivariate Behavioral Research 60~(3) (2025) 556–588.
+\newblock \href {https://doi.org/10.1080/00273171.2024.2436413}
+  {\path{doi:10.1080/00273171.2024.2436413}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1080/00273171.2024.2436413}
+
+\bibitem{TKDE2026}
+M.~Cheng, Z.~Liu, X.~Tao, Q.~Liu, J.~Zhang, T.~Pan, S.~Zhang, P.~He, X.~Zhang,
+  D.~Wang, J.~Wang, E.~Chen, {A Comprehensive Survey of Time Series
+  Forecasting: Concepts, Challenges, and Future Directions}, IEEE Transactions
+  on Knowledge and Data Engineering 38~(12) (2026) 7853--7872.
+\newblock \href {https://doi.org/10.1109/TKDE.2026.3736707}
+  {\path{doi:10.1109/TKDE.2026.3736707}}.
+
+\bibitem{AIReview2025}
+J.~Kim, H.~Kim, H.~Kim, D.~Lee, S.~Yoon, {A comprehensive survey of deep
+  learning for time series forecasting: architectural diversity and open
+  challenges}, Artificial Intelligence Review 58 (2025).
+\newblock \href {https://doi.org/10.1007/s10462-025-11223-9}
+  {\path{doi:10.1007/s10462-025-11223-9}}.
+
+\bibitem{CSURFreq2026}
+R.~Q. Zhang, Y.~Sun, H.~Wen, P.~Yang, X.~Li, M.~Li, K.-Y. Lam, P.~Lio, S.-M.
+  Yiu, H.~Yin, {Time Series Analysis in Frequency Domain: A Survey of Open
+  Challenges, Opportunities and Benchmarks}, ACM Computing Surveys, Published
+  online 10 November 2026 (2026).
+\newblock \href {https://doi.org/10.1145/3862757} {\path{doi:10.1145/3862757}}.
+
+\bibitem{Qiu_2024_TFB}
+X.~Qiu, J.~Hu, L.~Zhou, X.~Wu, J.~Du, B.~Zhang, C.~Guo, A.~Zhou, C.~S. Jensen,
+  Z.~Sheng, B.~Yang, \href{http://dx.doi.org/10.14778/3665844.3665863}{{TFB:
+  Towards Comprehensive and Fair Benchmarking of Time Series Forecasting
+  Methods}}, Proceedings of the VLDB Endowment 17~(9) (2024) 2363–2377.
+\newblock \href {https://doi.org/10.14778/3665844.3665863}
+  {\path{doi:10.14778/3665844.3665863}}.
+\newline\urlprefix\url{http://dx.doi.org/10.14778/3665844.3665863}
+
+\bibitem{Zeng_2023_TransformersEffective}
+A.~Zeng, M.~Chen, L.~Zhang, Q.~Xu,
+  \href{http://dx.doi.org/10.1609/aaai.v37i9.26317}{{Are Transformers Effective
+  for Time Series Forecasting?}}, Proceedings of the AAAI Conference on
+  Artificial Intelligence 37~(9) (2023) 11121–11128.
+\newblock \href {https://doi.org/10.1609/aaai.v37i9.26317}
+  {\path{doi:10.1609/aaai.v37i9.26317}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v37i9.26317}
+
+\bibitem{Ahmed_2026_NormTSFM}
+I.~Ahmed, D.~Krompaß, C.~Feng, V.~Tresp,
+  \href{https://doi.org/10.1109/icassp55912.2026.11464422}{{A Comparative Study
+  on how Data Normalization Affects Zero-Shot Generalization in Time Series
+  Foundation Models}}, in: ICASSP 2026 - 2026 IEEE International Conference on
+  Acoustics, Speech and Signal Processing (ICASSP), IEEE, 2026, pp. 3436--3440.
+\newblock \href {https://doi.org/10.1109/icassp55912.2026.11464422}
+  {\path{doi:10.1109/icassp55912.2026.11464422}}.
+\newline\urlprefix\url{https://doi.org/10.1109/icassp55912.2026.11464422}
+
+\bibitem{ZHEXT01Zhou2025}
+周景, 董晖, 刘心, 唐振洋,
+  {{Bi-EMamba}:基于{Mamba}的高压电缆接地电流预测模型 [In
+  Chinese]}, 电子测量技术 48~(22) (2025) 66--77.
+\newblock \href {https://doi.org/10.19651/j.cnki.emt.2518489}
+  {\path{doi:10.19651/j.cnki.emt.2518489}}.
+
+\bibitem{ZHEXT02Geng2026}
+耿海军, 李东鑫,
+  {{D-LINet}:融合双线性层与双向归一化的时间序列预测框架
+  [In Chinese]}, 计算机科学 53~(2) (2026) 170--179.
+\newblock \href {https://doi.org/10.11896/jsjkx.250100137}
+  {\path{doi:10.11896/jsjkx.250100137}}.
+
+\bibitem{ZHEXT11Chen2024}
+陈东洋, 毛力,
+  {融合增量学习与{Transformer}模型的股价预测研究 [In Chinese]},
+  计算机科学与探索 18~(7) (2024) 1889--1899.
+\newblock \href {https://doi.org/10.3778/j.issn.1673-9418.2401037}
+  {\path{doi:10.3778/j.issn.1673-9418.2401037}}.
+
+\bibitem{Kim_2022_RevIN}
+T.~Kim, J.~Kim, Y.~Tae, C.~Park, J.-H. Choi, J.~Choo,
+  \href{https://openreview.net/forum?id=cGDAkQo1C0p}{{Reversible Instance
+  Normalization for Accurate Time-Series Forecasting against Distribution
+  Shift}}, in: International Conference on Learning Representations, Vol. 2022,
+  2022, pp. 1--18, {ICLR} electronic proceedings, no DOI; pagination follows
+  the official camera-ready PDF (18 pp.).
+\newline\urlprefix\url{https://openreview.net/forum?id=cGDAkQo1C0p}
+
+\bibitem{Liu_2023_SAN}
+Z.~Liu, M.~Cheng, Z.~Li, Z.~Huang, Q.~Liu, Y.~Xie, E.~Chen,
+  \href{http://dx.doi.org/10.52202/075280-0628}{{Adaptive Normalization for
+  Non-stationary Time Series Forecasting: A Temporal Slice Perspective}}, in:
+  Advances in Neural Information Processing Systems 36, NeurIPS 2023, Neural
+  Information Processing Systems Foundation, Inc. (NeurIPS), 2023, p.
+  14273–14292.
+\newblock \href {https://doi.org/10.52202/075280-0628}
+  {\path{doi:10.52202/075280-0628}}.
+\newline\urlprefix\url{http://dx.doi.org/10.52202/075280-0628}
+
+\bibitem{Urettini_2024_GASNorm}
+E.~Urettini, D.~Atzeni, R.~J. Ramjattan, A.~Carta,
+  \href{http://dx.doi.org/10.1145/3627673.3679822}{{GAS-Norm: Score-Driven
+  Adaptive Normalization for Non-Stationary Time Series Forecasting in Deep
+  Learning}}, in: Proceedings of the 33rd ACM International Conference on
+  Information and Knowledge Management, CIKM ’24, ACM, 2024, p. 2282–2291.
+\newblock \href {https://doi.org/10.1145/3627673.3679822}
+  {\path{doi:10.1145/3627673.3679822}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3627673.3679822}
+
+\bibitem{Huang_1998_EMD}
+N.~E. Huang, Z.~Shen, S.~R. Long, M.~C. Wu, H.~H. Shih, Q.~Zheng, N.-C. Yen,
+  C.~C. Tung, H.~H. Liu, \href{http://dx.doi.org/10.1098/rspa.1998.0193}{{The
+  empirical mode decomposition and the Hilbert spectrum for nonlinear and
+  non-stationary time series analysis}}, Proceedings of the Royal Society of
+  London. Series A: Mathematical, Physical and Engineering Sciences 454~(1971)
+  (1998) 903–995.
+\newblock \href {https://doi.org/10.1098/rspa.1998.0193}
+  {\path{doi:10.1098/rspa.1998.0193}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1098/rspa.1998.0193}
+
+\bibitem{Dragomiretskiy_2014_VMD}
+K.~Dragomiretskiy, D.~Zosso,
+  \href{http://dx.doi.org/10.1109/tsp.2013.2288675}{{Variational Mode
+  Decomposition}}, IEEE Transactions on Signal Processing 62~(3) (2014)
+  531–544.
+\newblock \href {https://doi.org/10.1109/tsp.2013.2288675}
+  {\path{doi:10.1109/tsp.2013.2288675}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/tsp.2013.2288675}
+
+\bibitem{Wu_2021_Autoformer}
+H.~Wu, J.~Xu, J.~Wang, M.~Long,
+  \href{https://proceedings.neurips.cc/paper_files/paper/2021/file/bcc0d400288793e8bdcd7c19a8ac0c2b-Paper.pdf}{{Autoformer:
+  Decomposition Transformers with Auto-Correlation for Long-Term Series
+  Forecasting}}, in: Advances in Neural Information Processing Systems 34,
+  Vol.~34, Curran Associates, Inc., 2021, pp. 22419--22430.
+\newline\urlprefix\url{https://proceedings.neurips.cc/paper_files/paper/2021/file/bcc0d400288793e8bdcd7c19a8ac0c2b-Paper.pdf}
+
+\bibitem{Sakoe_1978_DTW}
+H.~Sakoe, S.~Chiba, \href{https://doi.org/10.1109/TASSP.1978.1163055}{{Dynamic
+  programming algorithm optimization for spoken word recognition}}, IEEE
+  Transactions on Acoustics, Speech, and Signal Processing 26~(1) (1978)
+  43--49.
+\newblock \href {https://doi.org/10.1109/TASSP.1978.1163055}
+  {\path{doi:10.1109/TASSP.1978.1163055}}.
+\newline\urlprefix\url{https://doi.org/10.1109/TASSP.1978.1163055}
+
+\bibitem{Keogh_2005_DTWIndexing}
+E.~Keogh, C.~A. Ratanamahatana,
+  \href{https://doi.org/10.1007/s10115-004-0154-9}{{Exact indexing of dynamic
+  time warping}}, Knowledge and Information Systems 7~(3) (2005) 358--386.
+\newblock \href {https://doi.org/10.1007/s10115-004-0154-9}
+  {\path{doi:10.1007/s10115-004-0154-9}}.
+\newline\urlprefix\url{https://doi.org/10.1007/s10115-004-0154-9}
+
+\bibitem{Salvador_2007_AccurateDTW}
+S.~Salvador, P.~Chan, \href{https://doi.org/10.3233/IDA-2007-11508}{{Toward
+  accurate dynamic time warping in linear time and space}}, Intelligent Data
+  Analysis 11~(5) (2007) 561--580.
+\newblock \href {https://doi.org/10.3233/IDA-2007-11508}
+  {\path{doi:10.3233/IDA-2007-11508}}.
+\newline\urlprefix\url{https://doi.org/10.3233/IDA-2007-11508}
+
+\bibitem{Wu_2009_EEMD}
+Z.~Wu, N.~E. Huang,
+  \href{http://dx.doi.org/10.1142/s1793536909000047}{{ENSEMBLE EMPIRICAL MODE
+  DECOMPOSITION: A NOISE-ASSISTED DATA ANALYSIS METHOD}}, Advances in Adaptive
+  Data Analysis 01~(01) (2009) 1–41.
+\newblock \href {https://doi.org/10.1142/s1793536909000047}
+  {\path{doi:10.1142/s1793536909000047}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1142/s1793536909000047}
+
+\bibitem{Torres_2011_CEEMDAN}
+M.~E. Torres, M.~A. Colominas, G.~Schlotthauer, P.~Flandrin,
+  \href{http://dx.doi.org/10.1109/icassp.2011.5947265}{{A complete ensemble
+  empirical mode decomposition with adaptive noise}}, in: 2011 IEEE
+  International Conference on Acoustics, Speech and Signal Processing (ICASSP),
+  IEEE, 2011, p. 4144–4147.
+\newblock \href {https://doi.org/10.1109/icassp.2011.5947265}
+  {\path{doi:10.1109/icassp.2011.5947265}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/icassp.2011.5947265}
+
+\bibitem{Wu_2009_MEEMD}
+Z.~Wu, N.~E. Huang, X.~Chen,
+  \href{http://dx.doi.org/10.1142/s1793536909000187}{{THE MULTI-DIMENSIONAL
+  ENSEMBLE EMPIRICAL MODE DECOMPOSITION METHOD}}, Advances in Adaptive Data
+  Analysis 01~(03) (2009) 339–372.
+\newblock \href {https://doi.org/10.1142/s1793536909000187}
+  {\path{doi:10.1142/s1793536909000187}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1142/s1793536909000187}
+
+\bibitem{Yeh_2010_CEEMD}
+J.-R. Yeh, J.-S. Shieh, N.~E. Huang,
+  \href{http://dx.doi.org/10.1142/s1793536910000422}{{COMPLEMENTARY ENSEMBLE
+  EMPIRICAL MODE DECOMPOSITION: A NOVEL NOISE ENHANCED DATA ANALYSIS METHOD}},
+  Advances in Adaptive Data Analysis 02~(02) (2010) 135–156.
+\newblock \href {https://doi.org/10.1142/s1793536910000422}
+  {\path{doi:10.1142/s1793536910000422}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1142/s1793536910000422}
+
+\bibitem{Zheng_2014_PEEMD}
+J.~Zheng, J.~Cheng, Y.~Yang,
+  \href{http://dx.doi.org/10.1016/j.sigpro.2013.09.013}{{Partly ensemble
+  empirical mode decomposition: An improved noise-assisted method for
+  eliminating mode mixing}}, Signal Processing 96 (2014) 362–374.
+\newblock \href {https://doi.org/10.1016/j.sigpro.2013.09.013}
+  {\path{doi:10.1016/j.sigpro.2013.09.013}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.sigpro.2013.09.013}
+
+\bibitem{Nazari_2020_SVDMD}
+M.~Nazari, S.~M. Sakhaei,
+  \href{http://dx.doi.org/10.1016/j.sigpro.2020.107610}{{Successive variational
+  mode decomposition}}, Signal Processing 174 (2020) 107610.
+\newblock \href {https://doi.org/10.1016/j.sigpro.2020.107610}
+  {\path{doi:10.1016/j.sigpro.2020.107610}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.sigpro.2020.107610}
+
+\bibitem{Rehman_2019_MVMD}
+N.~u. Rehman, H.~Aftab,
+  \href{http://dx.doi.org/10.1109/tsp.2019.2951223}{{Multivariate Variational
+  Mode Decomposition}}, IEEE Transactions on Signal Processing 67~(23) (2019)
+  6039–6052.
+\newblock \href {https://doi.org/10.1109/tsp.2019.2951223}
+  {\path{doi:10.1109/tsp.2019.2951223}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/tsp.2019.2951223}
+
+\bibitem{ZHEXT07Feng2025}
+冯强, 赵建光, 杨茸, 牛保宁,
+  {时间序列中非平稳性和波动性的建模及预测 [In Chinese]},
+  计算机科学与探索 19~(5) (2025) 1313--1321.
+\newblock \href {https://doi.org/10.3778/j.issn.1673-9418.2407096}
+  {\path{doi:10.3778/j.issn.1673-9418.2407096}}.
+
+\bibitem{ZHEXT17Zhen2022}
+甄成刚, 郭东庆, 牛海明,
+  {基于DLCEEMDAN-SA-{TCN}和误差修正的短期风电功率预测 [In
+  Chinese]}, 电力信息与通信技术 20~(5) (2022) 38--46.
+\newblock \href
+  {https://doi.org/10.16543/j.2095-641x.electric.power.ict.2022.05.006}
+  {\path{doi:10.16543/j.2095-641x.electric.power.ict.2022.05.006}}.
+
+\bibitem{ZHEXT18Wang2022}
+王瑞, 高强, 逯静,
+  {基于{CEEMDAN}-{LSSVM}-{ARIMA}模型的短期光伏功率预测 [In
+  Chinese]}, 传感器与微系统 41~(5) (2022) 118--122.
+\newblock \href {https://doi.org/10.13873/J.1000-9787(2022)05-0118-05}
+  {\path{doi:10.13873/J.1000-9787(2022)05-0118-05}}.
+
+\bibitem{ZHEXT46Li2015}
+李军, 李青,
+  {基于{CEEMDAN}-排列熵和泄漏积分ESN的中期电力负荷预测研究
+  [In Chinese]}, 电机与控制学报 19~(8) (2015) 70--80.
+\newblock \href {https://doi.org/10.15938/j.emc.2015.08.011}
+  {\path{doi:10.15938/j.emc.2015.08.011}}.
+
+\bibitem{ZHEXT25Wang2022}
+王文川, 高畅, 徐雷,
+  {基于TVF-{EMD}与{LSTM}神经网络耦合的月径流预测研究 [In
+  Chinese]}, 中国农村水利水电 2022~(2) (2022) 76--81+89, no DOI;
+  verified.
+
+\bibitem{ZHEXT50Zhang2015}
+张潇, 夏自强, 黄峰, 陈启慧,
+  {基于{SSA}-{ARIMA}模型的青弋江干流径流预测 [In Chinese]},
+  中国农村水利水电 2015~(3) (2015) 6--9, no DOI; verified.
+
+\bibitem{ZHEXT29Wang2021}
+王涛, 高靖, 王优胤, 史喆, 刘涛, 杨博, 严风,
+  {基于改进经验模态分解和支持向量机的风电功率预测研究
+  [In Chinese]}, 电测与仪表 58~(6) (2021) 49--54.
+\newblock \href {https://doi.org/10.19753/j.issn1001-1390.2021.06.007}
+  {\path{doi:10.19753/j.issn1001-1390.2021.06.007}}.
+
+\bibitem{ZHEXT30Zhao2020}
+赵睿智, 丁云飞, {基于{MEEMD}-KELM的短期风电功率预测 [In
+  Chinese]}, 电测与仪表 57~(21) (2020) 92--98.
+\newblock \href {https://doi.org/10.19753/j.issn1001-1390.2020.21.013}
+  {\path{doi:10.19753/j.issn1001-1390.2020.21.013}}.
+
+\bibitem{ZHEXT31Wang2019}
+王晓霞, 徐晓钟, 张彤, 高超伟,
+  {基于集成深度学习算法的燃气负荷预测方法 [In Chinese]},
+  计算机系统应用 28~(12) (2019) 47--54.
+\newblock \href {https://doi.org/10.15888/j.cnki.csa.007168}
+  {\path{doi:10.15888/j.cnki.csa.007168}}.
+
+\bibitem{ZHEXT32Zhang2019}
+张先起, 胡登奎, 刘斐,
+  {基于CEEMD-Elman耦合模型的年降水量预测 [In Chinese]},
+  华北水利水电大学学报(自然科学版) 40~(4) (2019) 32--39.
+\newblock \href {https://doi.org/10.19760/j.ncwu.zk.2019048}
+  {\path{doi:10.19760/j.ncwu.zk.2019048}}.
+
+\bibitem{ZHEXT34Cao2018}
+曹恩华, 包腾飞, 刘永涛, 李慧,
+  {基于{EMD}-RVM-{ARIMA}的大坝变形预测模型及其应用 [In
+  Chinese]}, 水利水电技术 49~(12) (2018) 59--64.
+\newblock \href {https://doi.org/10.13928/j.cnki.wrahe.2018.12.008}
+  {\path{doi:10.13928/j.cnki.wrahe.2018.12.008}}.
+
+\bibitem{ZHEXT37Wang2018}
+王丽婕, 张利, 张岩,
+  {基于CEEMD和混沌理论的超短期风电功率预测模型 [In
+  Chinese]}, 系统仿真学报 30~(4) (2018) 1560--1565.
+\newblock \href {https://doi.org/10.16182/j.issn1004731x.joss.201804043}
+  {\path{doi:10.16182/j.issn1004731x.joss.201804043}}.
+
+\bibitem{Stallone_2020_StalloneEMD}
+A.~Stallone, A.~Cicone, M.~Materassi,
+  \href{http://dx.doi.org/10.1038/s41598-020-72193-2}{{New insights and best
+  practices for the successful use of Empirical Mode Decomposition, Iterative
+  Filtering and derived algorithms}}, Scientific Reports 10~(1) (2020).
+\newblock \href {https://doi.org/10.1038/s41598-020-72193-2}
+  {\path{doi:10.1038/s41598-020-72193-2}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1038/s41598-020-72193-2}
+
+\bibitem{VanJaarsveldt_2023_EMDTutorial}
+C.~van Jaarsveldt, G.~W. Peters, M.~Ames, M.~Chantler,
+  \href{http://dx.doi.org/10.1109/access.2023.3307628}{{Tutorial on Empirical
+  Mode Decomposition: Basis Decomposition and Frequency Adaptive Graduation in
+  Non-Stationary Time Series}}, IEEE Access 11 (2023) 94442–94478.
+\newblock \href {https://doi.org/10.1109/access.2023.3307628}
+  {\path{doi:10.1109/access.2023.3307628}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/access.2023.3307628}
+
+\bibitem{ZHEXT22Zhang2022}
+张茴栋, 张德康, 史宏达,
+  {非线性非平稳波浪极短期预测的复合优化模型 [In Chinese]},
+  哈尔滨工程大学学报 43~(4) (2022) 509--515.
+\newblock \href {https://doi.org/10.11990/jheu.202012013}
+  {\path{doi:10.11990/jheu.202012013}}.
+
+\bibitem{ZHEXT36Xu2018}
+徐廷学, 逯程, 王虹, 韩旭,
+  {基于相关向量{EMD}和GMDH重构的故障率预测方法 [In Chinese]},
+  振动.测试与诊断 38~(6) (2018) 1275--1285+1300.
+\newblock \href {https://doi.org/10.16450/j.cnki.issn.1004-6801.2018.06.030}
+  {\path{doi:10.16450/j.cnki.issn.1004-6801.2018.06.030}}.
+
+\bibitem{ZHEXT48Su2016}
+苏东林, 郑昊鹏,
+  {一种解决经验模态分解端点效应的边界延拓法 [In Chinese]},
+  航空学报 37~(3) (2016) 960--969.
+\newblock \href {https://doi.org/10.7527/S1000-6893.2015.0111}
+  {\path{doi:10.7527/S1000-6893.2015.0111}}.
+
+\bibitem{Jin_2025_SeasonDecProb}
+K.~Jin, F.~J. Blanco‐Encomienda,
+  \href{http://dx.doi.org/10.1002/for.70065}{{Seasonal Decomposition‐Enhanced
+  Deep Learning Architecture for Probabilistic Forecasting}}, Journal of
+  Forecasting 45~(2) (2025) 880–891.
+\newblock \href {https://doi.org/10.1002/for.70065}
+  {\path{doi:10.1002/for.70065}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1002/for.70065}
+
+\bibitem{Yang_2019_EMDELMWind}
+H.-F. Yang, Y.-P.~P. Chen,
+  \href{http://dx.doi.org/10.1016/j.artint.2019.103176}{{Representation
+  learning with extreme learning machines and empirical mode decomposition for
+  wind speed forecasting methods}}, Artificial Intelligence 277 (2019) 103176.
+\newblock \href {https://doi.org/10.1016/j.artint.2019.103176}
+  {\path{doi:10.1016/j.artint.2019.103176}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.artint.2019.103176}
+
+\bibitem{Bykahin_2019_ARIMAANNEMD}
+{\"U}.~{\c C}. B{\"u}y{\"u}k{\c s}ahin, {\c S}.~Ertekin,
+  \href{http://dx.doi.org/10.1016/j.neucom.2019.05.099}{{Improving forecasting
+  accuracy of time series data using a new ARIMA-ANN hybrid method and
+  empirical mode decomposition}}, Neurocomputing 361 (2019) 151–163.
+\newblock \href {https://doi.org/10.1016/j.neucom.2019.05.099}
+  {\path{doi:10.1016/j.neucom.2019.05.099}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.neucom.2019.05.099}
+
+\bibitem{Huang_2022_MEMDPeakLoad}
+Y.~Huang, N.~Hasan, C.~Deng, Y.~Bao,
+  \href{http://dx.doi.org/10.1016/j.energy.2021.122245}{{Multivariate empirical
+  mode decomposition based hybrid model for day-ahead peak load forecasting}},
+  Energy 239 (2022) 122245.
+\newblock \href {https://doi.org/10.1016/j.energy.2021.122245}
+  {\path{doi:10.1016/j.energy.2021.122245}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.energy.2021.122245}
+
+\bibitem{Guo_2022_CEEMDANTCN}
+C.~Guo, X.~Kang, J.~Xiong, J.~Wu,
+  \href{http://dx.doi.org/10.1007/s11063-022-11046-7}{{A New Time Series
+  Forecasting Model Based on Complete Ensemble Empirical Mode Decomposition
+  with Adaptive Noise and Temporal Convolutional Network}}, Neural Processing
+  Letters 55~(4) (2022) 4397–4417.
+\newblock \href {https://doi.org/10.1007/s11063-022-11046-7}
+  {\path{doi:10.1007/s11063-022-11046-7}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s11063-022-11046-7}
+
+\bibitem{Fang_2020_EEMDAgri}
+Y.~Fang, B.~Guan, S.~Wu, S.~Heravi,
+  \href{http://dx.doi.org/10.1002/for.2665}{{Optimal forecast combination based
+  on ensemble empirical mode decomposition for agricultural commodity futures
+  prices}}, Journal of Forecasting 39~(6) (2020) 877–886.
+\newblock \href {https://doi.org/10.1002/for.2665}
+  {\path{doi:10.1002/for.2665}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1002/for.2665}
+
+\bibitem{Jin_2020_EMDGRUAgri}
+X.-B. Jin, N.-X. Yang, X.-Y. Wang, Y.-T. Bai, T.-L. Su, J.-L. Kong,
+  \href{http://dx.doi.org/10.3390/s20051334}{{Hybrid Deep Learning Predictor
+  for Smart Agriculture Sensing Based on Empirical Mode Decomposition and Gated
+  Recurrent Unit Group Model}}, Sensors 20~(5) (2020) 1334.
+\newblock \href {https://doi.org/10.3390/s20051334}
+  {\path{doi:10.3390/s20051334}}.
+\newline\urlprefix\url{http://dx.doi.org/10.3390/s20051334}
+
+\bibitem{Yao_2023_MEMDTCNStock}
+Y.~Yao, Z.-y. Zhang, Y.~Zhao,
+  \href{http://dx.doi.org/10.1016/j.asoc.2023.110356}{{Stock index forecasting
+  based on multivariate empirical mode decomposition and temporal convolutional
+  networks}}, Applied Soft Computing 142 (2023) 110356.
+\newblock \href {https://doi.org/10.1016/j.asoc.2023.110356}
+  {\path{doi:10.1016/j.asoc.2023.110356}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.asoc.2023.110356}
+
+\bibitem{Ali_2019_ICEEMDANWave}
+M.~Ali, R.~Prasad,
+  \href{http://dx.doi.org/10.1016/j.rser.2019.01.014}{{Significant wave height
+  forecasting via an extreme learning machine model integrated with improved
+  complete ensemble empirical mode decomposition}}, Renewable and Sustainable
+  Energy Reviews 104 (2019) 281–295.
+\newblock \href {https://doi.org/10.1016/j.rser.2019.01.014}
+  {\path{doi:10.1016/j.rser.2019.01.014}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.rser.2019.01.014}
+
+\bibitem{Li_2023_ParkingICEEMDAN}
+G.~Li, X.~Zhong,
+  \href{http://dx.doi.org/10.1016/j.engappai.2022.105717}{{Parking demand
+  forecasting based on improved complete ensemble empirical mode decomposition
+  and GRU model}}, Engineering Applications of Artificial Intelligence 119
+  (2023) 105717.
+\newblock \href {https://doi.org/10.1016/j.engappai.2022.105717}
+  {\path{doi:10.1016/j.engappai.2022.105717}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.engappai.2022.105717}
+
+\bibitem{Abdollahi_2020_CrudeOilDecomp}
+H.~Abdollahi, \href{http://dx.doi.org/10.1016/j.apenergy.2020.115035}{{A novel
+  hybrid model for forecasting crude oil price based on time series
+  decomposition}}, Applied Energy 267 (2020) 115035.
+\newblock \href {https://doi.org/10.1016/j.apenergy.2020.115035}
+  {\path{doi:10.1016/j.apenergy.2020.115035}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.apenergy.2020.115035}
+
+\bibitem{Ding_2026_CarbonSelfDecomp}
+J.~Ding, M.~Wang, J.~Jin, J.~Goncalves,
+  \href{http://dx.doi.org/10.1016/j.irfa.2025.104760}{{A transformer-based
+  model for carbon price forecasting with self-decomposition}}, International
+  Review of Financial Analysis 109 (2026) 104760.
+\newblock \href {https://doi.org/10.1016/j.irfa.2025.104760}
+  {\path{doi:10.1016/j.irfa.2025.104760}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.irfa.2025.104760}
+
+\bibitem{Ali_2020_CEEMDANRain}
+M.~Ali, R.~Prasad, Y.~Xiang, Z.~M. Yaseen,
+  \href{http://dx.doi.org/10.1016/j.jhydrol.2020.124647}{{Complete ensemble
+  empirical mode decomposition hybridized with random forest and kernel ridge
+  regression model for monthly rainfall forecasts}}, Journal of Hydrology 584
+  (2020) 124647.
+\newblock \href {https://doi.org/10.1016/j.jhydrol.2020.124647}
+  {\path{doi:10.1016/j.jhydrol.2020.124647}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.jhydrol.2020.124647}
+
+\bibitem{Liu_2019_EMDCement}
+Z.~Liu, X.~Wang, Q.~Zhang, C.~Huang,
+  \href{http://dx.doi.org/10.1016/j.measurement.2019.02.062}{{Empirical mode
+  decomposition based hybrid ensemble model for electrical energy consumption
+  forecasting of the cement grinding process}}, Measurement 138 (2019)
+  314–324.
+\newblock \href {https://doi.org/10.1016/j.measurement.2019.02.062}
+  {\path{doi:10.1016/j.measurement.2019.02.062}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.measurement.2019.02.062}
+
+\bibitem{ZHEXT19Wu2022}
+伍骏杰, 张倩, 陈凡, 李国丽,
+  {计及误差修正的变分模态分解-长短期记忆神经网络短期负荷预测
+  [In Chinese]}, 科学技术与工程 22~(12) (2022) 4828--4834, no DOI;
+  verified.
+
+\bibitem{ZHEXT41Zhang2017}
+张洪波, 余荧皓, 孙文博, 曹巍,
+  {面向{EMD}分解的径流分量重构方法对比研究 [In Chinese]},
+  南水北调与水利科技 15~(1) (2017) 60--66+166.
+\newblock \href {https://doi.org/10.13476/j.cnki.nsbdqk.2017.01.011}
+  {\path{doi:10.13476/j.cnki.nsbdqk.2017.01.011}}.
+
+\bibitem{ZHEXT42Wang2016}
+王斌, 张洪波, 辛琛, 兰甜,
+  {基于贝叶斯模型加权平均法的径流序列高频分量预测研究
+  [In Chinese]}, 水力发电学报 35~(5) (2016) 75--83.
+\newblock \href {https://doi.org/10.11660/slfdxb.20160509}
+  {\path{doi:10.11660/slfdxb.20160509}}.
+
+\bibitem{ZHEXT38Kang2018}
+康军, 段宗涛, 唐蕾, 温兴超,
+  {一种平稳化短时交通流预测方法 [In Chinese]}, 测控技术
+  37~(2) (2018) 33--37.
+\newblock \href {https://doi.org/10.19708/j.ckjs.2018.02.009}
+  {\path{doi:10.19708/j.ckjs.2018.02.009}}.
+
+\bibitem{ZHEXT28Xu2020}
+徐磊, 王甜莉, 刘松国, 李东, 李伟, 谭亮成,
+  {基于{SSA}-XGBoost方法的降水变化趋势预测模型 [In Chinese]},
+  地球环境学报 11~(5) (2020) 475--485.
+\newblock \href {https://doi.org/10.7515/JEE202011}
+  {\path{doi:10.7515/JEE202011}}.
+
+\bibitem{Oreshkin_2020_NBEATS}
+B.~N. Oreshkin, D.~Carpov, N.~Chapados, Y.~Bengio,
+  \href{https://openreview.net/forum?id=r1ecqn4YwB}{{N-BEATS: Neural Basis
+  Expansion Analysis for Interpretable Time Series Forecasting}}, in:
+  International Conference on Learning Representations, Vol. 2020, 2020, pp.
+  1--31, {ICLR} electronic proceedings, no DOI; pagination follows the official
+  camera-ready PDF (31 pp.).
+\newline\urlprefix\url{https://openreview.net/forum?id=r1ecqn4YwB}
+
+\bibitem{Zhou_2022_FEDformer}
+T.~Zhou, Z.~Ma, Q.~Wen, X.~Wang, L.~Sun, R.~Jin,
+  \href{https://proceedings.mlr.press/v162/zhou22g.html}{{FEDformer: Frequency
+  Enhanced Decomposed Transformer for Long-term Series Forecasting}}, in:
+  Proceedings of the 39th International Conference on Machine Learning (ICML),
+  Vol. 162 of Proceedings of Machine Learning Research, PMLR, 2022, pp.
+  27268--27286.
+\newline\urlprefix\url{https://proceedings.mlr.press/v162/zhou22g.html}
+
+\bibitem{Hu_2025_AMSD}
+Y.~Hu, P.~Liu, P.~Zhu, D.~Cheng, T.~Dai,
+  \href{http://dx.doi.org/10.1609/aaai.v39i16.33908}{{Adaptive Multi-Scale
+  Decomposition Framework for Time Series Forecasting}}, Proceedings of the
+  AAAI Conference on Artificial Intelligence 39~(16) (2025) 17359–17367.
+\newblock \href {https://doi.org/10.1609/aaai.v39i16.33908}
+  {\path{doi:10.1609/aaai.v39i16.33908}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v39i16.33908}
+
+\bibitem{An_2026_FreDN}
+Z.~An, J.~You, J.~Li, Y.~Tang, W.~Li, H.~Du, S.~Du,
+  \href{http://dx.doi.org/10.1609/aaai.v40i24.39042}{{FreDN: Spectral
+  Disentanglement for Time Series Forecasting via Learnable Frequency
+  Decomposition}}, Proceedings of the AAAI Conference on Artificial
+  Intelligence 40~(24) (2026) 19623–19631.
+\newblock \href {https://doi.org/10.1609/aaai.v40i24.39042}
+  {\path{doi:10.1609/aaai.v40i24.39042}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v40i24.39042}
+
+\bibitem{Zhang_2025_MultiPeriodNorm}
+J.~Zhang, Y.~Dong,
+  \href{http://dx.doi.org/10.1109/icassp49660.2025.10888329}{{Multi-period
+  Normalization for Long-term Time Series Forecasting}}, in: ICASSP 2025 - 2025
+  IEEE International Conference on Acoustics, Speech and Signal Processing
+  (ICASSP), IEEE, 2025, p. 1–5.
+\newblock \href {https://doi.org/10.1109/icassp49660.2025.10888329}
+  {\path{doi:10.1109/icassp49660.2025.10888329}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/icassp49660.2025.10888329}
+
+\bibitem{Delibasoglu_2026_LearnableMSDecomp}
+I.~Delibasoglu, S.~Chakraborty, F.~Heintz,
+  \href{http://dx.doi.org/10.1016/j.engappai.2026.115449}{{Learnable
+  multi-scale decomposition with integrated autocorrelation and
+  confidence-aware time series forecasting}}, Engineering Applications of
+  Artificial Intelligence 181 (2026) 115449.
+\newblock \href {https://doi.org/10.1016/j.engappai.2026.115449}
+  {\path{doi:10.1016/j.engappai.2026.115449}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.engappai.2026.115449}
+
+\bibitem{Luo_2025_TFDNet}
+Y.~Luo, S.~Zhang, Z.~Lyu, Y.~Hu,
+  \href{http://dx.doi.org/10.1016/j.patcog.2025.111412}{{TFDNet:
+  Time–Frequency enhanced Decomposed Network for long-term time series
+  forecasting}}, Pattern Recognition 162 (2025) 111412.
+\newblock \href {https://doi.org/10.1016/j.patcog.2025.111412}
+  {\path{doi:10.1016/j.patcog.2025.111412}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.patcog.2025.111412}
+
+\bibitem{Qiu_2025_DBLoss}
+X.~Qiu, X.~Wu, H.~Cheng, X.~Liu, C.~Guo, J.~Hu, B.~Yang,
+  \href{http://dx.doi.org/10.52202/085713-0936}{{DBLoss: Decomposition-based
+  Loss Function for Time Series Forecasting}}, in: Advances in Neural
+  Information Processing Systems 38, NeurIPS 2025, Neural Information
+  Processing Systems Foundation, Inc. (NeurIPS), 2025, p. 31546–31573.
+\newblock \href {https://doi.org/10.52202/085713-0936}
+  {\path{doi:10.52202/085713-0936}}.
+\newline\urlprefix\url{http://dx.doi.org/10.52202/085713-0936}
+
+\bibitem{Bandara_2025_MSTL}
+K.~Bandara, R.~J. Hyndman, C.~Bergmeir,
+  \href{http://dx.doi.org/10.1504/ijor.2025.143957}{{MSTL: a seasonal-trend
+  decomposition algorithm for time series with multiple seasonal patterns}},
+  International Journal of Operational Research 52~(1) (2025) 79–98.
+\newblock \href {https://doi.org/10.1504/ijor.2025.143957}
+  {\path{doi:10.1504/ijor.2025.143957}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1504/ijor.2025.143957}
+
+\bibitem{Dudek_2023_STD}
+G.~Dudek, \href{http://dx.doi.org/10.1109/tkde.2023.3268125}{{STD: A
+  Seasonal-Trend-Dispersion Decomposition of Time Series}}, IEEE Transactions
+  on Knowledge and Data Engineering 35~(10) (2023) 10339–10350.
+\newblock \href {https://doi.org/10.1109/tkde.2023.3268125}
+  {\path{doi:10.1109/tkde.2023.3268125}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/tkde.2023.3268125}
+
+\bibitem{Olivares_2023_NBEATSx}
+K.~G. Olivares, C.~Challu, G.~Marcjasz, R.~Weron, A.~Dubrawski,
+  \href{http://dx.doi.org/10.1016/j.ijforecast.2022.03.001}{{Neural basis
+  expansion analysis with exogenous variables: Forecasting electricity prices
+  with NBEATSx}}, International Journal of Forecasting 39~(2) (2023) 884–900.
+\newblock \href {https://doi.org/10.1016/j.ijforecast.2022.03.001}
+  {\path{doi:10.1016/j.ijforecast.2022.03.001}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.ijforecast.2022.03.001}
+
+\bibitem{Wang_2023_DESTformer}
+Y.~Wang, J.~Zhu, R.~Kang,
+  \href{http://dx.doi.org/10.3390/app131810505}{{DESTformer: A Transformer
+  Based on Explicit Seasonal–Trend Decomposition for Long-Term Series
+  Forecasting}}, Applied Sciences 13~(18) (2023) 10505.
+\newblock \href {https://doi.org/10.3390/app131810505}
+  {\path{doi:10.3390/app131810505}}.
+\newline\urlprefix\url{http://dx.doi.org/10.3390/app131810505}
+
+\bibitem{Cao_2023_InParformer}
+H.~Cao, Z.~Huang, T.~Yao, J.~Wang, H.~He, Y.~Wang,
+  \href{http://dx.doi.org/10.1609/aaai.v37i6.25845}{{InParformer: Evolutionary
+  Decomposition Transformers with Interactive Parallel Attention for Long-Term
+  Time Series Forecasting}}, Proceedings of the AAAI Conference on Artificial
+  Intelligence 37~(6) (2023) 6906–6915.
+\newblock \href {https://doi.org/10.1609/aaai.v37i6.25845}
+  {\path{doi:10.1609/aaai.v37i6.25845}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v37i6.25845}
+
+\bibitem{Stitsyuk_2025_xPatch}
+A.~Stitsyuk, J.~Choi,
+  \href{http://dx.doi.org/10.1609/aaai.v39i19.34270}{{xPatch: Dual-Stream Time
+  Series Forecasting with Exponential Seasonal-Trend Decomposition}},
+  Proceedings of the AAAI Conference on Artificial Intelligence 39~(19) (2025)
+  20601–20609.
+\newblock \href {https://doi.org/10.1609/aaai.v39i19.34270}
+  {\path{doi:10.1609/aaai.v39i19.34270}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v39i19.34270}
+
+\bibitem{Wang_2024_TimeMixer}
+S.~Wang, H.~Wu, X.~Shi, T.~Hu, H.~Luo, L.~Ma, J.~Y. Zhang, J.~Zhou,
+  \href{https://openreview.net/forum?id=7oLshfEIC2}{{TimeMixer: Decomposable
+  Multiscale Mixing for Time Series Forecasting}}, in: The Twelfth
+  International Conference on Learning Representations, Vol. 2024, 2024, pp.
+  38626--38652, {ICLR} 2024 proceedings, pp. 38626--38652.
+\newline\urlprefix\url{https://openreview.net/forum?id=7oLshfEIC2}
+
+\bibitem{Zhang_2023_DFNet}
+F.~Zhang, T.~Guo, H.~Wang,
+  \href{http://dx.doi.org/10.1016/j.knosys.2023.110794}{{DFNet: Decomposition
+  fusion model for long sequence time-series forecasting}}, Knowledge-Based
+  Systems 277 (2023) 110794.
+\newblock \href {https://doi.org/10.1016/j.knosys.2023.110794}
+  {\path{doi:10.1016/j.knosys.2023.110794}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.knosys.2023.110794}
+
+\bibitem{Seo_2025_STMTM}
+H.~Seo, C.~Lim, \href{http://dx.doi.org/10.1145/3690624.3709254}{{ST-MTM:
+  Masked Time Series Modeling with Seasonal-Trend Decomposition for Time Series
+  Forecasting}}, in: Proceedings of the 31st ACM SIGKDD Conference on Knowledge
+  Discovery and Data Mining V.1, KDD ’25, ACM, 2025, p. 1209–1220.
+\newblock \href {https://doi.org/10.1145/3690624.3709254}
+  {\path{doi:10.1145/3690624.3709254}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3690624.3709254}
+
+\bibitem{Dou_2025_MoEDSTSolar}
+W.~Dou, K.~Wang, S.~Shan, K.~Zhang, H.~Wei, V.~Sreeram,
+  \href{http://dx.doi.org/10.1016/j.apenergy.2025.126295}{{A hybrid correction
+  framework using disentangled seasonal-trend representations and MoE for NWP
+  solar irradiance forecast}}, Applied Energy 397 (2025) 126295.
+\newblock \href {https://doi.org/10.1016/j.apenergy.2025.126295}
+  {\path{doi:10.1016/j.apenergy.2025.126295}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.apenergy.2025.126295}
+
+\bibitem{Zhang_2022_TFAD}
+C.~Zhang, T.~Zhou, Q.~Wen, L.~Sun,
+  \href{http://dx.doi.org/10.1145/3511808.3557470}{{TFAD: A Decomposition Time
+  Series Anomaly Detection Architecture with Time-Frequency Analysis}}, in:
+  Proceedings of the 31st ACM International Conference on Information \&
+  Knowledge Management, CIKM ’22, ACM, 2022, p. 2497–2507.
+\newblock \href {https://doi.org/10.1145/3511808.3557470}
+  {\path{doi:10.1145/3511808.3557470}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3511808.3557470}
+
+\bibitem{ZHEXT08Liu2025}
+刘建鑫, 马廷淮, 苏昱铭, 荣欢,
+  {面向长期时间序列预测的多项式投影与信息交换架构 [In
+  Chinese]}, 计算机工程与应用 61~(10) (2025) 120--132.
+\newblock \href {https://doi.org/10.3778/j.issn.1002-8331.2401-0193}
+  {\path{doi:10.3778/j.issn.1002-8331.2401-0193}}.
+
+\bibitem{ZHEXT03Li2025}
+李子烨, 乔钢柱,
+  {结合因果卷积的非平稳学习倒置{Transformer}的时间序列预测模型
+  [In Chinese]}, 计算机系统应用 34~(4) (2025) 184--194.
+\newblock \href {https://doi.org/10.15888/j.cnki.csa.009806}
+  {\path{doi:10.15888/j.cnki.csa.009806}}.
+
+\bibitem{Yang_2024_EMDLeakage}
+X.~Yang, J.~Li, X.~Jiang,
+  \href{http://dx.doi.org/10.1038/s41598-024-80018-9}{{Research on information
+  leakage in time series prediction based on empirical mode decomposition}},
+  Scientific Reports 14~(1) (2024).
+\newblock \href {https://doi.org/10.1038/s41598-024-80018-9}
+  {\path{doi:10.1038/s41598-024-80018-9}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1038/s41598-024-80018-9}
+
+\bibitem{Passalis_2020_DAIN}
+N.~Passalis, A.~Tefas, J.~Kanniainen, M.~Gabbouj, A.~Iosifidis,
+  \href{http://dx.doi.org/10.1109/tnnls.2019.2944933}{{Deep Adaptive Input
+  Normalization for Time Series Forecasting}}, IEEE Transactions on Neural
+  Networks and Learning Systems 31~(9) (2020) 3760–3765.
+\newblock \href {https://doi.org/10.1109/tnnls.2019.2944933}
+  {\path{doi:10.1109/tnnls.2019.2944933}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/tnnls.2019.2944933}
+
+\bibitem{Fan_2023_DishTS}
+W.~Fan, P.~Wang, D.~Wang, D.~Wang, Y.~Zhou, Y.~Fu,
+  \href{http://dx.doi.org/10.1609/aaai.v37i6.25914}{{Dish-TS: A General
+  Paradigm for Alleviating Distribution Shift in Time Series Forecasting}},
+  Proceedings of the AAAI Conference on Artificial Intelligence 37~(6) (2023)
+  7522–7529.
+\newblock \href {https://doi.org/10.1609/aaai.v37i6.25914}
+  {\path{doi:10.1609/aaai.v37i6.25914}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v37i6.25914}
+
+\bibitem{Liu_2022_NTT}
+Y.~Liu, H.~Wu, J.~Wang, M.~Long,
+  \href{http://dx.doi.org/10.52202/068431-0718}{{Non-Stationary Transformers:
+  Exploring the Stationarity in Time Series Forecasting}}, in: Advances in
+  Neural Information Processing Systems 35, NeurIPS 2022, Neural Information
+  Processing Systems Foundation, Inc. (NeurIPS), 2022, p. 9881–9893.
+\newblock \href {https://doi.org/10.52202/068431-0718}
+  {\path{doi:10.52202/068431-0718}}.
+\newline\urlprefix\url{http://dx.doi.org/10.52202/068431-0718}
+
+\bibitem{Ye_2024_FAN}
+W.~Ye, S.~Deng, Q.~Zou, N.~Gui,
+  \href{http://dx.doi.org/10.52202/079017-0985}{{Frequency Adaptive
+  Normalization For Non-stationary Time Series Forecasting}}, in: Advances in
+  Neural Information Processing Systems 37, NeurIPS 2024, Neural Information
+  Processing Systems Foundation, Inc. (NeurIPS), 2024, p. 31350–31379.
+\newblock \href {https://doi.org/10.52202/079017-0985}
+  {\path{doi:10.52202/079017-0985}}.
+\newline\urlprefix\url{http://dx.doi.org/10.52202/079017-0985}
+
+\bibitem{Guan_2026_FEAN}
+Q.~Guan, Y.~Guo, L.~Luo, L.~Duan,
+  \href{http://dx.doi.org/10.1007/978-981-92-3391-5_17}{{Frequency Energy
+  Adaptive Normalization for Non-Stationary Time Series Forecasting}}, in:
+  Advanced Intelligent Computing Technology and Applications, Springer Nature
+  Singapore, 2026, p. 203–214.
+\newblock \href {https://doi.org/10.1007/978-981-92-3391-5_17}
+  {\path{doi:10.1007/978-981-92-3391-5_17}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/978-981-92-3391-5_17}
+
+\bibitem{Dai_2024_DDN}
+T.~Dai, B.~Wu, P.~Liu, N.~Li, X.~Yuerong, S.-T. Xia, Z.~Zhu,
+  \href{http://dx.doi.org/10.52202/079017-3444}{{DDN: Dual-domain Dynamic
+  Normalization for Non-stationary Time Series Forecasting}}, in: Advances in
+  Neural Information Processing Systems 37, NeurIPS 2024, Neural Information
+  Processing Systems Foundation, Inc. (NeurIPS), 2024, p. 108490–108517.
+\newblock \href {https://doi.org/10.52202/079017-3444}
+  {\path{doi:10.52202/079017-3444}}.
+\newline\urlprefix\url{http://dx.doi.org/10.52202/079017-3444}
+
+\bibitem{Fan_2024_DFDL}
+W.~Fan, K.~Yi, H.~Ye, Z.~Ning, Q.~Zhang, N.~An,
+  \href{http://dx.doi.org/10.24963/ijcai.2024/436}{{Deep Frequency Derivative
+  Learning for Non-stationary Time Series Forecasting}}, in: Proceedings of the
+  Thirty-Third International Joint Conference on Artificial Intelligence,
+  IJCAI-2024, International Joint Conferences on Artificial Intelligence
+  Organization, 2024, p. 3944–3952.
+\newblock \href {https://doi.org/10.24963/ijcai.2024/436}
+  {\path{doi:10.24963/ijcai.2024/436}}.
+\newline\urlprefix\url{http://dx.doi.org/10.24963/ijcai.2024/436}
+
+\bibitem{Fan_2025_INFlow}
+W.~Fan, S.~Zheng, P.~Wang, R.~Xie, K.~Yi, Q.~Zhang, J.~Bian, Y.~Fu,
+  \href{http://dx.doi.org/10.1145/3690624.3709260}{{IN-Flow: Instance
+  Normalization Flow for Non-stationary Time Series Forecasting}}, in:
+  Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data
+  Mining V.1, KDD ’25, ACM, 2025, p. 295–306.
+\newblock \href {https://doi.org/10.1145/3690624.3709260}
+  {\path{doi:10.1145/3690624.3709260}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3690624.3709260}
+
+\bibitem{Duan_2023_HypernetDistShift}
+Y.~Duan, Z.~He, L.~Zhou, H.~Thiele, S.~Rao,
+  \href{https://doi.org/10.1109/icpads56603.2022.00121}{{Combating Distribution
+  Shift for Accurate Time Series Forecasting via Hypernetworks}}, in: 2022 IEEE
+  28th International Conference on Parallel and Distributed Systems (ICPADS),
+  IEEE, 2022, pp. 900--907, proceedings published January 2023.
+\newblock \href {https://doi.org/10.1109/icpads56603.2022.00121}
+  {\path{doi:10.1109/icpads56603.2022.00121}}.
+\newline\urlprefix\url{https://doi.org/10.1109/icpads56603.2022.00121}
+
+\bibitem{Deng_2021_STNorm}
+J.~Deng, X.~Chen, R.~Jiang, X.~Song, I.~W. Tsang,
+  \href{http://dx.doi.org/10.1145/3447548.3467330}{{ST-Norm: Spatial and
+  Temporal Normalization for Multi-variate Time Series Forecasting}}, in:
+  Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery \& Data
+  Mining, KDD ’21, ACM, 2021, p. 269–278.
+\newblock \href {https://doi.org/10.1145/3447548.3467330}
+  {\path{doi:10.1145/3447548.3467330}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3447548.3467330}
+
+\bibitem{Deng_2023_TTSNorm}
+M.~Deng, Y.~Deng, M.~Yin, R.~Jiang, X.~Song,
+  \href{https://doi.org/10.1145/3605894}{{TTS-Norm: Forecasting Tensor Time
+  Series via Multi-Way Normalization}}, ACM Transactions on Knowledge Discovery
+  from Data 18 (2023) 1--25.
+\newblock \href {https://doi.org/10.1145/3605894} {\path{doi:10.1145/3605894}}.
+\newline\urlprefix\url{https://doi.org/10.1145/3605894}
+
+\bibitem{Ma_2024_UMixer}
+X.~Ma, X.~Li, L.~Fang, T.~Zhao, C.~Zhang,
+  \href{http://dx.doi.org/10.1609/aaai.v38i13.29337}{{U-Mixer: An Unet-Mixer
+  Architecture with Stationarity Correction for Time Series Forecasting}},
+  Proceedings of the AAAI Conference on Artificial Intelligence 38~(13) (2024)
+  14255–14262.
+\newblock \href {https://doi.org/10.1609/aaai.v38i13.29337}
+  {\path{doi:10.1609/aaai.v38i13.29337}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v38i13.29337}
+
+\bibitem{Wang_2024_VHT}
+M.~Wang, W.~Chen, B.~Chen,
+  \href{http://dx.doi.org/10.1609/aaai.v38i14.29483}{{Considering Nonstationary
+  within Multivariate Time Series with Variational Hierarchical Transformer for
+  Forecasting}}, Proceedings of the AAAI Conference on Artificial Intelligence
+  38~(14) (2024) 15563–15570.
+\newblock \href {https://doi.org/10.1609/aaai.v38i14.29483}
+  {\path{doi:10.1609/aaai.v38i14.29483}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v38i14.29483}
+
+\bibitem{He_2025_RobustMTS}
+H.~He, Q.~Zhang, K.~Yi, X.~Xue, S.~Wang, L.~Hu, L.~Cao,
+  \href{http://dx.doi.org/10.1109/tnnls.2025.3593156}{{Robust Multivariate Time
+  Series Forecasting Against Intraseries and Interseries Transitional Shift}},
+  IEEE Transactions on Neural Networks and Learning Systems 36~(12) (2025)
+  20357–20370.
+\newblock \href {https://doi.org/10.1109/tnnls.2025.3593156}
+  {\path{doi:10.1109/tnnls.2025.3593156}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/tnnls.2025.3593156}
+
+\bibitem{Sonmezer_2026_CANet}
+M.~Sonmezer, S.~Ertekin,
+  \href{http://dx.doi.org/10.1016/j.neunet.2025.108495}{{CANet: ChronoAdaptive
+  network for enhanced long-term time series forecasting under
+  non-stationarity}}, Neural Networks 197 (2026) 108495.
+\newblock \href {https://doi.org/10.1016/j.neunet.2025.108495}
+  {\path{doi:10.1016/j.neunet.2025.108495}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.neunet.2025.108495}
+
+\bibitem{Sun_2025_PatchExperts}
+Y.~Sun, Z.~Xie, E.~Eldele, D.~Chen, Q.~Hu, M.~Wu,
+  \href{http://dx.doi.org/10.52202/085713-3071}{{Learning Pattern-Specific
+  Experts for Time Series Forecasting Under Patch-level Distribution Shift}},
+  in: Advances in Neural Information Processing Systems 38, NeurIPS 2025,
+  Neural Information Processing Systems Foundation, Inc. (NeurIPS), 2025, p.
+  101894–101928.
+\newblock \href {https://doi.org/10.52202/085713-3071}
+  {\path{doi:10.52202/085713-3071}}.
+\newline\urlprefix\url{http://dx.doi.org/10.52202/085713-3071}
+
+\bibitem{Petralia_2025_NILMFormer}
+A.~Petralia, P.~Charpentier, Y.~Kadhi, T.~Palpanas,
+  \href{http://dx.doi.org/10.1145/3711896.3737251}{{NILMFormer: Non-Intrusive
+  Load Monitoring that Accounts for Non-Stationarity}}, in: Proceedings of the
+  31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2, KDD
+  ’25, ACM, 2025, p. 4761–4772.
+\newblock \href {https://doi.org/10.1145/3711896.3737251}
+  {\path{doi:10.1145/3711896.3737251}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3711896.3737251}
+
+\bibitem{Xing_2025_S2LNet}
+Z.~Xing, \href{http://dx.doi.org/10.65286/icic.v21i4.56247}{{S2LNet: Review the
+  Non-Stationarity in Multivariate Time Series Forecasting}}, in: Poster Volume
+  1/3, the 2025 Twenty-First International Conference on Intelligent Computing
+  (ICIC 2025), ICIC, The Society of International Computing, 2025, pp. 1--10.
+\newblock \href {https://doi.org/10.65286/icic.v21i4.56247}
+  {\path{doi:10.65286/icic.v21i4.56247}}.
+\newline\urlprefix\url{http://dx.doi.org/10.65286/icic.v21i4.56247}
+
+\bibitem{Kim_2025_TAFAS}
+H.~Kim, S.~Kim, J.~Mok, S.~Yoon,
+  \href{http://dx.doi.org/10.1609/aaai.v39i17.33965}{{Battling the
+  Non-stationarity in Time Series Forecasting via Test-time Adaptation}},
+  Proceedings of the AAAI Conference on Artificial Intelligence 39~(17) (2025)
+  17868–17876.
+\newblock \href {https://doi.org/10.1609/aaai.v39i17.33965}
+  {\path{doi:10.1609/aaai.v39i17.33965}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1609/aaai.v39i17.33965}
+
+\bibitem{Zhao_2025_ProactiveAdapt}
+L.~Zhao, Y.~Shen, \href{http://dx.doi.org/10.1145/3690624.3709210}{{Proactive
+  Model Adaptation Against Concept Drift for Online Time Series Forecasting}},
+  in: Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and
+  Data Mining V.1, KDD ’25, ACM, 2025, p. 2020–2031.
+\newblock \href {https://doi.org/10.1145/3690624.3709210}
+  {\path{doi:10.1145/3690624.3709210}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3690624.3709210}
+
+\bibitem{Cai_2023_MemDA}
+Z.~Cai, R.~Jiang, X.~Yang, Z.~Wang, D.~Guo, H.~H. Kobayashi, X.~Song,
+  R.~Shibasaki, \href{https://doi.org/10.1145/3583780.3614962}{{MemDA:
+  Forecasting Urban Time Series with Memory-based Drift Adaptation}}, in:
+  Proceedings of the 32nd ACM International Conference on Information and
+  Knowledge Management, ACM, 2023, pp. 193--202.
+\newblock \href {https://doi.org/10.1145/3583780.3614962}
+  {\path{doi:10.1145/3583780.3614962}}.
+\newline\urlprefix\url{https://doi.org/10.1145/3583780.3614962}
+
+\bibitem{Das_2023_TiDE}
+A.~Das, W.~Kong, A.~Leach, S.~K. Mathur, R.~Sen, R.~Yu,
+  \href{https://openreview.net/forum?id=pCbC3aQB5W}{{Long-term Forecasting with
+  TiDE: Time-series Dense Encoder}}, Transactions on Machine Learning Research
+  (2023).
+\newline\urlprefix\url{https://openreview.net/forum?id=pCbC3aQB5W}
+
+\bibitem{Li_2026_OverStationBus}
+Z.~Li, B.~Yang, M.~Wang,
+  \href{http://dx.doi.org/10.1016/j.ait.2026.100080}{{Exploring
+  over-stationarization in deep learning-based bus/tram arrival time
+  prediction: Analysis and non-stationary effect recovery}}, Artificial
+  Intelligence for Transportation 8 (2026) 100080.
+\newblock \href {https://doi.org/10.1016/j.ait.2026.100080}
+  {\path{doi:10.1016/j.ait.2026.100080}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.ait.2026.100080}
+
+\bibitem{Walczewski_2024_StationarSolar}
+M.~J. Walczewski, H.~Wöhrle,
+  \href{http://dx.doi.org/10.3390/en17040844}{{Prediction of Electricity
+  Generation Using Onshore Wind and Solar Energy in Germany}}, Energies 17~(4)
+  (2024) 844.
+\newblock \href {https://doi.org/10.3390/en17040844}
+  {\path{doi:10.3390/en17040844}}.
+\newline\urlprefix\url{http://dx.doi.org/10.3390/en17040844}
+
+\bibitem{Chen_2024_SSMDetrend}
+J.~Chen, X.~Tan, S.~Rahardja, J.~Yang, S.~Rahardja,
+  \href{http://dx.doi.org/10.1109/lsp.2024.3438078}{{Joint Selective State
+  Space Model and Detrending for Robust Time Series Anomaly Detection}}, IEEE
+  Signal Processing Letters 31 (2024) 2050–2054.
+\newblock \href {https://doi.org/10.1109/lsp.2024.3438078}
+  {\path{doi:10.1109/lsp.2024.3438078}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/lsp.2024.3438078}
+
+\bibitem{Cabral_2026_FinNonStationarity}
+D.~M. Cabral, A.~M. Lima, G.~H. Oliveira, A.~L. Oliveira,
+  \href{http://dx.doi.org/10.1016/j.neucom.2026.134647}{{Non-stationarity in
+  financial time series: A taxonomy-based survey of drift detection,
+  adaptation, and evaluation}}, Neurocomputing 703 (2026) 134647.
+\newblock \href {https://doi.org/10.1016/j.neucom.2026.134647}
+  {\path{doi:10.1016/j.neucom.2026.134647}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.neucom.2026.134647}
+
+\bibitem{Wu_2026_OODSurvey}
+X.~Wu, F.~Teng, X.~Li, J.~Zhang, Q.~Duan, T.~Li,
+  \href{http://dx.doi.org/10.1016/j.inffus.2026.104336}{{Out-of-Distribution
+  Generalization in Time Series: A Survey}}, Information Fusion 133 (2026)
+  104336.
+\newblock \href {https://doi.org/10.1016/j.inffus.2026.104336}
+  {\path{doi:10.1016/j.inffus.2026.104336}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.inffus.2026.104336}
+
+\bibitem{Zhou_2026_StationarityRAG}
+S.~Zhou, H.~Schöner, Z.~Wu, E.~Fouché, I.~Wilson, S.~Wang,
+  \href{http://dx.doi.org/10.1145/3770855.3817813}{{Stationarity-Aware
+  Retrieval-Augmented Time Series Forecasting}}, in: Proceedings of the 32nd
+  ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2, ACM, 2026,
+  p. 6875–6886.
+\newblock \href {https://doi.org/10.1145/3770855.3817813}
+  {\path{doi:10.1145/3770855.3817813}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1145/3770855.3817813}
+
+\bibitem{Gul_2026_DiffLSTM}
+L.~Gul, E.~Y. Haliloglu, H.~Sevgi, N.~Dogan, M.~H. Berument,
+  \href{http://dx.doi.org/10.1007/s00521-026-12369-5}{{Enhancing LSTM
+  performance for financial time series forecasting: the differencing approach
+  - Diff-LSTM}}, Neural Computing and Applications 38~(15) (2026).
+\newblock \href {https://doi.org/10.1007/s00521-026-12369-5}
+  {\path{doi:10.1007/s00521-026-12369-5}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s00521-026-12369-5}
+
+\bibitem{SuarezCetrulo_2023_RecurringDriftSurvey}
+A.~L. Suárez-Cetrulo, D.~Quintana, A.~Cervantes,
+  \href{http://dx.doi.org/10.1016/j.eswa.2022.118934}{{A survey on machine
+  learning for recurring concept drifting data streams}}, Expert Systems with
+  Applications 213 (2023) 118934.
+\newblock \href {https://doi.org/10.1016/j.eswa.2022.118934}
+  {\path{doi:10.1016/j.eswa.2022.118934}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.eswa.2022.118934}
+
+\bibitem{Bayram_2022_DriftToDegradation}
+F.~Bayram, B.~S. Ahmed, A.~Kassler,
+  \href{http://dx.doi.org/10.1016/j.knosys.2022.108632}{{From concept drift to
+  model degradation: An overview on performance-aware drift detectors}},
+  Knowledge-Based Systems 245 (2022) 108632.
+\newblock \href {https://doi.org/10.1016/j.knosys.2022.108632}
+  {\path{doi:10.1016/j.knosys.2022.108632}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.knosys.2022.108632}
+
+\bibitem{Hinder_2024_ConceptDriftPartA}
+F.~Hinder, V.~Vaquet, B.~Hammer,
+  \href{http://dx.doi.org/10.3389/frai.2024.1330257}{{One or two things we know
+  about concept drift—a survey on monitoring in evolving environments. Part
+  A: detecting concept drift}}, Frontiers in Artificial Intelligence 7 (2024).
+\newblock \href {https://doi.org/10.3389/frai.2024.1330257}
+  {\path{doi:10.3389/frai.2024.1330257}}.
+\newline\urlprefix\url{http://dx.doi.org/10.3389/frai.2024.1330257}
+
+\bibitem{Yuan_2022_DriftAdaptDL}
+L.~Yuan, H.~Li, B.~Xia, C.~Gao, M.~Liu, W.~Yuan, X.~You,
+  \href{http://dx.doi.org/10.24963/ijcai.2022/788}{{Recent Advances in Concept
+  Drift Adaptation Methods for Deep Learning}}, in: Proceedings of the
+  Thirty-First International Joint Conference on Artificial Intelligence,
+  IJCAI-2022, International Joint Conferences on Artificial Intelligence
+  Organization, 2022, p. 5654–5661.
+\newblock \href {https://doi.org/10.24963/ijcai.2022/788}
+  {\path{doi:10.24963/ijcai.2022/788}}.
+\newline\urlprefix\url{http://dx.doi.org/10.24963/ijcai.2022/788}
+
+\bibitem{Mahdi_2024_DriftRoadmap}
+O.~A. Mahdi, N.~Ali, E.~Pardede, A.~Alazab, T.~Al-Quraishi, B.~Das,
+  \href{http://dx.doi.org/10.1109/access.2024.3358817}{{Roadmap of Concept
+  Drift Adaptation in Data Stream Mining, Years Later}}, IEEE Access 12 (2024)
+  21129–21146.
+\newblock \href {https://doi.org/10.1109/access.2024.3358817}
+  {\path{doi:10.1109/access.2024.3358817}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/access.2024.3358817}
+
+\bibitem{Liu_2021_RegionDriftEnsemble}
+A.~Liu, J.~Lu, G.~Zhang,
+  \href{http://dx.doi.org/10.1109/tnnls.2020.2978523}{{Diverse
+  Instance-Weighting Ensemble Based on Region Drift Disagreement for Concept
+  Drift Adaptation}}, IEEE Transactions on Neural Networks and Learning Systems
+  32~(1) (2021) 293–307.
+\newblock \href {https://doi.org/10.1109/tnnls.2020.2978523}
+  {\path{doi:10.1109/tnnls.2020.2978523}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/tnnls.2020.2978523}
+
+\bibitem{Li_2026_AffineMapping}
+Z.~Li, S.~Qi, Y.~Li, Z.~Xu,
+  \href{http://dx.doi.org/10.20935/acadai8236}{{Revisiting long-term time
+  series forecasting: an investigation on affine mapping}}, Academia AI and
+  Applications 2~(2) (2026).
+\newblock \href {https://doi.org/10.20935/acadai8236}
+  {\path{doi:10.20935/acadai8236}}.
+\newline\urlprefix\url{http://dx.doi.org/10.20935/acadai8236}
+
+\bibitem{Kreuzer_2025_UnpackTrend}
+T.~Kreuzer, J.~Zdravkovic, P.~Papapetrou,
+  \href{http://dx.doi.org/10.1007/s10618-025-01120-8}{{Unpacking the trend:
+  decomposition as a catalyst to enhance time series forecasting models}}, Data
+  Mining and Knowledge Discovery 39~(5) (2025).
+\newblock \href {https://doi.org/10.1007/s10618-025-01120-8}
+  {\path{doi:10.1007/s10618-025-01120-8}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1007/s10618-025-01120-8}
+
+\bibitem{Ye_2024_TNF}
+J.~Ye, B.~Zhao, D.~Liu,
+  \href{http://dx.doi.org/10.1109/indin58382.2024.10774257}{{Temporal
+  Normalization Flow for Probabilistic Time Series Forecasting}}, in: 2024 IEEE
+  22nd International Conference on Industrial Informatics (INDIN), IEEE, 2024,
+  p. 1–6.
+\newblock \href {https://doi.org/10.1109/indin58382.2024.10774257}
+  {\path{doi:10.1109/indin58382.2024.10774257}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1109/indin58382.2024.10774257}
+
+\bibitem{Aizpurua_2022_ProbRUL}
+J.~Aizpurua, B.~Stewart, S.~McArthur, M.~Penalba, M.~Barrenetxea, E.~Muxika,
+  J.~Ringwood,
+  \href{http://dx.doi.org/10.1016/j.ress.2022.108676}{{Probabilistic
+  forecasting informed failure prognostics framework for improved RUL
+  prediction under uncertainty: A transformer case study}}, Reliability
+  Engineering \& System Safety 226 (2022) 108676.
+\newblock \href {https://doi.org/10.1016/j.ress.2022.108676}
+  {\path{doi:10.1016/j.ress.2022.108676}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.ress.2022.108676}
+
+\bibitem{Sulaiman_2022_ResidentialEMD}
+S.~Sulaiman, P.~A. Jeyanthy, D.~Devaraj, K.~Shihabudheen,
+  \href{http://dx.doi.org/10.1016/j.compeleceng.2021.107663}{{A novel hybrid
+  short-term electricity forecasting technique for residential loads using
+  Empirical Mode Decomposition and Extreme Learning Machines}}, Computers and
+  Electrical Engineering 98 (2022) 107663.
+\newblock \href {https://doi.org/10.1016/j.compeleceng.2021.107663}
+  {\path{doi:10.1016/j.compeleceng.2021.107663}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.compeleceng.2021.107663}
+
+\bibitem{Li_2023_HeatLoadMEMD}
+Y.~Li, N.~Zhu, Y.~Hou,
+  \href{http://dx.doi.org/10.1016/j.buildenv.2023.110317}{{A novel hybrid model
+  for building heat load forecasting based on multivariate Empirical modal
+  decomposition}}, Building and Environment 237 (2023) 110317.
+\newblock \href {https://doi.org/10.1016/j.buildenv.2023.110317}
+  {\path{doi:10.1016/j.buildenv.2023.110317}}.
+\newline\urlprefix\url{http://dx.doi.org/10.1016/j.buildenv.2023.110317}
+
+\end{thebibliography}

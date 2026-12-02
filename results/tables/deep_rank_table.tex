@@ -1,0 +1,76 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lllrr@{}}
+\caption{Within-cell transform rankings in the deep-model track. Mean rank is computed over 30 replications for each model, horizon and transform; lower is better. Top-one share is the fraction of replications in which the transform had the lowest MASE within its DGP and horizon.}\label{tab:deep-rank}\\\toprule
+Model & $h$ & Transform & Mean rank & Top-one share (\%) \\
+\midrule
+\endfirsthead
+\toprule
+Model & $h$ & Transform & Mean rank & Top-one share (\%) \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+GRU & 4 & difference & $4.465$ & $15.74$ \\
+GRU & 4 & stl\_\hspace{0pt}detrend & $4.526$ & $13.15$ \\
+GRU & 4 & linear\_\hspace{0pt}detrend & $4.828$ & $13.52$ \\
+GRU & 4 & log+difference & $4.878$ & $13.33$ \\
+GRU & 4 & none & $5.359$ & $4.81$ \\
+GRU & 4 & boxcox & $5.660$ & $7.61$ \\
+GRU & 4 & log & $5.943$ & $7.96$ \\
+GRU & 4 & seasonal\_\hspace{0pt}difference & $6.089$ & $13.52$ \\
+GRU & 4 & fractional\_\hspace{0pt}difference & $6.165$ & $4.81$ \\
+GRU & 4 & log+seasonal\_\hspace{0pt}difference & $7.080$ & $5.56$ \\
+GRU & 12 & difference & $4.187$ & $20.19$ \\
+GRU & 12 & stl\_\hspace{0pt}detrend & $4.419$ & $18.33$ \\
+GRU & 12 & linear\_\hspace{0pt}detrend & $4.922$ & $10.56$ \\
+GRU & 12 & log+difference & $5.067$ & $13.70$ \\
+GRU & 12 & none & $5.222$ & $5.19$ \\
+GRU & 12 & boxcox & $5.535$ & $5.20$ \\
+GRU & 12 & log & $5.750$ & $7.59$ \\
+GRU & 12 & fractional\_\hspace{0pt}difference & $5.946$ & $5.00$ \\
+GRU & 12 & seasonal\_\hspace{0pt}difference & $6.374$ & $6.85$ \\
+GRU & 12 & log+seasonal\_\hspace{0pt}difference & $7.561$ & $7.41$ \\
+GRU & 24 & difference & $4.287$ & $22.41$ \\
+GRU & 24 & stl\_\hspace{0pt}detrend & $4.507$ & $16.48$ \\
+GRU & 24 & none & $5.144$ & $4.63$ \\
+GRU & 24 & log+difference & $5.150$ & $12.22$ \\
+GRU & 24 & linear\_\hspace{0pt}detrend & $5.422$ & $10.37$ \\
+GRU & 24 & boxcox & $5.450$ & $6.11$ \\
+GRU & 24 & log & $5.531$ & $8.89$ \\
+GRU & 24 & fractional\_\hspace{0pt}difference & $5.865$ & $6.30$ \\
+GRU & 24 & seasonal\_\hspace{0pt}difference & $6.307$ & $7.41$ \\
+GRU & 24 & log+seasonal\_\hspace{0pt}difference & $7.335$ & $5.19$ \\
+MLP & 4 & stl\_\hspace{0pt}detrend & $4.394$ & $16.30$ \\
+MLP & 4 & difference & $4.678$ & $17.59$ \\
+MLP & 4 & linear\_\hspace{0pt}detrend & $4.743$ & $12.59$ \\
+MLP & 4 & log+difference & $5.050$ & $12.96$ \\
+MLP & 4 & none & $5.128$ & $5.74$ \\
+MLP & 4 & boxcox & $5.678$ & $4.44$ \\
+MLP & 4 & log & $5.981$ & $7.22$ \\
+MLP & 4 & seasonal\_\hspace{0pt}difference & $6.207$ & $12.04$ \\
+MLP & 4 & fractional\_\hspace{0pt}difference & $6.278$ & $6.11$ \\
+MLP & 4 & log+seasonal\_\hspace{0pt}difference & $6.863$ & $5.00$ \\
+MLP & 12 & stl\_\hspace{0pt}detrend & $4.113$ & $24.07$ \\
+MLP & 12 & linear\_\hspace{0pt}detrend & $4.498$ & $15.19$ \\
+MLP & 12 & none & $4.928$ & $4.81$ \\
+MLP & 12 & difference & $4.985$ & $13.33$ \\
+MLP & 12 & boxcox & $5.579$ & $5.19$ \\
+MLP & 12 & log+difference & $5.622$ & $10.93$ \\
+MLP & 12 & log & $5.767$ & $7.41$ \\
+MLP & 12 & fractional\_\hspace{0pt}difference & $6.081$ & $4.44$ \\
+MLP & 12 & seasonal\_\hspace{0pt}difference & $6.322$ & $8.89$ \\
+MLP & 12 & log+seasonal\_\hspace{0pt}difference & $7.096$ & $5.74$ \\
+MLP & 24 & stl\_\hspace{0pt}detrend & $4.313$ & $18.15$ \\
+MLP & 24 & linear\_\hspace{0pt}detrend & $4.602$ & $16.48$ \\
+MLP & 24 & none & $4.739$ & $7.41$ \\
+MLP & 24 & difference & $5.054$ & $16.30$ \\
+MLP & 24 & boxcox & $5.447$ & $6.12$ \\
+MLP & 24 & log & $5.635$ & $7.78$ \\
+MLP & 24 & log+difference & $5.833$ & $10.19$ \\
+MLP & 24 & fractional\_\hspace{0pt}difference & $5.943$ & $3.33$ \\
+MLP & 24 & seasonal\_\hspace{0pt}difference & $6.311$ & $9.63$ \\
+MLP & 24 & log+seasonal\_\hspace{0pt}difference & $7.115$ & $4.63$ \\
+\end{longtable}
+\endgroup

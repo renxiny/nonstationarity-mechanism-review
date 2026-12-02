@@ -1,0 +1,3 @@
+search_id,theme,database,year_window,sample_n_records,openalex_id_present_n,doi_present_n,arxiv_id_present_n,title_key_present_n,abstract_present_n,abstract_missing_n,keywords_present_n,venue_present_n,dedup_key_nonempty_n,dedup_key_missing_n,dedup_unique_records_n,dedup_auto_merged_n,title_year_review_queue_n
+P-T4-OA-2015-2026,T4,OpenAlex,2015-2026,200,200,192,38,200,159,41,197,194,200,0,200,0,0
+P-T4-OA-2024-2026,T4,OpenAlex,2024-2026,200,200,192,38,200,159,41,197,194,200,0,200,0,0

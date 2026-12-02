@@ -1,0 +1,26 @@
+V2 RELEASE VERIFICATION
+=======================
+Checks executed: 1965
+Status: PASS
+
+All mechanical checks passed.
+
+V2 COUNTS
+Family: {'F1': 24, 'F2': 23, 'F2+F4': 2, 'F3': 23, 'F4': 23, 'F5 (out-of-family)': 3}
+Axis 1: {'component-level': 44, 'frequency-band': 7, 'global-instance': 15, 'local-slice': 7, 'n/a': 1, 'n/a (evidence)': 20, 'n/a (out-of-family)': 3, 'none': 1}
+Axis 2: {'alignment (out-of-family)': 3, 'n/a': 1, 'n/a (evidence)': 20, 'none': 1, 'position-scale': 22, 'spectral-phase': 7, 'trend-seasonal': 44}
+Axis 3: {'affine': 13, 'component-recombination': 44, 'distribution-parameter': 2, 'frequency-band-recomposition': 7, 'identity': 1, 'n/a': 1, 'n/a (evidence)': 20, 'n/a (out-of-family)': 3, 'state-recursion': 7}
+Grade: {'-': 25, 'I': 8, 'II': 7, 'III': 58}
+Layer: {'--': 66, 'L1': 11, 'L2': 4, 'L3': 10, 'L4': 7}
+
+KAPPA ROUND 2
+Family: 1.000000
+Axis1: 1.000000
+Axis2: 1.000000
+Axis3: 1.000000
+Grade: 1.000000
+Layer: 1.000000
+Overall (pooled): 1.000000
+
+Crosswalk SHA-256: 7C4C6B087DD6198D3391AC4B9FCCDC53AEA7A751B4FE9E409F9C203C65BBF79B
+Independent human inter-coder reliability: NOT COMPLETED (release limitation).

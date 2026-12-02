@@ -1,0 +1,70 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}lllrrrr@{}}
+\caption{Deep-model effects by generating-process class. Classes with fewer than two replicate-level effects are not bootstrapped and therefore do not enter the 54-row class table.}\label{tab:deep-class-effects}\\\toprule
+Model & $h$ & Class & Effect & 95\% CI & MCSE & $p_{\mathrm{BH}}$ \\
+\midrule
+\endfirsthead
+\toprule
+Model & $h$ & Class & Effect & 95\% CI & MCSE & $p_{\mathrm{BH}}$ \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+GRU & 4 & difference\_\hspace{0pt}stat & $1.264$ & $[0.976,\,1.574]$ & $0.154$ & $<0.001$ \\
+GRU & 4 & fractional & $0.062$ & $[0.007,\,0.118]$ & $0.029$ & 0.036 \\
+GRU & 4 & heteroscedastic & $0.094$ & $[0.032,\,0.161]$ & $0.033$ & 0.002 \\
+GRU & 4 & heteroscedastic\_\hspace{0pt}trend & $0.163$ & $[0.080,\,0.247]$ & $0.043$ & $<0.001$ \\
+GRU & 4 & near\_\hspace{0pt}unit\_\hspace{0pt}root & $0.462$ & $[0.308,\,0.623]$ & $0.082$ & $<0.001$ \\
+GRU & 4 & seasonal\_\hspace{0pt}stationary & $-0.030$ & $[-0.140,\,0.079]$ & $0.056$ & 0.617 \\
+GRU & 4 & seasonal\_\hspace{0pt}unit\_\hspace{0pt}root & $0.426$ & $[0.331,\,0.527]$ & $0.052$ & $<0.001$ \\
+GRU & 4 & structural\_\hspace{0pt}break & $2.956$ & $[2.587,\,3.346]$ & $0.197$ & $<0.001$ \\
+GRU & 4 & trend\_\hspace{0pt}stationary & $2.346$ & $[2.141,\,2.549]$ & $0.107$ & $<0.001$ \\
+GRU & 12 & difference\_\hspace{0pt}stat & $2.329$ & $[1.817,\,2.853]$ & $0.267$ & $<0.001$ \\
+GRU & 12 & fractional & $0.060$ & $[0.015,\,0.101]$ & $0.022$ & 0.013 \\
+GRU & 12 & heteroscedastic & $0.102$ & $[0.060,\,0.144]$ & $0.022$ & $<0.001$ \\
+GRU & 12 & heteroscedastic\_\hspace{0pt}trend & $0.142$ & $[0.084,\,0.194]$ & $0.029$ & $<0.001$ \\
+GRU & 12 & near\_\hspace{0pt}unit\_\hspace{0pt}root & $0.703$ & $[0.457,\,0.969]$ & $0.133$ & $<0.001$ \\
+GRU & 12 & seasonal\_\hspace{0pt}stationary & $0.002$ & $[-0.067,\,0.070]$ & $0.036$ & 0.959 \\
+GRU & 12 & seasonal\_\hspace{0pt}unit\_\hspace{0pt}root & $0.505$ & $[0.429,\,0.586]$ & $0.042$ & $<0.001$ \\
+GRU & 12 & structural\_\hspace{0pt}break & $4.901$ & $[4.627,\,5.186]$ & $0.145$ & $<0.001$ \\
+GRU & 12 & trend\_\hspace{0pt}stationary & $3.749$ & $[3.546,\,3.952]$ & $0.104$ & $<0.001$ \\
+GRU & 24 & difference\_\hspace{0pt}stat & $3.504$ & $[2.735,\,4.326]$ & $0.414$ & $<0.001$ \\
+GRU & 24 & fractional & $0.098$ & $[0.056,\,0.139]$ & $0.022$ & $<0.001$ \\
+GRU & 24 & heteroscedastic & $0.136$ & $[0.098,\,0.177]$ & $0.020$ & $<0.001$ \\
+GRU & 24 & heteroscedastic\_\hspace{0pt}trend & $0.097$ & $[0.039,\,0.155]$ & $0.030$ & $<0.001$ \\
+GRU & 24 & near\_\hspace{0pt}unit\_\hspace{0pt}root & $0.694$ & $[0.447,\,0.935]$ & $0.127$ & $<0.001$ \\
+GRU & 24 & seasonal\_\hspace{0pt}stationary & $0.056$ & $[0.002,\,0.122]$ & $0.032$ & 0.045 \\
+GRU & 24 & seasonal\_\hspace{0pt}unit\_\hspace{0pt}root & $0.565$ & $[0.510,\,0.620]$ & $0.029$ & $<0.001$ \\
+GRU & 24 & structural\_\hspace{0pt}break & $1.387$ & $[-0.911,\,3.581]$ & $1.167$ & 0.256 \\
+GRU & 24 & trend\_\hspace{0pt}stationary & $1.520$ & $[1.327,\,1.709]$ & $0.099$ & $<0.001$ \\
+MLP & 4 & difference\_\hspace{0pt}stat & $1.862$ & $[1.514,\,2.230]$ & $0.184$ & $<0.001$ \\
+MLP & 4 & fractional & $0.067$ & $[0.005,\,0.128]$ & $0.032$ & 0.042 \\
+MLP & 4 & heteroscedastic & $0.219$ & $[0.140,\,0.307]$ & $0.044$ & $<0.001$ \\
+MLP & 4 & heteroscedastic\_\hspace{0pt}trend & $0.282$ & $[0.169,\,0.395]$ & $0.058$ & $<0.001$ \\
+MLP & 4 & near\_\hspace{0pt}unit\_\hspace{0pt}root & $0.650$ & $[0.458,\,0.849]$ & $0.101$ & $<0.001$ \\
+MLP & 4 & seasonal\_\hspace{0pt}stationary & $0.044$ & $[-0.062,\,0.156]$ & $0.056$ & 0.447 \\
+MLP & 4 & seasonal\_\hspace{0pt}unit\_\hspace{0pt}root & $0.237$ & $[0.157,\,0.322]$ & $0.043$ & $<0.001$ \\
+MLP & 4 & structural\_\hspace{0pt}break & $1.540$ & $[1.191,\,1.884]$ & $0.179$ & $<0.001$ \\
+MLP & 4 & trend\_\hspace{0pt}stationary & $1.163$ & $[1.032,\,1.297]$ & $0.068$ & $<0.001$ \\
+MLP & 12 & difference\_\hspace{0pt}stat & $2.741$ & $[2.169,\,3.316]$ & $0.299$ & $<0.001$ \\
+MLP & 12 & fractional & $0.123$ & $[0.065,\,0.173]$ & $0.028$ & $<0.001$ \\
+MLP & 12 & heteroscedastic & $0.257$ & $[0.180,\,0.342]$ & $0.043$ & $<0.001$ \\
+MLP & 12 & heteroscedastic\_\hspace{0pt}trend & $0.256$ & $[0.185,\,0.327]$ & $0.037$ & $<0.001$ \\
+MLP & 12 & near\_\hspace{0pt}unit\_\hspace{0pt}root & $0.798$ & $[0.466,\,1.145]$ & $0.177$ & $<0.001$ \\
+MLP & 12 & seasonal\_\hspace{0pt}stationary & $0.002$ & $[-0.064,\,0.067]$ & $0.034$ & 0.959 \\
+MLP & 12 & seasonal\_\hspace{0pt}unit\_\hspace{0pt}root & $0.357$ & $[0.309,\,0.412]$ & $0.027$ & $<0.001$ \\
+MLP & 12 & structural\_\hspace{0pt}break & $1.799$ & $[1.363,\,2.223]$ & $0.223$ & $<0.001$ \\
+MLP & 12 & trend\_\hspace{0pt}stationary & $1.093$ & $[0.943,\,1.241]$ & $0.077$ & $<0.001$ \\
+MLP & 24 & difference\_\hspace{0pt}stat & $4.013$ & $[3.198,\,4.842]$ & $0.432$ & $<0.001$ \\
+MLP & 24 & fractional & $0.136$ & $[0.080,\,0.187]$ & $0.028$ & $<0.001$ \\
+MLP & 24 & heteroscedastic & $0.263$ & $[0.196,\,0.337]$ & $0.037$ & $<0.001$ \\
+MLP & 24 & heteroscedastic\_\hspace{0pt}trend & $0.246$ & $[0.167,\,0.331]$ & $0.043$ & $<0.001$ \\
+MLP & 24 & near\_\hspace{0pt}unit\_\hspace{0pt}root & $0.927$ & $[0.581,\,1.292]$ & $0.185$ & $<0.001$ \\
+MLP & 24 & seasonal\_\hspace{0pt}stationary & $0.069$ & $[0.006,\,0.136]$ & $0.034$ & 0.037 \\
+MLP & 24 & seasonal\_\hspace{0pt}unit\_\hspace{0pt}root & $0.475$ & $[0.406,\,0.559]$ & $0.040$ & $<0.001$ \\
+MLP & 24 & structural\_\hspace{0pt}break & $11.976$ & $[10.246,\,13.769]$ & $0.928$ & $<0.001$ \\
+MLP & 24 & trend\_\hspace{0pt}stationary & $3.893$ & $[3.482,\,4.293]$ & $0.212$ & $<0.001$ \\
+\end{longtable}
+\endgroup

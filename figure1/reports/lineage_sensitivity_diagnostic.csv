@@ -1,0 +1,6 @@
+﻿variant,deep_anchors,status,universe,deep_pool,signal_pool,cross_lineage,cs_deep,cs_signal,cs_cross,null_expectation,K,lower_tail_p,seed,reason
+S0,NTT;SAN;FAN;DishTS,evaluated,34212,1803,32452,43,1111,3740,20,1509.4940167439206,10000,9.999000099990002e-05,20261119,
+S1,RevIN,not_evaluable,,,,,,,,,,,,No frozen 2026-11-19 citing-work set for RevIN in data/r21; live API results were not substituted.
+S2,RevIN;DLinear,not_evaluable,,,,,,,,,,,,No frozen 2026-11-19 citing-work sets for RevIN or DLinear in data/r21; live API results were not substituted.
+S3,NTT,evaluated,33935,1521,32452,38,938,3740,19,1307.9494530440782,10000,9.999000099990002e-05,20261119,
+S4,SAN,evaluated,32630,184,32452,6,143,3740,4,178.60719481898036,10000,9.999000099990002e-05,20261119,

@@ -1,0 +1,157 @@
+{
+  "status": "pass",
+  "generated_by": "corpus_audit/scripts/verify_figure1_counts.py",
+  "source_files": [
+    "corpus_audit/scripts/build_figure1.py",
+    "data/r21/pool_summary.json",
+    "data/r21/citation_basic.json",
+    "data/r21/citation_stratified.json"
+  ],
+  "checks": [
+    {
+      "check": "frozen input files exist",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "citation pool counts",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "Computer Science stratum",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "cross-lineage subset relation",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "conditional deep-pool rate",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "conditional signal-pool rate",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "path B descriptive-only build",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "path B inference statement",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "anchor cited-by counts",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "build report agrees with frozen inputs",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "43/20 shared-numerator statement",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "Figure 1 outputs exist and are non-empty",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG font sizes are explicit",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "minimum SVG font size",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG font family",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG excludes statistical text: p < 0.0001",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG excludes statistical text: p<0.0001",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG excludes statistical text: Monte Carlo",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG excludes statistical text: stratified independent-label",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "SVG excludes statistical text: expected null",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "build script exists",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "declared minimum source font size",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "build report declares 7pt",
+      "status": "pass",
+      "detail": "verified"
+    },
+    {
+      "check": "outputs are not older than inputs",
+      "status": "pass",
+      "detail": "verified"
+    }
+  ],
+  "failures": [],
+  "metrics": {
+    "universe": 34212,
+    "deep_pool": 1803,
+    "signal_pool": 32452,
+    "cross_lineage": 43,
+    "computer_science_deep": 1111,
+    "computer_science_signal": 3740,
+    "computer_science_cross_lineage": 20,
+    "deep_rate": 0.018001800180018002,
+    "signal_rate": 0.0053475935828877,
+    "analysis_path": "B",
+    "inference": "Descriptive counts and proportions only; no hypothesis test.",
+    "node_counts": {
+      "EMD": 25024,
+      "VMD": 9552,
+      "CEEMDAN": 3255,
+      "NTT": 1521,
+      "DishTS": 265,
+      "FAN": 139,
+      "SAN": 184
+    },
+    "minimum_svg_font_size_px": 7.0,
+    "declared_minimum_font_size_pt": 7.0
+  }
+}

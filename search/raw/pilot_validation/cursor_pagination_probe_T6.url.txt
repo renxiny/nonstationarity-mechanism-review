@@ -1,0 +1,2 @@
+https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%28%22cost-sensitive+forecasting%22+OR+%22decision-focused+learning%22+OR+%22predict-then-optimize%22+OR+regret+OR+utility+OR+newsvendor+OR+inventory%29+AND+%28%22time+series+forecasting%22+OR+%22point+forecast%22+OR+%22point+forecasting%22%29+AND+%28non-stationary+OR+nonstationary+OR+decomposition+OR+normalization+OR+stationarization+OR+stationarity%29%29%2Cfrom_publication_date%3A2015-01-01%2Cto_publication_date%3A2026-12-31&per-page=200&cursor=%2A&sort=publication_date%3Adesc
+2026-11-25T11:56:10+00:00

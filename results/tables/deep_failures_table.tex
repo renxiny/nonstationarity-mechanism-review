@@ -1,0 +1,21 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}llllll@{}}
+\caption{All five unsuccessful deep-model cells under the primary success definition. Each failed after an inverse transform returned a non-finite forecast. These cells are not imputed or silently omitted.}\label{tab:deep-failures}\\\toprule
+DGP & Transform & Model & $h$ & Rep. & Status / reason \\
+\midrule
+\endfirsthead
+\toprule
+DGP & Transform & Model & $h$ & Rep. & Status / reason \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & boxcox & GRU & 4 & 20 & nonfinite\_\hspace{0pt}forecast; nonfinite\_\hspace{0pt}after\_\hspace{0pt}inverse\_\hspace{0pt}transform \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & boxcox & GRU & 12 & 20 & nonfinite\_\hspace{0pt}forecast; nonfinite\_\hspace{0pt}after\_\hspace{0pt}inverse\_\hspace{0pt}transform \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & boxcox & MLP & 12 & 20 & nonfinite\_\hspace{0pt}forecast; nonfinite\_\hspace{0pt}after\_\hspace{0pt}inverse\_\hspace{0pt}transform \\
+near\_\hspace{0pt}unit\_\hspace{0pt}root\_\hspace{0pt}99 & boxcox & MLP & 24 & 20 & nonfinite\_\hspace{0pt}forecast; nonfinite\_\hspace{0pt}after\_\hspace{0pt}inverse\_\hspace{0pt}transform \\
+random\_\hspace{0pt}walk & boxcox & GRU & 12 & 19 & nonfinite\_\hspace{0pt}forecast; nonfinite\_\hspace{0pt}after\_\hspace{0pt}inverse\_\hspace{0pt}transform \\
+\end{longtable}
+\endgroup

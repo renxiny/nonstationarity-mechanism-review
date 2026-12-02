@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}p{0.48\linewidth}rr@{}}
+\toprule
+Quantity & Estimate & 95\% bootstrap CI \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Panel A. Primary endpoints and the pre-specified trend case}}\\
+Matched transform vs none, win rate (\%) & $51.75$ & $[50.60,\,52.75]$ \\
+Mismatched transform vs none, including none, win rate (\%) & $33.94$ & $[33.39,\,34.47]$ \\
+Mismatched transform vs none, excluding none, win rate (\%) & $38.37$ & $[37.75,\,38.96]$ \\
+Mean MASE, matched transforms & $1.791$ & $[1.697,\,1.924]$ \\
+Mean MASE, mismatched transforms including none & $2.160$ & $[2.108,\,2.215]$ \\
+Mismatched minus matched MASE & $0.369$ & -- \\
+Linear trend: mean MASE without processing & $1.401$ & $[1.333,\,1.482]$ \\
+Linear trend: mean MASE with differencing & $0.857$ & $[0.796,\,0.922]$ \\
+Linear trend: differencing minus none & $-0.544$ & $[-0.602,\,-0.484]$ \\
+\midrule
+\multicolumn{3}{@{}l}{\textit{Panel B. Descriptive regret of five candidate selection rules}}\\
+Out-of-sample validation & $0.3557$ & $[0.3048,\,0.4093]$ \\
+Unit-root rule & $0.6663$ & $[0.6184,\,0.7372]$ \\
+Blanket detrending & $0.7492$ & $[0.6802,\,0.8706]$ \\
+No processing & $0.8681$ & $[0.8445,\,0.8932]$ \\
+Blanket differencing & $0.9255$ & $[0.8635,\,1.0069]$ \\
+\bottomrule
+\end{tabular}
+\caption{Classical-model track: primary endpoints and descriptive selector regret. Win rates compare each non-identity transform with the same cell's no-processing forecast. The paper-facing mismatched definition includes the identity comparison, whereas the author-facing alternative excludes it; the two definitions are not interchangeable. Regret is the mean MASE above the ex-post best transform in each DGP--replication--horizon row. It is a within-study selection diagnostic, not a decision utility. Intervals are percentile intervals from 2{,}000 replication bootstraps.}
+\label{tab:classic-summary}
+\end{table}

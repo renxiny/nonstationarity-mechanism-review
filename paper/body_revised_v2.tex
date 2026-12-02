@@ -1,0 +1,425 @@
+\section{Review question, scope and evidence standard}
+\label{sec:intro}
+
+Forecasting papers commonly evaluate non-stationarity handling by asking whether preprocessing lowers an error metric. This question becomes too narrow when the forecast enters inventory control, maintenance scheduling, energy dispatch, risk screening or another downstream decision. A decision-maker also needs to know what information was removed and whether it can be restored. It needs to know what uncertainty remains, which structures drive the forecast, and whether the reported gain survives a protocol that respects temporal order. This review therefore asks: \emph{what can non-stationarity handling be shown to support, under which conditions, and with what evidence?}
+
+The review examines \textbf{non-stationarity handling mechanisms} rather than every operation applicable to a non-stationary series. Its two principal lineages are explicit structural decomposition, which includes empirical, variational, ensemble and learned approaches, and instance-level or adaptive normalization, including reversible instance normalization and its descendants. Time-warping alignment is treated as an orthogonal operation. The unit of analysis is the pipeline mechanism. Through this mechanism, a method removes a declared object, represents the retained series and returns a forecast to the original scale or time grid. This unit compares methods with different mathematics at the same contract position. It also distinguishes methods with the same name when their restoration rules differ.
+
+Classical differencing, detrending, Box--Cox and logarithmic transformations, STL, Holt--Winters, TBATS, singular-spectrum analysis and wavelet forecasting enter as background or cross-references \cite{CSURClassic2026,Ryan_2025_StochDetTrend}; they are not separate rows in the 97-source evidence table. A full-text audit of 50 Chinese-language studies retained 25 sources that met the final requirements: bibliographic verifiability, a closed object--sample--indicator description and a clear mechanism or evidence role. The 25 retained sources are integrated with the core by mechanism and evidence function, not by national literature. The frozen 97-source coding record remains unchanged. The extension corpus supplies comparative cases, counterexamples and application evidence for the substantive argument.
+
+\subsection{Research questions and evidence standard}
+\label{sec:questions}
+
+The review is organized around four research questions:
+\begin{enumerate}
+\item \textbf{RQ1. Mechanism.} Can decomposition and normalization be described by one operational contract without erasing differences in what they remove and how they restore it?
+\item \textbf{RQ2. Evidence boundary.} What does the literature directly measure about the benefit of non-stationarity handling, as distinct from what it demonstrates about mechanism or reports as an application result?
+\item \textbf{RQ3. Evaluation.} Which evaluation choices determine whether a reported benefit is comparable, leakage-free and attributable to the removal rather than to the surrounding model?
+\item \textbf{RQ4. Synthesis.} How is evidence distributed across mechanisms, task settings and study designs, and which comparisons remain unmeasured?
+\end{enumerate}
+Two further questions define the research agenda. \textbf{RQ5} concerns how fuzzy, rough-set, granular and evolutionary operators would interact with the contract. \textbf{RQ6} concerns how uncertainty, explanation faithfulness, calibration, cost sensitivity, regret and utility should be measured when a forecast supports a decision. The reviewed corpus supplies the vocabulary and part of the methodological basis for these questions. The corresponding empirical literature defines an extension agenda in Section~\ref{sec:agenda}.
+
+Every substantive statement is evaluated through three distinctions. A \textbf{reported result} is a finding attributed to a cited source or to the frozen local record. An \textbf{author synthesis} is an interpretation developed here, such as the remove--represent--restore contract. An \textbf{inference} combines evidence across sources, such as the claim that the marginal value of removal depends on what the forecasting model can represent internally. These distinctions keep application evidence from being presented as a controlled effect estimate and an agenda from being presented as a completed finding.
+
+Evidence is further classified by what a source can support. L1 records a measured forecasting benefit under stated conditions. L2 records a mechanism, taxonomy or application explanation. L3 records a design that encodes an applicability condition, and L4 records evaluation, leakage, benchmark or drift methodology. A source without an L1--L4 layer can still document a mechanism or application, but it does not supply a clean benefit estimate. The controlled classical-transform simulation in Section~\ref{sec:simulation} is reported separately. It tests the D1 matching logic on synthetic data as a mechanism analogue, not a real-data effect for either lineage.
+
+The review makes four contributions. First, it defines a \emph{remove--represent--restore} contract that makes four elements explicit: the removed object, the representation passed to the forecaster, the forecast-origin information set and the restoration map. Second, it grades restoration as observed-coordinate exact, approximate or structurally re-predicted. These grades are combined with three mechanism axes: removal granularity, removed content and restoration type. Third, it develops a conditional benefit framework organized by four determinants (D1--D4): removal--non-stationarity match, task and regime, model capacity and inductive bias, and future-component reconstruction. Fourth, it links each mechanism family to reported evidence, evaluation conditions and application domains, including the extension corpus. A controlled classical-transform simulation tests the general matching logic underlying D1. Under synthetic matched conditions, it yields conditional directional support for D1. It also supplies descriptive heterogeneity relevant to D2, descriptive model- and horizon-dependent evidence relevant to D3, and records D4 as untested. This analogue makes the boundary empirically inspectable within the classical-transform family. A matched/mismatched factorial comparison for RevIN, adaptive normalization, EMD/VMD and learned decomposition is specified as the next direct lineage test.
+
+Table~\ref{tab:survey-positioning} positions the review relative to four adjacent surveys. The TKDE survey organizes forecasting concepts, methods and applications and calls for stronger separation between architecture and preprocessing effects \cite{TKDE2026}. The Artificial Intelligence Review survey presents normalization--forecasting--denormalization as a sequence and discusses over-normalization \cite{AIReview2025}. The classical-to-deep survey places differencing within classical model families \cite{CSURClassic2026}, while the frequency-domain survey assesses Fourier, wavelet and Hilbert--Huang constructions one transform at a time \cite{CSURFreq2026}. These surveys provide substantive coverage of their respective organizing axes. This review uses the pipeline mechanism as the comparison unit and links removal, representation and restoration to a common evidence appraisal.
+
+\begin{table}[t]
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.15\linewidth}>{\raggedright\arraybackslash}p{0.22\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Survey & Organizing axis & Joint coverage of decomposition and normalization & Mechanism-level difference from this review \\
+\midrule
+\cite{TKDE2026} & Forecasting concepts, methods, challenges and applications; preprocessing appears in adjacent subsections & Partial: both families appear nearby, with a call to separate architecture from preprocessing effects & No shared contract, restoration grade, determinant set or entry-level evidence map \\
+\cite{AIReview2025} & Deep-learning forecasters and architectural families & Partial: normalization--forecasting--denormalization is explicit; decomposition sits in a separate family & Representation remains implicit, restoration is ungraded, and boundary conditions are not compared across lineages \\
+\cite{CSURClassic2026} & Chronological and model-family organization from classical methods to deep learning & Partial: differencing appears as a constituent of ARIMA and related models & No cross-lineage comparison of removed objects, consumption patterns or restoration mechanisms \\
+\cite{CSURFreq2026} & Frequency-domain analysis, open challenges and benchmarks & Partial: Fourier, wavelet and Hilbert--Huang transforms are assessed individually & Frequency tools are catalogued separately from normalization, restoration grading and determinant-level evidence \\
+\bottomrule
+\end{tabular}
+\caption{Positioning relative to four adjacent surveys. The comparison unit here is a contract instance traced through removal, representation and restoration.}
+\label{tab:survey-positioning}
+\end{table}
+
+TFB already evaluates decomposition-based and normalization-based forecasters within one benchmark and shows that preprocessing, splitting and metric choices affect rankings \cite{Qiu_2024_TFB}. This review instead provides a mechanism-level account of what each lineage removes and how the forecast is restored. It also specifies which information set is admissible and which evidence conditions make a reported benefit comparable.
+
+\section{Review method, corpus boundary and evidence standard}
+\label{sec:corpus}
+
+\subsection{The frozen core and the extension corpus}
+
+The frozen core contains 97 retained sources: 72 mechanism or application entries, 22 evidence or auxiliary sources and 3 alignment anchors. Each source has one row in Supplementary~A, Table~A1. The revised frozen v2.1 assignment is the authority for family, axis, grade and evidence-layer counts; the final BBL is the authority for reference numbers. Table~A1 is the automatically generated join of these two records. Five families organize the bibliographic material: F1, explicit decomposition (24 entries); F2, normalization (23); F3, learned and frequency-adaptive decomposition (23); F4, evidence and auxiliary sources (22); and F5, alignment anchors (3). Two entries are dual-tagged F2+F4. Family labels describe the role a source plays in this review and allow one source to serve more than one role.
+
+Across the 97 sources, 74 receive a position on the three mechanism axes, including one identity/no-removal row. The other 23 rows carry explicit non-applicability markers: 19 evidence-only or auxiliary entries, three alignment anchors and one dual-role entry. Grade and evidence-layer cells use ``--'' where the corresponding concept does not apply. These markers distinguish ``not applicable'' from ``not coded'' and preserve the semantics of the frozen record.
+
+The evidence-production record is part of the review design. The 97-entry core and the 50-study Chinese-language audit were coded by a single author. Deterministic replay checked that the revised manual reproduced the recorded labels, but it is not independent human coding, and inter-coder reliability has not been established. The search record contains database, query and execution-date entries reconstructed from project files, but it is not a complete PRISMA-style screening log. The simulation material uses an external author-public implementation for DGP definitions, the transformation engine and parts of the runner and metric design. This review audited, extended and executed that implementation; it does not claim that every component was designed from scratch.
+
+The 25 retained Chinese-language extension studies broaden the evidence available for the mechanism and boundary arguments. They cover reversible and adaptive normalization, EMD, EEMD, CEEMD, CEEMDAN, MEEMD, VMD, TVF-EMD and SSA, together with endpoint extension, component screening and reconstruction, and error correction. Application settings include hydrological, energy, transport, marine and infrastructure forecasting, and several studies report explicit conditional results. Each study enters a multi-source comparison where its mechanism or evidence changes an argument. The extension corpus is comparative and cumulative, while the 97-source coding distribution remains the frozen core count.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Evidence layers in the frozen core. A layer records what a source can support, not the prestige of its venue or the strength of a single result.}
+\label{tab:evidence-layers}
+\begin{tabularx}{\linewidth}{@{}lXr@{}}
+\toprule
+Layer & What it can support & Entries \\
+\midrule
+L1 & Direct measurement of a forecasting benefit under stated conditions & 9 \\
+L2 & Mechanism, taxonomy and application-level explanation & 5 \\
+L3 & A design choice that encodes an applicability condition & 10 \\
+L4 & Evaluation, leakage and reproducibility methodology & 7 \\
+-- & Not applicable to the four empirical evidence layers & 66 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[t]
+\centering
+\small
+\caption{Composition of the frozen 97-source core. The 25 retained Chinese-language extension studies are integrated across Sections~\ref{sec:decomposition}--\ref{sec:evaluation} and do not alter these frozen counts.}
+\label{tab:corpus}
+\begin{tabular}{@{}llr@{}}
+\toprule
+Dimension & Category & Count \\
+\midrule
+Family & F1 explicit decomposition & 24 \\
+ & F2 normalization & 23 \\
+ & F3 learned/frequency-adaptive decomposition & 23 \\
+ & F4 evidence and auxiliary & 22 \\
+ & F2+F4 dual role & 2 \\
+ & F5 alignment (out-of-family) & 3 \\
+\midrule
+Axis 1 & Component-level & 44 \\
+ & Global-instance & 15 \\
+ & Local-slice & 7 \\
+ & Frequency-band & 7 \\
+ & None (identity) & 1 \\
+\midrule
+Axis 2 & Trend-seasonal & 44 \\
+ & Position-scale & 22 \\
+ & Spectral-phase & 7 \\
+ & None (identity) & 1 \\
+\midrule
+Axis 3 & Component recombination & 44 \\
+ & Affine restoration & 13 \\
+ & State recursion & 7 \\
+ & Frequency-band recomposition & 7 \\
+ & Distribution-parameter restoration & 2 \\
+ & Identity & 1 \\
+\midrule
+Grade & I / II / III & 8 / 7 / 58 \\
+ & Not graded & 24 \\
+Evidence layer & L1 / L2 / L3 / L4 & 9 / 5 / 10 / 7 \\
+ & No layer assigned & 66 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{A descriptive citation bridge}
+
+Figure~\ref{fig:crosscitation} provides descriptive context for the separation between the two lineages in the citation record. The universe contains 34,212 papers; the deep-learning anchor pool contains 1,803 papers and the signal-decomposition pool contains 32,452, with 43 cross-lineage papers belonging to both. Within the Computer Science stratum, 20 of 1,111 deep-pool papers (1.80\%) and 20 of 3,740 signal-pool papers (0.53\%) cite the other lineage; the same 20-paper subset supplies both numerators. The quantities are descriptive counts and proportions, with no hypothesis test. They document a sparse citation bridge and motivate a mechanism vocabulary that can connect the families; they do not measure their scientific overlap in the full literature.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/figure1_en.pdf}
+\caption{Descriptive cross-lineage citation view, snapshot 19 November 2026. The universe contains 34,212 papers; the deep-learning pool contains 1,803 papers, the signal-decomposition pool contains 32,452, and 43 cross-lineage papers belong to both. Node heights use OpenAlex cited-by counts on a log scale and are not comparable with pool sizes.}
+\label{fig:crosscitation}
+\end{figure}
+
+The retained record is a bounded corpus for mechanism synthesis, comparative appraisal and conditional statements about the reviewed sources. It does not support prevalence claims about the field. Statements of absence refer only to the retained and extension materials. Within this scope, the review contributes mechanism integration and boundary analysis.
+
+\section{A mechanism contract for non-stationarity handling}
+\label{sec:contract}
+
+\subsection{Remove, represent and restore}
+
+A family tree answers what descended from what. A mechanism contract answers what work is being done and what must remain inspectable. The distinction matters because the two lineages operate on different mathematical objects. Decomposition removes a trend, seasonal pattern or frequency component and rebuilds the target from modelled components. Instance normalization removes a location--scale statistic and applies an inverse to the forecast. The shared term ``stationarization'' becomes analytically useful when it is tied to an operational sequence and explicit restoration obligations.
+
+Let $x_t$ denote the target history available at forecast origin $t$, $z_t$ the representation passed to the forecaster, and $\hat{y}_{t+h}$ the forecast returned on the original scale. A contract instance has the form
+\begin{equation}
+z_t = S_1(x_t), \qquad \hat{z}_{t+h}=S_2(z_t), \qquad \hat{y}_{t+h}=S_3(\hat{z}_{t+h};x_t),
+\label{eq:contract}
+\end{equation}
+where $S_1$ removes a declared object from the input, $S_2$ represents and predicts in the transformed domain, and $S_3$ returns the prediction to the original coordinate system. This restoration may use information stored from $x_t$, but not future observations. The contract is admissible only when the removed object is identifiable from the implementation or a closed-form map from retained state to removed coordinates is specified. This condition prevents the contract from becoming an after-the-fact description that any preprocessing step can satisfy.
+
+\subsection{Stage 2 and restoration grades}
+
+The transformed series is not sufficient to explain the benefit of removal. The same normalization or decomposition can have different consequences for a linear model, recurrent model, state-space model and attention model. These models differ in their ability to represent a trend, level or drift internally. A linear predictor generally lacks an explicit state for a stochastic trend, whereas a recurrent or state-space model may carry that trend forward. Direct comparisons of linear mappings and sequence models support this interaction \cite{Zeng_2023_TransformersEffective,Ahmed_2026_NormTSFM}. The extension designs locate it in complete pipelines. Bi-EMamba and D-LINet combine reversible or dual normalization with a Mamba encoder and bilinear integration in cable-current and generic shift settings. Increformer couples continuous normalization with continuous attention and incremental learning for stock streams \cite{ZHEXT01Zhou2025,ZHEXT02Geng2026,ZHEXT11Chen2024}. Each reports an end-to-end pipeline gain. Together, they identify a coupled design rather than an isolated normalization effect.
+
+Restoration is graded by the relation between $S_1$ and $S_3$ on the declared removed set $D(m)$.
+\begin{description}
+\item[Grade I: exact observed-coordinate inversion.] On the removed coordinates, $S_3$ inverts $S_1$ on the observed history when the relevant stored state is available. Reversible instance normalization is the canonical case when its input-window mean and scale are stored for the affine inverse \cite{Kim_2022_RevIN}. Exactness on observed coordinates does not imply recovery of an unobserved future component or an error-free forecast.
+\item[Grade II: approximate restoration.] $S_3$ restores the removed object through a learned, data-dependent or partial correction. Adaptive and local-slice normalization can belong here \cite{Liu_2023_SAN,Urettini_2024_GASNorm}. The grade describes the restoration map, not the reputation of the method.
+\item[Grade III: structural recombination.] $S_3$ does not recover the realized removed component. It rebuilds the output from predicted components, possibly with a trend, seasonal or spectral model. Explicit decomposition forecasters are the clearest cases \cite{Huang_1998_EMD,Dragomiretskiy_2014_VMD,Wu_2021_Autoformer}. The output can be accurate, but the removed coordinates are re-predicted rather than restored.
+\end{description}
+
+The forecast-origin information set sharpens the distinction. A Grade~I map exactly inverts $S_1$ on observed coordinates for which stored state is defined. For a future window, reusing origin-window statistics is a \emph{persistence rule}, not recovery of the realized future statistic. Once a future-window statistic is defined, the rule can be evaluated as a future-component reconstruction rule, but it carries no exactness guarantee. A decomposition can likewise reproduce the observed series exactly through component summation while leaving future components to be predicted. Restoration grade and observed-coordinate consistency describe the map; they do not establish forecast quality.
+
+\subsection{Three axes and an orthogonal alignment case}
+
+Each axis-classified entry receives a coordinate:
+\begin{itemize}
+\item \textbf{Axis 1: granularity.} Component-level, global-instance, local-slice, frequency-band or none.
+\item \textbf{Axis 2: removed content.} Trend-seasonal structure, position-scale statistics, spectral-phase content or alignment.
+\item \textbf{Axis 3: restoration.} Component recombination, affine inverse, state recursion, band recomposition, distribution-parameter restoration or identity.
+\end{itemize}
+The axes do not form a single hierarchy. A component-level decomposition and a global-instance normalization can both remove a trend-like object, but they differ in granularity and restoration. Conversely, two methods with an affine inverse can remove different objects, so benefit cannot be inferred from the restoration label alone. The contract becomes informative when all three coordinates are evaluated together with Stage~2 and the forecast-origin information set.
+
+Dynamic time warping changes the time index of a pair of series rather than removing a location-scale statistic or structural component of the target \cite{Sakoe_1978_DTW,Keogh_2005_DTWIndexing,Salvador_2007_AccurateDTW}. It can be composed with stationarization, but it addresses relational phase mismatch rather than marginal distributional instability. The three alignment anchors are therefore kept outside the contract as an explicit out-of-family comparison.
+
+\subsection{From contract to diagnostic sequence}
+
+The sequence \emph{diagnose--remove--represent--restore--quantify--explain--decide} extends the evidence-backed contract with four downstream concerns. \emph{Diagnose} asks what kind of non-stationarity is present and whether removal matches it. \emph{Quantify} asks for a predictive distribution, interval or calibrated uncertainty statement. \emph{Explain} asks which input structures and restored components drive the forecast. \emph{Decide} asks how the forecast enters a loss, utility or constraint. The reviewed literature supports the middle steps unevenly; they are developed in Sections~\ref{sec:decomposition}--\ref{sec:evaluation}. The full sequence is an organizing proposal for the agenda in Section~\ref{sec:agenda}, not a description of practices that every surveyed method already implements.
+
+\section{Decomposition lineage: mechanisms and evidence}
+\label{sec:decomposition}
+
+\subsection{From adaptive sifting to parameterized decomposition}
+
+Empirical mode decomposition extracts intrinsic mode functions through data-driven sifting: the number of extrema and zero crossings must roughly agree, and the envelope mean must approach zero \cite{Huang_1998_EMD}. The decomposition is local and adaptive, with bandwidth determined by the data rather than fixed in advance. Two weaknesses shaped the later lineage: mode mixing, in which nearby frequencies merge, and sensitivity of the residual to noise and boundary choices. Ensemble empirical mode decomposition averages over noise realizations \cite{Wu_2009_EEMD}. Complete ensemble EMD with adaptive noise reduces residual contamination \cite{Torres_2011_CEEMDAN}, while complementary or modified ensemble variants explore different noise and reconstruction trade-offs \cite{Wu_2009_MEEMD,Yeh_2010_CEEMD,Zheng_2014_PEEMD}. Variational mode decomposition replaces the extremum criterion with a band-limited variational problem \cite{Dragomiretskiy_2014_VMD}. Successive and multivariate constructions extend the idea to recursive residual decomposition and joint channel structure \cite{Nazari_2020_SVDMD,Rehman_2019_MVMD}.
+
+The extension corpus makes the lineage concrete through paired mechanism choices rather than single-paper summaries. CEEMDAN-based and second-decomposition pipelines differ in whether modes are screened, corrected or passed to recurrent and kernel learners \cite{ZHEXT07Feng2025,ZHEXT17Zhen2022,ZHEXT18Wang2022,ZHEXT46Li2015}. TVF-EMD and SSA place separation in time--frequency and singular-spectrum coordinates \cite{ZHEXT25Wang2022,ZHEXT50Zhang2015}, whereas MEEMD and improved EMD variants reorganize components through entropy, anomaly or waveform criteria \cite{ZHEXT29Wang2021,ZHEXT30Zhao2020,ZHEXT31Wang2019}. Rainfall, dam-deformation and wind-power studies then attach CEEMD or EMD to Elman, relevance-vector and chaotic learning stages \cite{ZHEXT32Zhang2019,ZHEXT34Cao2018,ZHEXT37Wang2018}. Read together, these studies show that two pipelines carrying the same family name can remove different components, preserve different residual structure and expose different information to the Stage~2 model.
+
+Parameterization is part of the mechanism. The number of modes, stopping rule, entropy threshold, reconstruction set and optimizer all change the realized decomposition. Tutorial and best-practice sources make these choices part of the reported mechanism rather than incidental implementation detail \cite{Stallone_2020_StalloneEMD,VanJaarsveldt_2023_EMDTutorial}. Across the extension corpus, CEEMDAN studies differ in permutation-entropy screening, second decomposition and component-specific learners \cite{ZHEXT07Feng2025,ZHEXT17Zhen2022,ZHEXT18Wang2022,ZHEXT46Li2015}. MEEMD and improved EMD studies differ in anomaly removal, mode selection and optimizer choice \cite{ZHEXT29Wang2021,ZHEXT30Zhao2020,ZHEXT31Wang2019}. The stock second-decomposition and rainfall CEEMD--Elman comparisons show how the realized component set changes the reported ranking \cite{ZHEXT07Feng2025,ZHEXT32Zhang2019}. Because these parameters also change computational cost and the number of forecast subproblems, a comparison that labels two pipelines by algorithm name alone does not hold the mechanism constant.
+
+\subsection{Endpoint effects and boundary extension}
+
+EMD-family decomposition is sensitive to the treatment of series endpoints. Adaptive mirror extension for wave series, relevance-vector extension with grey residual correction for failure-rate series and GM(1,1) boundary extension for radiation-emission trends make the endpoint rule target-specific. Each changes the decomposition of the observed window \cite{ZHEXT22Zhang2022,ZHEXT36Xu2018,ZHEXT48Su2016}. The shared lesson is that the endpoint rule changes the information available for later restoration. The target domains and sample sizes also show why no single endpoint method transfers automatically.
+
+\subsection{Consumption patterns and component reconstruction}
+
+Decomposition enters forecasting through several consumption patterns: decompose--forecast--recompose; decomposition as a feature extractor; decomposition as a structural prior; multivariate decomposition with channel interaction; and domain-specific surrogates. The frozen core shows that these positions are not interchangeable. Probabilistic seasonal--trend decomposition, EMD feature construction, hybrid ARIMA--ANN designs and multivariate EMD place removal at different points in the pipeline \cite{Jin_2025_SeasonDecProb,Yang_2019_EMDELMWind,Bykahin_2019_ARIMAANNEMD,Huang_2022_MEMDPeakLoad}. CEEMDAN feature construction for agricultural forecasting and an EEMD--ANN hybrid design add the feature-extractor and structural-prior roles explicitly \cite{Guo_2022_CEEMDANTCN,Fang_2020_EEMDAgri}. CEEMDAN feature extraction, multivariate component learning, wave decomposition and parking-demand decomposition change both the component set and the learner that consumes it \cite{Jin_2020_EMDGRUAgri,Yao_2023_MEMDTCNStock,Ali_2019_ICEEMDANWave,Li_2023_ParkingICEEMDAN}. Crude-oil and carbon-specific decompositions supply the domain-matched contrast \cite{Abdollahi_2020_CrudeOilDecomp,Ding_2026_CarbonSelfDecomp}. Their end-to-end results identify complete pipelines rather than an isolated decomposition effect.
+
+The extension corpus makes the consumption stage observable. Entropy screening followed by kernel or recurrent learning \cite{ZHEXT30Zhao2020,ZHEXT46Li2015} contrasts with CEEMDAN components passed to nonlinear and linear correction \cite{ZHEXT17Zhen2022,ZHEXT18Wang2022}. Gas-load and rainfall pipelines also recombine separately modelled components rather than passing channels to one predictor \cite{ZHEXT31Wang2019,ZHEXT32Zhang2019}. Forecasting each component and summing predictions is not equivalent to passing decomposed channels to a network that predicts the target directly. This distinction holds even when both begin with the same decomposition algorithm. The rainfall, parking-demand and cement-grinding applications repeat the contrast with component-level inputs feeding a random forest or kernel-ridge learner, a GRU and a hybrid ensemble \cite{Ali_2020_CEEMDANRain,Li_2023_ParkingICEEMDAN,Liu_2019_EMDCement}. Each reports pipeline performance; none isolates decomposition under a matched consumption-stage ablation.
+
+The extension literature shows how much of the reported benefit is produced after decomposition. Two-stage designs differ in what they correct. CEEMDAN--LSSVM--ARIMA uses ARIMA for the linear residual of photovoltaic component forecasts, whereas VMD--LSTM--SVR learns load residuals with a second kernel model \cite{ZHEXT18Wang2022,ZHEXT19Wu2022}. Wind and runoff pipelines follow the same first-forecast--then-residual pattern with TCN plus LightGBM and PSO--SVR correction, respectively \cite{ZHEXT17Zhen2022,ZHEXT50Zhang2015}. The comparisons locate gain in the complete sequence of decomposition, component prediction and correction. The corrected pipelines outperform their corresponding component predictors in the reported applications, but none isolates the decomposition term under a matched correction ablation. A matched correction-stage ablation is therefore the appropriate test before the total gain is assigned to decomposition.
+
+Reconstruction rules are equally consequential after components have been forecast. Two runoff studies compare different maps from component forecasts to the final target. High-frequency removal with particle-swarm coefficients is ranked against alternatives in one EMD study, and Bayesian model averaging is applied to high-frequency components in another \cite{ZHEXT41Zhang2017,ZHEXT42Wang2016}. Load, gas and wind designs instead screen or weight components before recombination \cite{ZHEXT30Zhao2020,ZHEXT31Wang2019,ZHEXT46Li2015}. Rainfall and river studies add a contrast in which the correction or reconstruction stage lowers error relative to the unrecombined comparator \cite{ZHEXT32Zhang2019,ZHEXT50Zhang2015}. These results support a common mechanism claim: decomposition supplies candidate components, while screening, weighting and recombination decide how much candidate information reaches the forecast.
+
+Error correction broadens the point across application domains. Dam-deformation and failure-rate studies attach ARIMA or grey residual models to an EMD--RVM first forecast, and both report lower errors after correction \cite{ZHEXT34Cao2018,ZHEXT36Xu2018}. Solar and load studies use the same two-stage structure with LSSVM--ARIMA and VMD--LSTM--SVR \cite{ZHEXT18Wang2022,ZHEXT19Wu2022}, while wind and runoff studies replace that residual learner with LightGBM or PSO--SVR \cite{ZHEXT17Zhen2022,ZHEXT50Zhang2015}. The shared structure is a first forecast followed by a second model of what the first forecast failed to represent. Because the correction model adds parameters and information, a matched correction-stage ablation is required before the total gain is assigned to decomposition.
+
+\subsection{Application evidence as a stress test of mechanism}
+
+Water-resource studies place the gain at different stages of the same resource problem. Within one monthly-runoff station, TVF-EMD--LSTM is compared with LSTM, EMD--LSTM and CEEMDAN--LSTM \cite{ZHEXT25Wang2022}. An SSA--ARIMA river study changes both the decomposition and the evaluation definition, raising the qualified forecast rate from 56.3\% to 88.9\% in the reported test period \cite{ZHEXT50Zhang2015}. Across hydrological stations, EMD reconstruction rules and Bayesian model averaging of high-frequency components show that the post-decomposition map can change the reported error \cite{ZHEXT41Zhang2017,ZHEXT42Wang2016}. These applications share a decomposed target but differ in basin scale, seasonal regime and evaluation definition. Their common evidence is mechanism correspondence, not a portable effect size.
+
+Wind-power studies expose how decomposition, screening, endpoint extension and model choice interact. Improved EMD--SVM and MEEMD--KELM both screen or alter modes before kernel learning. The former reduces undershoot points, and the latter screens anomalous components \cite{ZHEXT29Wang2021,ZHEXT30Zhao2020}. CEEMD with chaotic phase-space reconstruction and DLCEEMDAN--SA--TCN with LightGBM correction combine component prediction with reconstruction or residual correction; the CEEMD study reports MAE falling from 13.22\% to 9.42\% \cite{ZHEXT37Wang2018,ZHEXT17Zhen2022}. A photovoltaic CEEMDAN--LSSVM--ARIMA pipeline supplies a cross-domain contrast to that wind correction design \cite{ZHEXT17Zhen2022,ZHEXT18Wang2022}. The reported gains differ in comparator, horizon and component-selection rule, so the evidence supports a conditional mechanism rather than a decomposition leaderboard.
+
+Load and gas studies show the same mechanism with different targets. VMD--LSTM--SVR load forecasting and EEMD--AutoEncoder--LSTM gas-load forecasting couple component prediction with a second model or representation stage \cite{ZHEXT19Wu2022,ZHEXT31Wang2019}. Wind pipelines with mode screening, per-component learning or correction distinguish alternative consumption choices \cite{ZHEXT17Zhen2022,ZHEXT30Zhao2020,ZHEXT37Wang2018}. CEEMD--Elman rainfall supplies a contrasting case in which high-frequency components are the least predictable and the recombination stage is central. This differs from the decomposition gains reported for the gas-load multistep pipeline \cite{ZHEXT31Wang2019,ZHEXT32Zhang2019}. The shared design decision is the consumption stage: component forecasting, error correction and recombination determine how much of the decomposed signal reaches the final output.
+
+Photovoltaic and runoff studies add the distribution-shift and seasonal-boundary cases. CEEMDAN--LSSVM with ARIMA correction separates nonlinear component forecasting from residual correction in photovoltaic power, while VMD--LSTM with an SVR correction stage applies a similar split to load \cite{ZHEXT18Wang2022,ZHEXT19Wu2022}. TVF-EMD--LSTM changes the time--frequency representation of monthly runoff, and EMD--RVM--ARIMA adds a structural-monitoring target with a different physical restoration problem \cite{ZHEXT25Wang2022,ZHEXT34Cao2018}. Across these targets, the reported gains vary with decomposition parameters, horizons, component models and correction stages. The common condition is that the removed component remains forecastable or correctable from information available at the forecast origin.
+
+Transport, climate and infrastructure studies extend the pressure test. Seasonal differencing with support-vector regression uses a deterministic seasonal removal for short-term traffic flow, whereas SSA--XGBoost separates trend, periodic and irregular variation for a stalagmite precipitation reconstruction. The two studies attach different physical meanings to the removed object \cite{ZHEXT38Kang2018,ZHEXT28Xu2020}. CEEMD--Elman annual rainfall and the hydrological reconstruction and Bayesian-averaging studies add contrasting component forecastability and final-rule effects \cite{ZHEXT32Zhang2019,ZHEXT41Zhang2017,ZHEXT42Wang2016}. A hydrological seasonal cycle, a traffic demand pattern and a geochemical trend are not interchangeable. The same contract can organize these applications, but transfer requires matching the removed component to the target process.
+
+\subsection{Learned decomposition and the loss of a clean separation}
+
+Learned and frequency-adaptive decomposition moves removal inside the model. N-BEATS learns interpretable trend and seasonal bases, while Autoformer and FEDformer embed decomposition or frequency representation in the forecasting architecture \cite{Oreshkin_2020_NBEATS,Wu_2021_Autoformer,Zhou_2022_FEDformer}. Adaptive multiscale decomposition and spectral disentanglement move the component definition into training \cite{Hu_2025_AMSD,An_2026_FreDN}. Multi-period normalization and learnable multiscale decomposition change the representation before and within the network \cite{Zhang_2025_MultiPeriodNorm,Delibasoglu_2026_LearnableMSDecomp}. Frequency-band recomposition and decomposition-aware losses connect component structure to the output objective \cite{Luo_2025_TFDNet,Qiu_2025_DBLoss}. These methods internalize the removal, so component structure changes with training and must be evaluated with matched parameter and optimization budgets.
+
+The frozen core supplies a broader set of decomposition designs that place component structure at different points in the pipeline. MSTL and seasonal--trend--dispersion decomposition define statistical components for multiple seasonal or heteroscedastic patterns \cite{Bandara_2025_MSTL,Dudek_2023_STD}. N-BEATSx learns trend and seasonal bases with exogenous inputs \cite{Olivares_2023_NBEATSx}. DESTformer, InParformer and xPatch construct separate seasonal--trend or frequency views before recomposition \cite{Wang_2023_DESTformer,Cao_2023_InParformer,Stitsyuk_2025_xPatch}. TimeMixer and DFNet mix or fuse multiscale components \cite{Wang_2024_TimeMixer,Zhang_2023_DFNet}. ST-MTM imposes component separation through masked pretraining \cite{Seo_2025_STMTM}, and MoEDST passes seasonal--trend representations to a mixture-of-experts correction module \cite{Dou_2025_MoEDSTSolar}. TFAD shows that the same decomposition logic can organize anomaly detection rather than point forecasting \cite{Zhang_2022_TFAD}. In these designs, decomposition may be statistical, learned or imposed by the training objective. The common issue is how the component representation is consumed and rebuilt.
+
+The extension corpus adds designs in which representation, decomposition and prediction are optimized together. LPPIEA, D-LINet and Bi-EMamba make polynomial projection, dual normalization and reversible normalization part of specialized backbones. The first adds Legendre-basis information exchange, the second bilinear integration and the third a Mamba encoder \cite{ZHEXT08Liu2025,ZHEXT02Geng2026,ZHEXT01Zhou2025}. A causal-convolution non-stationary Transformer restores selected features after stationarization, while Increformer couples continuous normalization with continuous attention and incremental learning \cite{ZHEXT03Li2025,ZHEXT11Chen2024}. These designs blur the boundary between preprocessing and architecture. Their decomposition is not an external step that can be removed without changing the network. The ablation must therefore compare complete matched pipelines and report the computational budget as part of the evidence.
+
+\subsection{Leakage, attribution and what the lineage supports}
+
+Decomposition is particularly exposed to information leakage when it is performed over the full series before the train--test split. A controlled analysis of EMD-based forecasting shows that this practice can leak future information and change method rankings under a leakage-free protocol \cite{Yang_2024_EMDLeakage}. A benchmark-construction study reaches a complementary conclusion: comparisons are often unfair along preprocessing, splitting and metric axes \cite{Qiu_2024_TFB}. A decomposition benefit is interpretable when decomposition is estimated within the training fold and carried forward without access to test observations. Evaluation then uses the original scale with a specified inverse or recombination rule.
+
+Read together, the decomposition lineage supports four claims. First, it supplies the clearest examples of Grade~III restoration: components are re-predicted or recombined rather than recovered \cite{Huang_1998_EMD,Wu_2021_Autoformer}. Second, the forecasting of removed components can dominate the outcome, especially when low-frequency structure is predictable but difficult to extrapolate. CEEMDAN, TVF-EMD and corrected component pipelines locate this dependence in their component models and correction stages \cite{ZHEXT25Wang2022,ZHEXT17Zhen2022,ZHEXT18Wang2022}. Third, component screening, weighting and error correction are part of the mechanism, not incidental post-processing. Entropy screening and recombination appear in load, gas and wind designs \cite{ZHEXT30Zhao2020,ZHEXT46Li2015}, while reconstruction and Bayesian correction change runoff errors \cite{ZHEXT41Zhang2017,ZHEXT42Wang2016}; gas-load and rainfall pipelines recombine separately modelled components \cite{ZHEXT31Wang2019,ZHEXT32Zhang2019}. Fourth, leakage and attribution determine whether a reported benefit can be assigned to decomposition at all \cite{Yang_2024_EMDLeakage,Qiu_2024_TFB}. The lineage does not establish a general ranking of decomposition algorithms, because data domains, parameters, backbones, horizons and restoration rules differ.
+
+\section{Normalization and adaptive compensation}
+\label{sec:normalization}
+
+\subsection{The instance-statistics line}
+
+Instance normalization removes a location--scale statistic estimated from the input window and applies an inverse to the output. Deep adaptive input normalization makes the scaling operation differentiable and optimizes its strength with the predictor \cite{Passalis_2020_DAIN}. Reversible instance normalization stores the input-window mean and scale, then uses them for the affine inverse. This gives a Grade~I map on observed coordinates when those statistics are available \cite{Kim_2022_RevIN}. The restriction is temporal: reusing origin-window statistics for a future window is a persistence rule for an unobserved statistic, not recovery of the realized future level or scale. This distinction separates exact inversion on observed coordinates from reconstruction of a future component.
+
+The extension literature develops the instance-statistics line in three directions. Bi-EMamba and D-LINet couple reversible or dual normalization to a Mamba encoder and bilinear integration. They report lower MSE and MAE against their respective comparators and a 29.49\% memory reduction relative to iTransformer in the cable-current study \cite{ZHEXT01Zhou2025,ZHEXT02Geng2026}. Increformer instead couples continuous normalization with continuous attention and incremental learning for non-stationary stock-price streams \cite{ZHEXT11Chen2024}. Together, the results support reversible or continuous normalization as an inspectable component of a complete architecture. They locate the measured gain in that architecture rather than in normalization alone.
+
+\subsection{Adaptive strength, adaptive scope and compensation}
+
+The adaptive line conditions removal on the instance, a local slice, a score or another representation of the current regime. Adaptive normalization can estimate different statistics by slice or learn a data-dependent correction \cite{Liu_2023_SAN,Urettini_2024_GASNorm}. Dish-TS separates input and output distribution correction \cite{Fan_2023_DishTS}, and non-stationary Transformers re-inject selected non-stationary features after stationarization \cite{Liu_2022_NTT}. Frequency-adaptive normalization conditions removal on spectral structure and energy. Dual-domain and frequency-derivative designs instead learn the removal in a transformed domain \cite{Ye_2024_FAN,Guan_2026_FEAN,Dai_2024_DDN,Fan_2024_DFDL}. Learnable flow and hypernetwork constructions make the transformation instance-specific \cite{Fan_2025_INFlow,Duan_2023_HypernetDistShift}. Sparse attention normalization and distribution-parameter restoration extend the same logic to dynamic and probabilistic settings \cite{Deng_2021_STNorm,Deng_2023_TTSNorm}.
+
+A second response is compensation within the Stage~2 or Stage~3 block. NTT re-injects non-stationary features before prediction, and U-Mixer adds stationarity correction to a multiscale mixer \cite{Liu_2022_NTT,Ma_2024_UMixer}. VHT, robust multivariate, chronoadaptive and patch-expert designs model drift or route it through specialized components rather than deleting it \cite{Wang_2024_VHT,He_2025_RobustMTS,Sonmezer_2026_CANet,Sun_2025_PatchExperts}. Load-monitoring and representation-learning designs extend this compensation logic to their respective targets \cite{Petralia_2025_NILMFormer,Xing_2025_S2LNet}, while test-time and proactive adaptation allow the model to change with the deployment regime \cite{Kim_2025_TAFAS,Zhao_2025_ProactiveAdapt,Cai_2023_MemDA}. The extension corpus contains parallel choices. A causal-convolution non-stationary Transformer restores selected features, LPPIEA separates a long-term component through a Legendre basis, and Increformer updates normalization with the stream \cite{ZHEXT03Li2025,ZHEXT08Liu2025,ZHEXT11Chen2024}. These designs support a common claim. The benefit of normalization depends on which statistic is removed, how much structure is re-injected, and whether the backbone can represent the remaining drift.
+
+\subsection{What the normalization evidence supports}
+
+TiDE and RevIN illustrate two positions for instance normalization: TiDE embeds normalized inputs in a dense encoder, whereas RevIN stores input-window statistics for an affine inverse \cite{Das_2023_TiDE,Kim_2022_RevIN}. The extension evidence supports three conditional conclusions. First, reversible normalization is an inspectable Grade~I mechanism for location--scale shift on observed coordinates, as coupled in Bi-EMamba and D-LINet \cite{ZHEXT01Zhou2025,ZHEXT02Geng2026}. Second, input and output distributions should be treated separately. Dual normalization and output-side correction can address a mismatch that a single input-window map leaves intact, while Li and Increformer handle removed non-stationarity through selective re-injection or continuous normalization \cite{Fan_2023_DishTS,ZHEXT02Geng2026,ZHEXT03Li2025,ZHEXT11Chen2024}. Third, adaptive and learned normalization can improve performance when the removed structure is not predictive. The same flexibility can suppress forecastable non-stationarity or become difficult to identify inside an end-to-end model \cite{Li_2026_OverStationBus,Walczewski_2024_StationarSolar,ZHEXT03Li2025,ZHEXT11Chen2024}. The evidence does not support a universal ranking of fixed, reversible and adaptive normalization. It supports a design rule: state the removed statistic, the scope over which it is estimated, the future-window reconstruction rule and the Stage~2 mechanism that receives the transformed representation.
+
+The normalization lineage also clarifies why a lower point-forecast error cannot establish calibration or explanation. Restoring a location and scale can improve mean accuracy while leaving the predictive distribution misspecified. Re-injecting a feature can improve accuracy while changing which input structures drive the forecast. The diagnostic sequence in Section~\ref{sec:evaluation} therefore treats restoration, uncertainty and explanation as separate records rather than consequences of one error metric.
+
+\section{Benefit boundaries and conditional evidence}
+\label{sec:benefit}
+
+\begin{figure}[t]
+\centering
+\makebox[\linewidth][c]{\includegraphics[width=0.98\linewidth,trim=17 18 39 8,clip]{figures/figure3_en.pdf}}
+\caption{The conditional benefit boundary. The horizontal axis is a conceptual continuum of removal strength, not a measured scale. Weak removal leaves an instability that the forecaster cannot absorb; excessive removal suppresses information that the forecaster could have used. The right-hand panel lists the four determinants examined in this section.}
+\label{fig:benefit-boundary}
+\end{figure}
+
+\subsection{A boundary rather than a universal effect}
+
+The reviewed evidence identifies a conditional boundary. The value of non-stationarity handling depends on the structure removed, the forecasting task, the model receiving the transformed representation and the reconstruction rule. These four determinants are conditions that a benefit claim should report, not a score for ranking methods. The decomposition and normalization cases reach the same conclusion from different mechanisms: removal can simplify a difficult representation, and it can also discard forecastable structure.
+
+Two failure modes define the boundary. In \emph{insufficient removal}, the transformed series retains an instability that the forecaster cannot represent; the intervention adds complexity without changing the prediction problem. In \emph{excessive removal}, the transformation suppresses a level, trend, seasonal component or spectral band that carried information, so restoration must either recover that component or predict it again. The same operation can move between these modes as the horizon, target and available information change.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}X>{\raggedright\arraybackslash}p{0.27\linewidth}@{}}
+\toprule
+Determinant & What changes the benefit claim & Current evidence \\
+\midrule
+D1: removal--structure match & Deterministic trend, regular seasonality, stochastic drift and abrupt regime change require different removals. A transformation matched to one structure need not match another. & Cross-domain comparisons and mechanism studies provide conditional evidence; the classical-transform simulation supplies a D1 analogue, not lineage-specific validation of RevIN, EMD/VMD or learned decomposition. \\
+D2: task and regime & Horizon, target definition, interpolation versus extrapolation and deployment shift alter the information that must be retained. & Literature reports heterogeneous gains; the simulation provides descriptive heterogeneity across DGPs and horizons. \\
+D3: model capacity and bias & A model that represents trend or drift internally may gain less from external removal; a constrained model may rely more on the transformed representation. & Linear, recurrent, attention and state-space comparisons support the interaction; no complete factorial benchmark is available. \\
+D4: future-component reconstruction & With removal, information set, Stage~2 output, target, horizon and loss fixed, alternative forecast-origin-admissible reconstruction rules can produce different errors. & Mechanism evidence and component studies identify the issue; a direct comparison of admissible rules remains to be run. \\
+\bottomrule
+\end{tabularx}
+\caption{Determinants of the conditional benefit boundary. The evidence-status column records the type of support available in the reviewed corpus, not a meta-analytic rating.}
+\label{tab:benefit-determinants}
+\end{table}
+
+Table~\ref{tab:benefit-determinants} separates the determinants so that a study can state which condition it changes. Table~\ref{tab:falsification-conditions} turns each determinant into a discriminating comparison. This structure makes the framework executable. A claim is informative when the comparison holds the other determinants fixed and reports the information set under which the result was obtained.
+
+\begin{table}[p]
+\centering
+\scriptsize
+\renewcommand{\arraystretch}{0.92}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.16\linewidth}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Claim & Fixed conditions & Discriminating observation & Present support \\
+\midrule
+D1: benefit follows removal--structure match & Diagnosed structure, identifiable removed object, fixed task, horizon and loss & Mismatched removal equals or exceeds matched removal in repeated controlled comparisons & Trend theory, domain comparisons and the classical-transformation synthetic analogue point in the stated direction; direct lineage-specific tests remain in the research agenda. \\
+D2: benefit varies with task and regime & Method, capacity, loss and restoration rule fixed & Benefit sign and method ranking remain invariant across regimes after controls & Retrieval, distribution-shift and application studies report heterogeneity; the simulation varies horizon and DGP but does not manipulate deployment regime. \\
+D3: marginal benefit depends on Stage~2 capacity or bias & Inputs, transformation, loss and restoration quality fixed & Low- and high-capacity models with different biases show identical marginal benefit & Architecture comparisons and normalization ablations support an interaction; capacity is not experimentally isolated. \\
+D4: reconstruction-rule performance depends on component dynamics & $S_1$, $D(m)$, information set, Stage~2 output, target, horizon and loss fixed; non-oracle rules use forecast-origin data only & All admissible rules have indistinguishable errors, or their ranking is invariant across component-dynamics settings & Leakage, benchmark-fairness and component-consumption studies establish the premises; the rule comparison is an open test. \\
+\bottomrule
+\end{tabularx}
+\caption{Falsification conditions for the benefit-boundary claims. The fourth column reports support available in the reviewed literature and controlled simulation; it is not a completed meta-analysis.}
+\label{tab:falsification-conditions}
+\end{table}
+
+\subsection{Evidence for the boundary}
+
+The decomposition lineage supplies direct comparative evidence for D1. Stock, wind and EMD-based studies point in the same limited direction through different mechanisms. Prophet--CEEMDAN second decomposition performs best on high-volatility stock and synthetic series. MEEMD--KELM and improved EMD--SVM screen or transform components before prediction, and CEEMD with chaotic reconstruction lowers the reported MAE \cite{ZHEXT07Feng2025,ZHEXT29Wang2021,ZHEXT30Zhao2020,ZHEXT37Wang2018}. Water-resource comparisons add target-specific contrasts: TVF-EMD--LSTM, SSA--ARIMA, EMD reconstruction and Bayesian high-frequency correction perform differently across runoff basins, evaluation definitions and component-consumption rules \cite{ZHEXT25Wang2022,ZHEXT50Zhang2015,ZHEXT41Zhang2017,ZHEXT42Wang2016}. These applications support D1 as a conditional direction within their stated targets and comparators. They do not establish a universal decomposition advantage.
+
+Endpoint and reconstruction studies show why D4 belongs in the boundary rather than in a generic statement about decomposition quality. Adaptive mirror extension, relevance-vector extension and grey boundary extension change the observed decomposition or endpoint state for wave, failure-rate and radiation-emission series, respectively \cite{ZHEXT22Zhang2022,ZHEXT36Xu2018,ZHEXT48Su2016}. TVF-EMD, CEEMDAN and MEEMD pipelines expose different component sets to later prediction \cite{ZHEXT25Wang2022,ZHEXT18Wang2022,ZHEXT30Zhao2020}. Once components are obtained, high-frequency removal, weighted recombination, Bayesian model averaging and entropy screening define different maps from component forecasts to the final target \cite{ZHEXT41Zhang2017,ZHEXT42Wang2016,ZHEXT31Wang2019,ZHEXT32Zhang2019}. Dam, residual-correction and particle-swarm studies further show that those maps can change the reported error \cite{ZHEXT34Cao2018,ZHEXT46Li2015,ZHEXT50Zhang2015}. The evidence therefore treats reconstruction as part of the forecasting mechanism. It does not rank admissible rules under a fixed forecast-origin information set and Stage~2 output. That ranking remains the D4 test.
+
+The normalization and stationary-transform lineage gives a sharper test of D1 and D3 because the same backbone can be observed under alternative adjustment rules. Seasonal differencing with SVR lowers RMSE by about 21.6\% relative to the reported comparator in short-term traffic flow. Polynomial projection with information exchange reports an average error reduction of 11.4\% when the long-term component is separable in the chosen Legendre basis. Both are domain-specific stationary-transform results \cite{ZHEXT38Kang2018,ZHEXT08Liu2025}. Selective-retention designs add the model-coupling condition: re-injecting non-stationary features, dual normalization and continuous normalization are attached to different backbones and training procedures \cite{ZHEXT03Li2025,ZHEXT02Geng2026,ZHEXT11Chen2024}. The common mechanism is selective retention rather than maximal removal.
+
+The frozen-core evidence connects this boundary to trend theory, domain drift and evaluation design. State-space detrending and stochastic-versus-deterministic trend models distinguish different generating-process assumptions \cite{Chen_2024_SSMDetrend,Ryan_2025_StochDetTrend}. Financial and OOD taxonomies organize representation, detection, adaptation and evaluation under distribution shift \cite{Cabral_2026_FinNonStationarity,Wu_2026_OODSurvey}. Stationarity-aware retrieval and difference--forecast--restore designs encode applicability conditions in the learning pipeline \cite{Zhou_2026_StationarityRAG,Gul_2026_DiffLSTM}. Drift detection, adaptation and ensemble studies supply the monitoring vocabulary for regime change \cite{SuarezCetrulo_2023_RecurringDriftSurvey,Bayram_2022_DriftToDegradation,Hinder_2024_ConceptDriftPartA,Yuan_2022_DriftAdaptDL}. Roadmap and regional-ensemble studies connect that vocabulary to deployment and evaluation choices \cite{Mahdi_2024_DriftRoadmap,Liu_2021_RegionDriftEnsemble}. These sources broaden the evidence base without turning the boundary into a causal law. Their shared contribution is to identify the conditions that a forecasting comparison must record.
+
+\subsection{The D4 comparison and the status of the boundary}
+
+D4 fixes $S_1$, the declared removed set $D(m)$, the forecast-origin information set, the Stage~2 output, the target, the horizon and the loss, and varies only the Stage~3 future-component reconstruction rule. An observed-coordinate inverse recovers the stored observed input coordinates; it does not by itself reconstruct an unobserved future component. Candidate admissibility rules include persistence of a forecast-origin statistic, trend extrapolation from forecast-origin data and an explicit component model selected only on forecast-origin data. An oracle future statistic is a diagnostic upper bound and cannot enter the deployable comparison. The test pre-specifies component settings with distinct dynamics, compares error distributions and rankings, and uses realized future components only for ex-post scoring. The D4 claim gains support if at least one pre-specified rule changes its error relation or rank across settings in the declared direction. It also gains support if observed-coordinate exactness fails to predict the ranking.
+
+The boundary has a clear evidence status. D1 receives conditional support from comparative applications and mechanism studies. The controlled classical-transform simulation strengthens the underlying matching logic within the transformations tested and supplies a D1 analogue; it is not lineage-specific validation of RevIN, EMD/VMD or learned decomposition. D2 is supported descriptively by heterogeneity across targets, horizons and models, but has not been isolated in a factorial task intervention. D3 receives descriptive model- and horizon-dependent support from architecture and ablation evidence, with model capacity left as a composite contrast. D4 remains untested. The reviewed literature supplies the mechanism premise, and this review specifies an executable comparison, but the empirical ranking of reconstruction rules remains open. This distribution of support is why the review uses the determinants to organize claims rather than to assign an overall score to decomposition or normalization.
+
+\section{A controlled classical-transform analogue for transformation--DGP matching}
+\label{sec:simulation}
+
+The boundary implies a directional test. A transformation should help most when it matches the dominant non-stationary structure, and it should not be assumed to help universally. Two linked synthetic tracks evaluate that implication for classical transformations under a frozen local protocol. Together they stress-test the D1 matching logic and provide descriptive evidence relevant to D2 and D3. A matched/mismatched factorial comparison for RevIN, adaptive normalization, EMD/VMD and learned decomposition is specified in the research agenda, and D4 is not tested here.
+
+\paragraph{Protocol.}
+Both tracks crossed 18 data-generating processes, 10 transformations and horizons $h\in\{4,12,24\}$ over 30 replications. The classical track used five estimators (AR, ARIMA, ETS, gradient boosting and UCM) and produced \ExpClassicCells{} cells. The deep track used a two-layer GRU and a two-hidden-layer MLP with direct multi-horizon outputs and produced \ExpDeepCells{} cells. The transformations were none, first and seasonal differencing, fractional differencing, log, Box--Cox, linear detrending, STL detrending and two log-plus-differencing combinations. Confirmatory inference was restricted to 15 DGPs; the baseline, stationary AR(2) and level-break processes were held outside that family. MASE was the primary metric and sMAPE the secondary check. For the deep track, $\Delta=\mathrm{MASE}_{\mathrm{transform}}-\mathrm{MASE}_{\mathrm{none}}$ and the effect is the mismatched mean minus the matched mean, so a positive value favours matched transformations. Inference weighted the 15 confirmatory DGPs equally, resampled the DGP as the bootstrap unit, used 10{,}000 draws and applied Benjamini--Hochberg adjustment to the six-effect family. A precision rule extended the deep replications to 30 before the final analysis. The extension depended on Monte Carlo precision, not on the observed sign.
+
+\paragraph{Classical track.}
+Of the \ExpClassicCells{} classical cells, \ExpClassicSuccess{} produced finite forecasts and \ExpClassicFailures{} failed. Matched transformations beat the same-cell no-processing forecast in \ExpClassicMatchedWinPct\% of comparisons (95\% bootstrap CI [\ExpClassicMatchedWinLoPct, \ExpClassicMatchedWinHiPct]), whereas the paper-facing mismatched set, including identity, did so in \ExpClassicMismatchWinPct\% [\ExpClassicMismatchWinLoPct, \ExpClassicMismatchWinHiPct]. Mean MASE was \ExpClassicMatchedMASE{} for matched transformations and \ExpClassicMismatchMASE{} for mismatched transformations, a gap of \ExpClassicMASEGap. This direction supplies conditional directional support for D1 within the classical-transform track and an analogue for the matching logic. It is not a lineage-specific estimate for RevIN, adaptive normalization, EMD/VMD or learned decomposition. The matched win rate also locates the result: matched transformations improve on no processing slightly more often than not, rather than universally.
+
+The linear-trend case sharpens the boundary. No processing gave mean MASE 1.401, differencing gave 0.857, and the paired difference was \ExpClassicLinearDelta{} [\ExpClassicLinearDeltaLo, \ExpClassicLinearDeltaHi]. Differencing improved accuracy, but the direction was opposite to the pre-specified expectation. A 1{,}350-cell anchor sensitivity analysis found that 794 cells (58.8148\%) became worse, with mean $\Delta$MASE $+0.205282$; the linear-trend stratum had $+0.346492$. The result is reported as a directional miss and retained as exploratory evidence about the dependence of the transformation on the model and anchor configuration.
+
+\input{generated/classic_summary_table.tex}
+
+\paragraph{Deep track.}
+The deep track produced \ExpDeepSuccess{} successful cells out of \ExpDeepCells{} (\ExpDeepSuccessPct\%), with \ExpDeepFailures{} failures. All six confirmatory effects were positive: GRU effects were \ExpGRUHFourEffect{} at $h=4$, \ExpGRUHTwelveEffect{} at $h=12$ and \ExpGRUHTwentyFourEffect{} at $h=24$; MLP effects were \ExpMLPHFourEffect{}, \ExpMLPHTwelveEffect{} and \ExpMLPHTwentyFourEffect{} at the same horizons. Every 95\% confidence interval excluded zero and every Benjamini--Hochberg-adjusted $p$ value was below 0.001.
+
+The aggregate effect contains systematic heterogeneity. Of the \ExpDeepUnits{} DGP--horizon--model units, \ExpDeepPositiveUnits{} were positive and \ExpDeepNegativeUnits{} were negative. The negative cases were GRU deterministic-seasonal at $h=4$ ($-0.029944$), GRU quadratic-trend at $h=24$ ($-3.785625$) and MLP quadratic-trend at $h=24$ ($-0.947730$). Quadratic trend at the longest horizon was the only DGP that reversed in both models. This pattern is descriptive evidence for D2 and D3: the average direction is robust, while the sign and magnitude vary across DGP, horizon and architecture.
+
+\input{generated/deep_confirmatory_table.tex}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/experiment_dgp_horizon_effects.pdf}
+\caption{Deep-track effects by DGP and horizon for GRU and MLP. Each point is the mean over 30 replications. The three negative unit effects are marked below zero. The display is descriptive; inference is reported in Table~\ref{tab:deep-confirmatory}.}
+\label{fig:simulation-effects}
+\end{figure}
+
+\paragraph{Integrity and scope.}
+The deep result set contained 1{,}369 SHA256 checks with no mismatch and no missing file. The five deep failures arose from a non-finite value after inverse transformation, not from training failure. A separate round-trip audit found 24 non-finite audit values. One overlapped a failed cell, while the other 23 had finite forecasts and metrics and remain successful under the primary endpoint. Of those 23, 16 were stationary AR(2) at replication 18 and seven were near-unit-root-99 at replication 20. The 11 classical failures were retained rather than imputed. These checks distinguish computational failure, primary-endpoint success and restoration-audit anomaly.
+
+The experiment used one initialization per deep-model configuration and a single hardware environment. A cross-GPU audit over the replication 0--4 overlap (5{,}400 runs) found identical best epochs in 5{,}398 runs, identical prediction hashes in 72 runs and a MASE Pearson correlation of 0.99999873. Aggregate results are therefore numerically stable across hardware, while bitwise identity is not expected. The environment and reproducibility record are reported in Supplementary~C.
+
+Within the controlled classical-transform DGP family and the models examined, the simulation yields conditional directional support for D1 in the pre-specified direction. It also provides descriptive heterogeneity relevant to D2 across DGPs, horizons and architectures, and descriptive model dependence relevant to D3. The GRU--MLP contrast is a model interaction rather than a capacity intervention. The simulation does not manipulate deployment regime and does not compare D4 reconstruction rules. Its contribution is a reproducible test of the matching logic within the classical-transform family, with direct lineage-specific tests identified as the next empirical step.
+
+\section{Evaluation, reproducibility and decision-oriented diagnostics}
+\label{sec:evaluation}
+
+\subsection{Evaluation conditions that change the answer}
+
+A non-stationarity result becomes comparable when the protocol reports four choices. These concern where the transformation is estimated and which information is available at the forecast origin. They also specify how the forecast is returned to the original scale or time grid and how the model is refitted. EMD estimated on the full series before splitting can make test information available before the split and change method rankings \cite{Yang_2024_EMDLeakage}. Benchmark construction adds a second condition: preprocessing, splitting and metric choices can change rankings independently of the forecasting mechanism \cite{Qiu_2024_TFB}. The same logic applies to normalization. The origin-window statistic, output-side correction and future-window inverse rule must be specified separately \cite{Kim_2022_RevIN,Li_2026_AffineMapping}.
+
+Attribution requires a matched comparison. When decomposition or normalization is embedded in a larger architecture, an end-to-end error improvement combines the removal, backbone and restoration stage. Linear-mapping ablations and component-level trend analyses show why these contributions must be separated \cite{Zeng_2023_TransformersEffective,Kreuzer_2025_UnpackTrend}. A minimum attribution design holds the backbone, information set and correction stage fixed while varying removal. Learned decomposition additionally reports parameter count and optimization budget because removal and representation are jointly selected. This design turns a pipeline gain into evidence about the mechanism that produced it.
+
+\subsection{Uncertainty, explanation and decision records}
+
+The retained corpus contains probabilistic decomposition, temporal normalization flow and uncertainty-aware remaining-useful-life constructions \cite{Jin_2025_SeasonDecProb,Ye_2024_TNF,Aizpurua_2022_ProbRUL}. These studies show that decomposed and normalized pipelines can support outputs beyond a point forecast. They also identify the evaluation fields that a decision-oriented study should report. A common record makes calibration, explanation and downstream value visible without conflating them with mean accuracy.
+
+The diagnostic record has six fields. The first is the forecast origin and admissible information set. The second is the removed object and restoration grade. The third is the output type: point, quantile, distribution or scenario. The fourth is the uncertainty statement and calibration evidence. The fifth is the explanation target, with a faithfulness or stability test where an explanation is claimed. The sixth is the decision loss, constraint or utility with the corresponding regret. The first three fields follow directly from the contract. The last three define the evidence needed when a forecast is used for calibration-sensitive, explanation-sensitive or cost-sensitive decisions.
+
+This record separates three common evaluation questions. A point forecast can improve while its predictive distribution becomes less calibrated. An explanation can appear plausible while remaining unstable under retraining. A forecast can have low average error while producing high regret under asymmetric costs. Reporting uncertainty, explanation and decision loss as separate records makes each question testable and prevents a single error metric from standing in for all three.
+
+\subsection{Reproducibility record}
+
+The frozen assignment contains 97 entries and one non-empty reference number per row in Supplementary~A, Table~A1. A historical crosswalk links the current assignment to an earlier assignment file. The crosswalk aligned 66 rows exactly and recorded 32 family- or layer-label conflicts; all 32 were adjudicated. The 25 historical family aliases normalize to the current vocabulary, and the seven disputed layer cells retain their labels. Two boundary rows changed family from F3 to F1 \cite{Sulaiman_2022_ResidentialEMD,Li_2023_HeatLoadMEMD}, one changed Axis~2 from spectral-phase to trend-seasonal \cite{Ali_2019_ICEEMDANWave}, and the remaining boundary rows retained v1. The revised frozen assignment is the authority for family, axis, grade and evidence-layer counts. The final BBL is the authority for reference numbers, and the crosswalk remains an audit record.
+
+Figure~\ref{fig:crosscitation} is supported by a recorded snapshot and anchor pools, and Figure~\ref{fig:benefit-boundary} is an author-compiled schematic. Table~A1 is included in Supplementary~A. The manuscript source, crosswalk, count record, citation-bridge build inputs, simulation generators and derived tables form the reproducibility record. A persistent archive identifier will be assigned before submission. The supplementary material documents the external implementation used in parts of the simulation design and the extensions added here.
+
+\section{Research agenda for decision-oriented forecasting}
+\label{sec:agenda}
+
+\subsection{From the contract to a research programme}
+
+The contract can be extended to \emph{diagnose--remove--represent--restore--quantify--explain--decide}. The reviewed corpus provides the vocabulary for the first four steps and partial support for the last three. RQ5 asks how fuzzy, rough-set, granular and evolutionary operators would interact with the contract. RQ6 asks how calibration, explanation faithfulness, cost sensitivity, regret and utility should be evaluated. Both questions define an evidence programme rather than a completed literature claim.
+
+\begin{table}[t]
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}X@{}}
+\toprule
+Direction & Frozen core (97) & Extension (25) & Evidence required before substantive inclusion \\
+\midrule
+Direct mechanism-lineage factorial test & Mechanism evidence; no matched/mismatched factorial & Application comparisons; no matched/mismatched factorial & Fixed backbone and information set; matched and mismatched EMD/VMD/CEEMDAN and RevIN conditions; repeated comparison \\
+Fuzzy, granular and possibility-based forecasting & No eligible row & No eligible row & Full-text coding, membership or granule definition, and a mechanism-level comparison with the contract \\
+Rough sets and evolutionary optimization & No eligible row as a principal mechanism & No eligible row as a principal mechanism & Operator-level comparison, optimization objective and matched computational budget \\
+Uncertainty quantification and calibration & Adjacent probabilistic examples only & No direct probabilistic evidence & Proper scoring, coverage, sharpness, calibration and comparison across restoration grades \\
+Interpretable forecasting and explanation stability & Mechanism and ablation evidence; limited formal faithfulness testing & No formal faithfulness or stability test & Defined explanation target, intervention or perturbation test, and stability across retraining \\
+Cost-sensitive forecasting and decision-focused learning & No eligible row & No eligible row & Decision model, loss or utility, baseline policy, regret and external validity \\
+\bottomrule
+\end{tabularx}
+\caption{Scope probe for adjacent research directions. Each row states the current corpus coverage and the evidence required before the review can make a substantive claim about that direction.}
+\label{tab:research-gaps}
+\end{table}
+
+\subsection{Minimum evidence standard}
+
+An extension enters the evidence base after three gates. First, the search records the database, query, execution date, hit count and screening decision. Second, each included source receives a citation key, reference number, evidence layer and mechanism coordinate. Third, a claim that an operator improves a decision reports the decision loss or utility, the comparison baseline and the information set available at prediction time. A lower forecasting error establishes a metric result; it becomes decision evidence only when the decision model and its loss are specified. A plausible explanation becomes explanation evidence only when its faithfulness or stability is tested.
+
+The agenda also needs a negative-result rule. If a topic is searched and no eligible source is found, the review may report that the retained corpus contains no eligible evidence. It does not state that the literature contains none. This distinction keeps the scoped appraisal separate from a universal claim and prevents a generic method description from standing in for evidence.
+
+\subsection{Work before extension}
+
+The controlled classical-transform simulation supplies conditional directional support for D1 and descriptive heterogeneity relevant to D2 and D3. Four steps complete the programme. First, archive the analysis and derived tables at a persistent location. Second, run a matched/mismatched factorial test of EMD/VMD/CEEMDAN and RevIN/adaptive normalization under a fixed backbone and information set. Third, run the D4 comparison of forecast-origin-admissible reconstruction rules under a fixed information set and scoring protocol. Fourth, execute the adjacent searches with an explicit database, query, date, hit-count and screening record. These steps turn the extended pipeline and adjacent directions into testable research lines.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Non-stationarity handling is most informative when it is described as a mechanism rather than a preprocessing label. The remove--represent--restore contract identifies what a pipeline removes, how the retained series is represented, and how the forecast returns to the original coordinates. The three axes distinguish removal granularity, removed content and restoration form. Grades~I--III separate exact observed-coordinate inversion, approximate restoration and structural recombination. This vocabulary connects explicit decomposition with adaptive normalization and explains why methods carrying the same name can support different claims.
+
+The integrated core and the 25 retained Chinese-language extension studies make the benefit boundary concrete. Decomposition is most informative when its components align with forecastable structure and when screening, correction and recombination preserve that information. Reversible normalization provides an inspectable treatment of location--scale shift, while dual, polynomial, adaptive and re-injection designs show that selective retention often matters more than maximal removal. Across the reviewed mechanisms, matched transformations are not universally better than no processing. The controlled classical-transform simulation yields conditional directional support for D1 as a mechanism analogue. It also supplies descriptive heterogeneity relevant to D2 and descriptive model- and horizon-dependent evidence relevant to D3. Its scope is the classical-transform family, so direct tests of RevIN, adaptive normalization, EMD/VMD and learned decomposition remain the next empirical step. D4 remains untested and is the next decisive reconstruction comparison.
+
+The resulting research standard is decision-oriented. A study should state the removed object, restoration grade, forecast-origin information set, output type and evaluation loss. It should separate attribution from end-to-end error, calibration from point accuracy, and explanation stability from explanatory plausibility. The contract, restoration grades, boundary framework and source-linked synthesis provide a common basis for that work. The next empirical programme pairs a direct matched/mismatched factorial test of the two lineages with the D4 comparison of forecast-origin-admissible future-component reconstruction rules. It then proceeds to external validation and decision-level evaluation of the mechanisms that the boundary identifies.

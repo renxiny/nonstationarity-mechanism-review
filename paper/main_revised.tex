@@ -1,0 +1,79 @@
+\documentclass[review,10pt]{elsarticle}
+
+\usepackage[a4paper,margin=2.2cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{enumitem}
+\usepackage{xeCJK}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+
+\setCJKmainfont{SimSun}
+\setCJKsansfont{SimSun}
+\setCJKmonofont{SimSun}
+\graphicspath{{data/}{../}}
+\makeatletter
+\def\input@path{{data/}{../}}
+\makeatother
+
+\hyphenation{com-po-nent-re-com-bi-na-tion
+             fre-quen-cy-band-re-com-po-si-tion
+             state-re-cur-sion
+             het-ero-sce-das-tic
+             het-ero-sce-das-tic-i-ty
+             sta-tion-ar-i-za-tion
+             non-sta-tion-ar-i-ty}
+\setlength{\emergencystretch}{3em}
+\setlength{\textheight}{620pt}
+\setlength{\textfloatsep}{14pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\setlength{\floatsep}{14pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{6pt}
+\setlength{\belowcaptionskip}{2pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {12\p@ \@plus 4\p@ \@minus 2\p@}{6\p@ \@plus 3\p@ \@minus 2\p@}%
+  {\normalsize\bfseries\boldmath}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {9\p@ \@plus 4\p@ \@minus 2\p@}{2\p@ \@plus 3\p@ \@minus 2\p@}%
+  {\normalfont\normalsize\itshape}}
+\renewcommand\subsubsection{\@startsection{subsubsection}{3}{\z@}%
+  {9\p@ \@plus 4\p@ \@minus 2\p@}{\p@}%
+  {\normalfont\normalsize\itshape}}
+\makeatother
+\linespread{1.0}\selectfont
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\norm}[1]{\left\lVert #1 \right\rVert}
+\newcommand{\code}[1]{\texttt{#1}}
+
+\begin{document}
+
+\begin{frontmatter}
+\input{titlepage_revised_v2}
+\end{frontmatter}
+
+\input{generated/experiment_numbers.tex}
+\input{body_revised_v2.tex}
+\input{declarations.tex}
+
+\bibliographystyle{data/elsarticle-num-local}
+{\linespread{0.92}\footnotesize\selectfont
+\bibliography{data/final_references}}
+
+\clearpage
+\appendix
+\input{supplementary_A_revised.tex}
+\clearpage
+\input{supplementary_B_revised.tex}
+\clearpage
+\input{supplementary_C_revised.tex}
+
+\end{document}

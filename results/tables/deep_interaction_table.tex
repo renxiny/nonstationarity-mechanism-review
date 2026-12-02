@@ -1,0 +1,43 @@
+\begingroup
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{longtable}{@{}llrrr@{}}
+\caption{Model interaction by horizon and transform. Entries are mean change in MASE relative to none. A negative GRU-minus-MLP value means that the GRU delta was lower than the MLP delta in the paired cells. This is a descriptive model contrast, not a capacity intervention.}\label{tab:deep-interaction}\\\toprule
+$h$ & Transform & MLP $\Delta$ & GRU $\Delta$ & GRU $-$ MLP \\
+\midrule
+\endfirsthead
+\toprule
+$h$ & Transform & MLP $\Delta$ & GRU $\Delta$ & GRU $-$ MLP \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+4 & boxcox & $0.276$ & $0.635$ & $0.359$ \\
+4 & difference & $-0.540$ & $-0.802$ & $-0.263$ \\
+4 & fractional\_\hspace{0pt}difference & $0.203$ & $0.101$ & $-0.101$ \\
+4 & linear\_\hspace{0pt}detrend & $-0.354$ & $-0.694$ & $-0.339$ \\
+4 & log & $0.446$ & $0.784$ & $0.338$ \\
+4 & log+difference & $-0.471$ & $-0.705$ & $-0.233$ \\
+4 & log+seasonal\_\hspace{0pt}difference & $0.925$ & $0.558$ & $-0.367$ \\
+4 & seasonal\_\hspace{0pt}difference & $0.464$ & $-0.159$ & $-0.623$ \\
+4 & stl\_\hspace{0pt}detrend & $-0.426$ & $-0.729$ & $-0.304$ \\
+12 & boxcox & $0.269$ & $0.596$ & $0.327$ \\
+12 & difference & $-0.825$ & $-1.498$ & $-0.673$ \\
+12 & fractional\_\hspace{0pt}difference & $0.278$ & $0.068$ & $-0.210$ \\
+12 & linear\_\hspace{0pt}detrend & $-0.519$ & $-1.169$ & $-0.650$ \\
+12 & log & $0.238$ & $0.699$ & $0.461$ \\
+12 & log+difference & $-0.637$ & $-1.129$ & $-0.492$ \\
+12 & log+seasonal\_\hspace{0pt}difference & $0.956$ & $1.571$ & $0.616$ \\
+12 & seasonal\_\hspace{0pt}difference & $0.368$ & $-0.295$ & $-0.663$ \\
+12 & stl\_\hspace{0pt}detrend & $-0.658$ & $-1.199$ & $-0.541$ \\
+24 & boxcox & $2.356$ & $0.096$ & $-2.260$ \\
+24 & difference & $-2.027$ & $-2.641$ & $-0.614$ \\
+24 & fractional\_\hspace{0pt}difference & $0.381$ & $0.029$ & $-0.351$ \\
+24 & linear\_\hspace{0pt}detrend & $-1.544$ & $-1.059$ & $0.485$ \\
+24 & log & $2.282$ & $0.235$ & $-2.048$ \\
+24 & log+difference & $-1.576$ & $-1.911$ & $-0.335$ \\
+24 & log+seasonal\_\hspace{0pt}difference & $0.225$ & $0.614$ & $0.389$ \\
+24 & seasonal\_\hspace{0pt}difference & $-0.677$ & $-1.367$ & $-0.691$ \\
+24 & stl\_\hspace{0pt}detrend & $-1.646$ & $-1.923$ & $-0.278$ \\
+\end{longtable}
+\endgroup

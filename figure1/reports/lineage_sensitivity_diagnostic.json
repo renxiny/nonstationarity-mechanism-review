@@ -1,0 +1,65 @@
+[
+  {
+    "variant": "S0",
+    "deep_anchors": "NTT;SAN;FAN;DishTS",
+    "status": "evaluated",
+    "reason": "",
+    "universe": 34212,
+    "deep_pool": 1803,
+    "signal_pool": 32452,
+    "cross_lineage": 43,
+    "cs_deep": 1111,
+    "cs_signal": 3740,
+    "cs_cross": 20,
+    "null_expectation": 1509.4940167439206,
+    "K": 10000,
+    "lower_tail_p": 9.999000099990002e-05,
+    "seed": 20261119
+  },
+  {
+    "variant": "S1",
+    "deep_anchors": "RevIN",
+    "status": "not_evaluable",
+    "reason": "No frozen 2026-11-19 citing-work set for RevIN in data/r21; live API results were not substituted."
+  },
+  {
+    "variant": "S2",
+    "deep_anchors": "RevIN;DLinear",
+    "status": "not_evaluable",
+    "reason": "No frozen 2026-11-19 citing-work sets for RevIN or DLinear in data/r21; live API results were not substituted."
+  },
+  {
+    "variant": "S3",
+    "deep_anchors": "NTT",
+    "status": "evaluated",
+    "reason": "",
+    "universe": 33935,
+    "deep_pool": 1521,
+    "signal_pool": 32452,
+    "cross_lineage": 38,
+    "cs_deep": 938,
+    "cs_signal": 3740,
+    "cs_cross": 19,
+    "null_expectation": 1307.9494530440782,
+    "K": 10000,
+    "lower_tail_p": 9.999000099990002e-05,
+    "seed": 20261119
+  },
+  {
+    "variant": "S4",
+    "deep_anchors": "SAN",
+    "status": "evaluated",
+    "reason": "",
+    "universe": 32630,
+    "deep_pool": 184,
+    "signal_pool": 32452,
+    "cross_lineage": 6,
+    "cs_deep": 143,
+    "cs_signal": 3740,
+    "cs_cross": 4,
+    "null_expectation": 178.60719481898036,
+    "K": 10000,
+    "lower_tail_p": 9.999000099990002e-05,
+    "seed": 20261119
+  }
+]

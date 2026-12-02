@@ -1,0 +1,155 @@
+% Final Appendix C fragment. Experiment numbers are input once by main_revised.tex.
+\section{Online Supplementary Material C. Controlled simulation}
+
+\subsection*{C.1 Status, provenance and separation of analyses}
+
+This supplement documents two linked, pre-specified controlled simulation tracks under a frozen local protocol (version deep-v1, frozen 2026-11-28; no public registration identifier). The tracks are reported in Section~\ref{sec:simulation} of the main text. Both tracks use classical transformations on synthetic DGPs. They are a controlled stress test and mechanism analogue, not a direct computational validation of RevIN, adaptive normalization, EMD/VMD or learned decomposition. No new model training was conducted after the frozen confirmatory analysis; all reported results come from the frozen result files. The 30-replication deep track is the final confirmatory analysis; the earlier 13-replication run was an intermediate analysis used only to apply the pre-specified precision rule. The extension was triggered by Monte Carlo precision, not by the sign of the estimated effect, and all six confirmatory effects were extended together.
+
+The analyses are separated into three categories. The six deep-model effects in Table~\ref{tab:deep-confirmatory} are confirmatory and use the pre-specified 15-DGP family with Benjamini--Hochberg adjustment. The DGP-by-horizon unit effects, generating-process class summaries, within-cell ranks, model interactions and anchor sensitivity are descriptive or exploratory. The failure and round-trip audit tables describe data integrity and are not additional hypothesis tests. No exploratory table upgrades the claims attached to the confirmatory results.
+
+The DGP definitions, the ten-operation transformation engine and parts of the runner and metric design depend on an external author-public implementation. That implementation is identified in the data and code availability statement of the main text. The present project audited, extended and executed that implementation. It does not claim that every generating process, transformation or evaluation component was designed from scratch, nor does it claim an independent reimplementation with formal equivalence certification.
+
+\subsection*{C.2 Frozen protocol and analysis populations}
+
+Both tracks crossed the same 18 DGPs and ten transformations with horizons $h\in\{4,12,24\}$ and 30 replications. \begin{sloppypar}\raggedright The DGPs were \code{baseline}, \code{stationary\_ar2}, \code{linear\_trend}, \code{quadratic\_trend}, \code{trend\_seasonal}, \code{random\_walk}, \code{random\_walk\_drift}, \code{near\_unit\_root\_90}, \code{near\_unit\_root\_95}, \code{near\_unit\_root\_99}, \code{arfima\_d20}, \code{arfima\_d40}, \code{seasonal\_unit\_root}, \code{deterministic\_seasonal}, \code{level\_break}, \code{trend\_break}, \code{increasing\_variance} and \code{multiplicative\_variance}. The ten transformations were none, first difference, seasonal difference, fractional difference, log, Box--Cox, linear detrending, STL detrending, log plus first difference, and log plus seasonal difference.\end{sloppypar} Confirmatory inference was restricted to the 15 DGPs with a defined matched transformation. The DGPs held outside that family were \code{baseline}, \code{stationary\_ar2} and \code{level\_break}. These ten operations are classical transformations; neither track evaluates RevIN, adaptive normalization, EMD/VMD or a learned decomposition.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.25\linewidth}>{\raggedright\arraybackslash}p{0.18\linewidth}>{\raggedright\arraybackslash}p{0.35\linewidth}>{\raggedright\arraybackslash}p{0.14\linewidth}@{}}
+\toprule
+DGP & Class & Matched transformation(s) & Match status \\
+\midrule
+\code{baseline} & stationary & \code{none} & outside family \\
+\code{stationary\_ar2} & stationary & \code{none} & outside family \\
+\code{linear\_trend} & trend\_stationary & \code{linear\_detrend}, \code{stl\_detrend} & direct \\
+\code{quadratic\_trend} & trend\_stationary & \code{linear\_detrend}, \code{stl\_detrend} & approximate \\
+\code{trend\_seasonal} & trend\_stationary & \code{linear\_detrend}, \code{stl\_detrend} & direct \\
+\code{random\_walk} & difference\_stat & \code{difference} & direct \\
+\code{random\_walk\_drift} & difference\_stat & \code{difference} & direct \\
+\code{near\_unit\_root\_90} & near\_unit\_root & \code{difference}, \code{linear\_detrend} & ambiguous/broad \\
+\code{near\_unit\_root\_95} & near\_unit\_root & \code{difference}, \code{linear\_detrend} & ambiguous/broad \\
+\code{near\_unit\_root\_99} & near\_unit\_root & \code{difference}, \code{linear\_detrend} & ambiguous/broad \\
+\code{arfima\_d20} & fractional & \code{fractional\_difference} & direct \\
+\code{arfima\_d40} & fractional & \code{fractional\_difference} & direct \\
+\code{seasonal\_unit\_root} & seasonal\_unit\_root & \code{seasonal\_difference} & direct \\
+\code{deterministic\_seasonal} & seasonal\_stationary & \code{seasonal\_difference} & broad \\
+\code{level\_break} & structural\_break & \code{none} & outside family \\
+\code{trend\_break} & structural\_break & \code{linear\_detrend} & approximate \\
+\code{increasing\_variance} & heteroscedastic & \code{log}, \code{boxcox} & direct \\
+\code{multiplicative\_variance} & heteroscedastic\_trend & \code{log}, \code{boxcox}, \code{linear\_detrend} & broad \\
+\bottomrule
+\end{tabular}
+\caption{Author-assigned matched-transformation map used by both tracks. The map is taken from the frozen DGP metadata rather than estimated from results. ``Direct'', ``approximate'', ``broad'' and ``ambiguous'' describe the strength of the theoretical match, not an empirical validation.}
+\label{tab:matched-transformation-map}
+\end{table}
+
+These labels are the frozen author-assigned map in \code{dgp\_balanced.py}, not an independently validated ground truth. The near-unit-root rows are ambiguous or broad; the quadratic-trend, deterministic-seasonal and trend-break rows are approximate or broad. The main estimand retains these labels, and no exclusion sensitivity analysis is reported.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}>{\raggedright\arraybackslash}p{0.34\linewidth}@{}}
+\toprule
+Element & Classical track & Deep track \\
+\midrule
+DGP $\times$ transformation $\times$ horizon $\times$ replication & $18\times10\times3\times30$ & $18\times10\times3\times30$ \\
+Models & AR, ARIMA, ETS, gradient boosting, UCM & two-layer GRU; two-hidden-layer MLP \\
+Grid size & 81{,}000 cells & 32{,}400 cells \\
+Primary metric & MASE; sMAPE secondary & MASE; sMAPE secondary \\
+Confirmatory family & Pre-specified classical endpoints & Six model-by-horizon effects over 15 DGPs \\
+\bottomrule
+\end{tabular}
+\caption{Frozen grid and analysis populations. The model banks are reported separately and are not pooled into a single ranking.}
+\label{tab:simulation-protocol}
+\end{table}
+
+For the deep track, each transformed training series was standardized using training-only location and scale. Models received a fixed lookback of 52 observations and produced all horizons directly rather than by recursive rolling. The GRU used two layers with hidden size 64 and dropout 0.1; the MLP used two hidden layers of widths 128 and 64 with dropout 0.1. Both used mean squared error, Adam with learning rate $10^{-3}$ and weight decay $10^{-4}$, batch size 32, at most 100 epochs, at least 5 epochs, early-stopping patience 10 and gradient clipping at global norm 1.0. The main run used one initialization per configuration with \code{init\_offset=0}; it does not identify initialization robustness.
+
+The main seed for each deep-model configuration was \code{100000 + 1000 * dgp\_index + rep}. All transformations within the same \code{(dgp, rep, horizon, model)} block shared the same initialization seed. GPU execution used four jobs with one thread per job. The GRU used the native CUDA RNN path with cuDNN disabled because the installed cuDNN build terminated at interpreter exit for the two-layer dropout GRU. Model layers, width, dropout and training budget were unchanged.
+
+\subsection*{C.3 Endpoints and effect definitions}
+
+For each model, DGP, horizon and replication, let
+\[
+\Delta=\mathrm{MASE}_{\mathrm{transform}}-\mathrm{MASE}_{\mathrm{none}},
+\]
+and define the deep-model effect as
+\[
+\mathrm{effect}=\mathrm{mean}(\Delta_{\mathrm{mismatched}})-\mathrm{mean}(\Delta_{\mathrm{matched}}).
+\]
+A positive value means that matched transformations have a smaller MASE penalty than mismatched transformations. It is not a universal statement that a transformation beats no processing. The estimand assigns equal weight to the 15 confirmatory DGPs and uses the DGP as the bootstrap resampling unit. Within each DGP, matched and mismatched cells enter their respective means as observed, so the design does not additionally equalize weights across transformations within a DGP. Confidence intervals use 10{,}000 bootstrap draws. The six tests form one family and use Benjamini--Hochberg adjustment.
+
+The classical primary endpoints compare each non-identity transformation with the same cell's no-processing forecast. Two mismatched definitions are retained because they answer different questions: the paper-facing definition includes the identity comparison and the author-facing alternative excludes it. They are reported separately and are not interchangeable. Regret is the mean MASE above the ex-post best transformation in a DGP--replication--horizon row. It describes five candidate selectors within this simulation and is not a decision-loss or utility analysis.
+
+\subsection*{C.4 Classical-model results}
+
+The classical track produced \ExpClassicCells{} cells, of which \ExpClassicSuccess{} had finite forecasts and endpoints and \ExpClassicFailures{} failed. Matched transformations had a win rate of \ExpClassicMatchedWinPct\% against no processing, compared with \ExpClassicMismatchWinPct\% under the paper-facing mismatched definition. Mean MASE was \ExpClassicMatchedMASE{} for matched transformations and \ExpClassicMismatchMASE{} for mismatched transformations. The matched advantage is directional and limited rather than universal.
+
+The pre-specified linear-trend case did not behave in the expected direction. No processing had mean MASE 1.401, first differencing had 0.857, and the paired difference was \ExpClassicLinearDelta{} with 95\% bootstrap interval $[\ExpClassicLinearDeltaLo,\ExpClassicLinearDeltaHi]$. This is reported as a failed directional prediction. A separate exploratory anchor-sensitivity run covered 1{,}350 cells, of which 794 (58.8148\%) became worse when the restoration anchor was shifted. The mean MASE change was $+0.205282$, and the linear-trend stratum had $+0.346492$. This sensitivity analysis does not compare alternative forecast-origin-admissible future-component reconstruction rules and therefore does not test D4.
+
+The 11 failed classical cells are listed below. Ten were non-finite forecasts and one was a model-fit failure. No failed cell was imputed, replaced or silently dropped.
+
+\input{data/generated/classic_failures_table.tex}
+
+\subsection*{C.5 Deep-model confirmatory results}
+
+The deep track produced \ExpDeepSuccess{} successful cells out of \ExpDeepCells{} (\ExpDeepSuccessPct\%). All six pre-specified effects were positive and every adjusted $p$ value was below 0.001. The effects varied substantially by model and horizon; GRU effects were \ExpGRUHFourEffect{}, \ExpGRUHTwelveEffect{} and \ExpGRUHTwentyFourEffect{} at horizons 4, 12 and 24, while MLP effects were \ExpMLPHFourEffect{}, \ExpMLPHTwelveEffect{} and \ExpMLPHTwentyFourEffect{}. The largest confirmatory effect was the MLP effect at $h=24$.
+
+The aggregate effects conceal heterogeneity. Across \ExpDeepUnits{} DGP--horizon--model units, \ExpDeepPositiveUnits{} were positive and \ExpDeepNegativeUnits{} were negative. The negative units were GRU deterministic-seasonal at $h=4$ ($-0.029944$), GRU quadratic-trend at $h=24$ ($-3.785625$) and MLP quadratic-trend at $h=24$ ($-0.947730$). Quadratic trend at the longest horizon was the only DGP that was negative for both models. This supports conditional heterogeneity, not a uniform monotone law.
+
+\input{data/generated/deep_unit_effects_table.tex}
+
+The generating-process class summaries contain \ExpDeepClasses{} rows and are descriptive. Classes with fewer than two replicate-level effects were not bootstrapped and do not enter that table. The within-cell ranking table contains \ExpDeepRankRows{} rows, one for each available model--horizon--transformation combination. Mean ranks and top-one shares are descriptive summaries of the 30 replications; they are not selection-rule performance estimates.
+
+\input{data/generated/deep_class_effects_table.tex}
+\input{data/generated/deep_rank_table.tex}
+
+The model-interaction table contains \ExpDeepInteractions{} horizon--transformation rows and compares the mean MASE change of the GRU with that of the MLP in paired cells. A GRU--MLP difference is a contrast between two architectures under a shared protocol; it is not a randomized capacity intervention. No causal capacity or inductive-bias effect is identified.
+
+\input{data/generated/deep_interaction_table.tex}
+
+\subsection*{C.6 Failures, audit anomalies and extreme extrapolation}
+
+Five deep cells were unsuccessful under the primary definition. All five failed because an inverse transformation returned a non-finite forecast. They were not training failures. The table below retains all five cells without imputation.
+
+\input{data/generated/deep_failures_table.tex}
+
+A separate round-trip audit found 24 non-finite audit values. One overlaps a failed cell; the remaining 23 cells had finite forecasts and finite MASE and sMAPE. They therefore remain successful under the primary endpoint definition. Sixteen of these 23 were stationary AR(2) at replication 18 and seven were near-unit-root-99 at replication 20. They are listed below. The distinction is important: 24 audit anomalies do not mean that 28 or 29 training runs failed.
+
+\input{data/generated/deep_audit_table.tex}
+
+Extreme extrapolation was retained rather than trimmed. The largest successful deep-model MASE was 92.032161, and 1{,}542 successful cells had MASE greater than 10. These values remain in all descriptive summaries. Winsorizing or dropping them would change the reported distribution and was not part of the frozen primary analysis. The confirmatory effect uses MASE differences that include these extreme values; no post hoc truncation was applied.
+
+\subsection*{C.7 Reproducibility, environment and cross-hardware audit}
+
+The deep result set contained 1{,}369 SHA256 entries, with no mismatch and no missing file. The run took 930.8 seconds on the recorded environment: Python 3.12.0, PyTorch 2.11.0 with CUDA 12.8, and an NVIDIA RTX 2070 Super with 8 GB of memory. The cross-GPU audit covered the replication 0--4 overlap (5{,}400 runs). It found identical best epochs in 5{,}398 of 5{,}400 runs, identical prediction hashes in 72 of 5{,}400 runs and a MASE Pearson correlation of 0.99999873. The remaining 27 replications were not included in this cross-hardware comparison. Aggregate results were numerically stable across hardware, but individual predictions were not bitwise identical. The manuscript does not claim bitwise reproducibility across devices.
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}p{0.25\linewidth}p{0.61\linewidth}@{}}
+\toprule
+Record field & Definition or retained value \\
+\midrule
+\code{dgp} & One of the 18 generating-process names listed in Section C.2. \\
+\code{transform} & One of the ten frozen transformations. \\
+\code{model}, \code{horizon} & Model identifier and forecast horizon in \{4,12,24\}. \\
+\code{rep} & Replication index 0--29. \\
+\code{seed} & Recorded training seed; main deep seed is \code{100000 + 1000*dgp\_index + rep}. \\
+\code{status} & Primary success or failure status. \\
+\code{mase}, \code{smape} & Primary and secondary forecast errors when finite. \\
+\code{best\_epoch} & Early-stopping selection used for the final fixed-budget refit. \\
+\code{roundtrip\_audit\_error} & Transform--inverse audit error, retained even when the forecast endpoint is finite. \\
+\bottomrule
+\end{tabular}
+\caption{Data dictionary for the retained deep-result records. These fields support the counts and anomaly tables above.}
+\label{tab:simulation-data-dictionary}
+\end{table}
+
+\subsection*{C.8 What the simulation does and does not support}
+
+Within the synthetic-DGP analogue based on classical transformations and the model bank, the results provide conditional directional support for D1. Matched transformations outperform mismatched transformations in the pre-specified direction, while matched transformations are not universally better than no processing. They provide descriptive heterogeneity relevant to D2 across DGPs, horizons and architectures. The six positive confirmatory effects differ in size and three unit effects reverse, but the simulation did not manipulate task or deployment regime. They also provide descriptive evidence relevant to D3 through the GRU--MLP contrast; that contrast is not a capacity intervention and cannot identify a causal capacity effect. The results are an analogue within the classical-transform family and do not estimate the behavior of RevIN, adaptive normalization, EMD/VMD or learned decomposition.
+
+The simulation does not test D4. It does not compare alternative forecast-origin-admissible future-component reconstruction rules while fixing $S_1$, $D(m)$, the forecast-origin information set, Stage-2 output, target, horizon and loss. Anchor sensitivity is auxiliary evidence and is not a substitute for that comparison. The exercise remains an analogue within the classical-transform family rather than a lineage-specific validation of RevIN, adaptive normalization, EMD/VMD or learned decomposition. The simulation also does not establish real-data external validity, cross-initialization robustness, decision utility, uncertainty calibration or a general superiority ranking. The single initialization and single hardware family are explicit scope limits. All inferential claims remain bounded by the frozen 15-DGP confirmatory family and the two deep architectures examined.

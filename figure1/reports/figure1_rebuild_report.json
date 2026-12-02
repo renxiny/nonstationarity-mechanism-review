@@ -1,0 +1,40 @@
+{
+  "status": "rebuilt_from_frozen_json",
+  "source_files": [
+    "data/r21/pool_summary.json",
+    "data/r21/citation_basic.json",
+    "data/r21/citation_stratified.json"
+  ],
+  "snapshot": "2026-11-19",
+  "universe": 34212,
+  "deep_pool": 1803,
+  "signal_pool": 32452,
+  "cross_lineage": 43,
+  "computer_science": {
+    "deep_pool": 1111,
+    "signal_pool": 3740,
+    "cross_lineage": 20,
+    "deep_rate": 0.018001800180018002,
+    "signal_rate": 0.0053475935828877,
+    "shared_numerator_statement": "20 of the 43 cross-lineage papers; the same 20-paper subset is used in both descriptive proportions"
+  },
+  "analysis_path": "B",
+  "inference": "Descriptive counts and proportions only; no hypothesis test.",
+  "node_counts": {
+    "EMD": 25024,
+    "VMD": 9552,
+    "CEEMDAN": 3255,
+    "NTT": 1521,
+    "DishTS": 265,
+    "FAN": 139,
+    "SAN": 184
+  },
+  "outputs": [
+    "ASOC_reframe/figures/figure1_en.pdf",
+    "ASOC_reframe/figures/figure1_en.svg",
+    "ASOC_reframe/figures/figure1_en.png"
+  ],
+  "minimum_font_size_pt": 7.0,
+  "font_family": "DejaVu Serif",
+  "note": "Node heights use anchor-level cited-by counts on a log scale; they are not union-pool sizes."
+}
