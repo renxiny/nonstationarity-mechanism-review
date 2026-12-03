@@ -68,7 +68,7 @@
   },
   "expected_rows": 32400,
   "rows": 32400,
-  "elapsed_s": 930.8,
+  "elapsed_s": 48330.8,
   "sum_shard_elapsed_s": 1572.5,
   "gpu_peak_allocated_mb_max_shard": 77.0,
   "shards": [
@@ -651,5 +651,8 @@
     "--out",
     "D:\\xuexi\\yanjiusheng\\预印本复现\\fuxian\\deep\\output\\main_deep_v1_r30",
     "--verbose-dgp"
-  ]
+  ],
+  "last_resume_elapsed_s": 930.8,
+  "elapsed_definition": "total wall-clock time including interruption and resumed training",
+  "elapsed_source": "user-confirmed total; progress.log records the final resumed segment"
 }

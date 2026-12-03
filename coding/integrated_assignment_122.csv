@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿row_index,corpus_origin,doc_id,citation_key,ref_number,family_v2,axis1_v2,axis2_v2,axis3_v2,grade_v2,layer_v2,source_version,freeze_date
 1,core_97,,Huang_1998_EMD,15,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
 2,core_97,,Wu_2009_EEMD,21,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
@@ -121,3 +122,128 @@
 120,chinese_extension_25,46,ZHEXT46Li2015,31,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
 121,chinese_extension_25,48,ZHEXT48Su2016,44,F1,component-level,trend-seasonal,component-recombination,III,L1,2.1-ext-final,2026-12-02
 122,chinese_extension_25,50,ZHEXT50Zhang2015,33,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+=======
+﻿row_index,corpus_origin,doc_id,citation_key,ref_number,family_v2,axis1_v2,axis2_v2,axis3_v2,grade_v2,layer_v2,source_version,freeze_date
+1,core_97,,Huang_1998_EMD,15,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+2,core_97,,Wu_2009_EEMD,21,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+3,core_97,,Wu_2009_MEEMD,23,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+4,core_97,,Torres_2011_CEEMDAN,22,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+5,core_97,,Yeh_2010_CEEMD,24,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+6,core_97,,Dragomiretskiy_2014_VMD,16,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+7,core_97,,Rehman_2019_MVMD,27,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+8,core_97,,Nazari_2020_SVDMD,26,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+9,core_97,,Zheng_2014_PEEMD,25,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+10,core_97,,Stallone_2020_StalloneEMD,40,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+11,core_97,,VanJaarsveldt_2023_EMDTutorial,41,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+12,core_97,,Bykahin_2019_ARIMAANNEMD,47,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+13,core_97,,Ali_2019_ICEEMDANWave,53,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+14,core_97,,Ali_2020_CEEMDANRain,57,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+15,core_97,,Huang_2022_MEMDPeakLoad,48,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+16,core_97,,Yao_2023_MEMDTCNStock,52,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+17,core_97,,Fang_2020_EEMDAgri,50,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+18,core_97,,Yang_2019_EMDELMWind,46,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+19,core_97,,Li_2023_ParkingICEEMDAN,54,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+20,core_97,,Jin_2020_EMDGRUAgri,51,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+21,core_97,,Guo_2022_CEEMDANTCN,49,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+22,core_97,,Liu_2019_EMDCement,58,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+23,core_97,,Passalis_2020_DAIN,86,F2,global-instance,position-scale,affine,II,--,2.1,2026-11-30
+24,core_97,,Deng_2021_STNorm,95,F2,local-slice,position-scale,affine,II,--,2.1,2026-11-30
+25,core_97,,Liu_2022_NTT,88,F2,global-instance,position-scale,state-recursion,III,--,2.1,2026-11-30
+26,core_97,,Fan_2023_DishTS,87,F2,global-instance,position-scale,affine,I,--,2.1,2026-11-30
+27,core_97,,Liu_2023_SAN,13,F2,local-slice,position-scale,affine,II,--,2.1,2026-11-30
+28,core_97,,Ye_2024_FAN,89,F2,frequency-band,spectral-phase,frequency-band-recomposition,III,--,2.1,2026-11-30
+29,core_97,,Dai_2024_DDN,91,F2,frequency-band,spectral-phase,frequency-band-recomposition,III,--,2.1,2026-11-30
+30,core_97,,Fan_2024_DFDL,92,F2,frequency-band,spectral-phase,frequency-band-recomposition,III,L3,2.1,2026-11-30
+31,core_97,,Urettini_2024_GASNorm,14,F2,global-instance,position-scale,affine,II,L3,2.1,2026-11-30
+32,core_97,,Fan_2025_INFlow,93,F2,global-instance,position-scale,distribution-parameter,I,--,2.1,2026-11-30
+33,core_97,,Ye_2024_TNF,123,F2,global-instance,position-scale,distribution-parameter,I,--,2.1,2026-11-30
+34,core_97,,Zhang_2025_MultiPeriodNorm,68,F2,local-slice,position-scale,affine,II,L3,2.1,2026-11-30
+35,core_97,,Guan_2026_FEAN,90,F2,frequency-band,spectral-phase,frequency-band-recomposition,III,--,2.1,2026-11-30
+36,core_97,,Ma_2024_UMixer,97,F2,global-instance,position-scale,state-recursion,III,--,2.1,2026-11-30
+37,core_97,,Wang_2024_VHT,98,F2,global-instance,position-scale,state-recursion,III,--,2.1,2026-11-30
+38,core_97,,He_2025_RobustMTS,99,F2,global-instance,position-scale,affine,II,--,2.1,2026-11-30
+39,core_97,,Sonmezer_2026_CANet,100,F2,local-slice,position-scale,state-recursion,III,--,2.1,2026-11-30
+40,core_97,,Kim_2025_TAFAS,104,F2,none,none,identity,-,L3,2.1,2026-11-30
+41,core_97,,Sun_2025_PatchExperts,101,F2,local-slice,position-scale,state-recursion,III,--,2.1,2026-11-30
+42,core_97,,Petralia_2025_NILMFormer,102,F2,local-slice,position-scale,state-recursion,III,--,2.1,2026-11-30
+43,core_97,,Xing_2025_S2LNet,103,F2,global-instance,position-scale,state-recursion,III,--,2.1,2026-11-30
+44,core_97,,Kim_2022_RevIN,12,F2,global-instance,position-scale,affine,I,--,2.1,2026-11-30
+45,core_97,,Olivares_2023_NBEATSx,74,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+46,core_97,,Bandara_2025_MSTL,72,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+47,core_97,,Dudek_2023_STD,73,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+48,core_97,,Zhang_2023_DFNet,79,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+49,core_97,,Luo_2025_TFDNet,70,F3,frequency-band,spectral-phase,frequency-band-recomposition,III,--,2.1,2026-11-30
+50,core_97,,Wang_2023_DESTformer,75,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+51,core_97,,Cao_2023_InParformer,76,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+52,core_97,,Stitsyuk_2025_xPatch,77,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+53,core_97,,Hu_2025_AMSD,66,F3,component-level,trend-seasonal,component-recombination,III,L3,2.1,2026-11-30
+54,core_97,,An_2026_FreDN,67,F3,frequency-band,spectral-phase,frequency-band-recomposition,III,L3,2.1,2026-11-30
+55,core_97,,Qiu_2025_DBLoss,71,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+56,core_97,,Abdollahi_2020_CrudeOilDecomp,55,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+57,core_97,,Zhang_2022_TFAD,82,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+58,core_97,,Dou_2025_MoEDSTSolar,81,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+59,core_97,,Delibasoglu_2026_LearnableMSDecomp,69,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+60,core_97,,Kreuzer_2025_UnpackTrend,122,F3,component-level,trend-seasonal,component-recombination,III,L1,2.1,2026-11-30
+61,core_97,,Li_2023_HeatLoadMEMD,126,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+62,core_97,,Sulaiman_2022_ResidentialEMD,125,F1,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+63,core_97,,Ding_2026_CarbonSelfDecomp,56,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+64,core_97,,Jin_2025_SeasonDecProb,45,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+65,core_97,,Seo_2025_STMTM,80,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+66,core_97,,Oreshkin_2020_NBEATS,64,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+67,core_97,,Wu_2021_Autoformer,17,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+68,core_97,,Zhou_2022_FEDformer,65,F3,frequency-band,spectral-phase,frequency-band-recomposition,III,--,2.1,2026-11-30
+69,core_97,,Wang_2024_TimeMixer,78,F3,component-level,trend-seasonal,component-recombination,III,--,2.1,2026-11-30
+70,core_97,,Zeng_2023_TransformersEffective,7,F4,global-instance,position-scale,affine,I,L1,2.1,2026-11-30
+71,core_97,,Li_2026_OverStationBus,108,F4,global-instance,position-scale,affine,I,L1,2.1,2026-11-30
+72,core_97,,Walczewski_2024_StationarSolar,109,F4,global-instance,position-scale,affine,I,L1,2.1,2026-11-30
+73,core_97,,Yang_2024_EMDLeakage,85,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L1,2.1,2026-11-30
+74,core_97,,Ryan_2025_StochDetTrend,2,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L2,2.1,2026-11-30
+75,core_97,,Bayram_2022_DriftToDegradation,116,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+76,core_97,,Qiu_2024_TFB,6,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+77,core_97,,Zhao_2025_ProactiveAdapt,105,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L3,2.1,2026-11-30
+78,core_97,,Li_2026_AffineMapping,121,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L1,2.1,2026-11-30
+79,core_97,,Chen_2024_SSMDetrend,110,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L2,2.1,2026-11-30
+80,core_97,,Cabral_2026_FinNonStationarity,111,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L2,2.1,2026-11-30
+81,core_97,,Wu_2026_OODSurvey,112,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L2,2.1,2026-11-30
+82,core_97,,Aizpurua_2022_ProbRUL,124,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L2,2.1,2026-11-30
+83,core_97,,Zhou_2026_StationarityRAG,113,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L3,2.1,2026-11-30
+84,core_97,,Liu_2021_RegionDriftEnsemble,120,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+85,core_97,,SuarezCetrulo_2023_RecurringDriftSurvey,115,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+86,core_97,,Yuan_2022_DriftAdaptDL,118,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+87,core_97,,Hinder_2024_ConceptDriftPartA,117,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+88,core_97,,Mahdi_2024_DriftRoadmap,119,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L4,2.1,2026-11-30
+89,core_97,,Gul_2026_DiffLSTM,114,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L3,2.1,2026-11-30
+90,core_97,,Ahmed_2026_NormTSFM,8,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L1,2.1,2026-11-30
+91,core_97,,Cai_2023_MemDA,106,F2+F4,n/a,n/a,n/a,-,L1,2.1,2026-11-30
+92,core_97,,Duan_2023_HypernetDistShift,94,F4,n/a (evidence),n/a (evidence),n/a (evidence),-,L1,2.1,2026-11-30
+93,core_97,,Deng_2023_TTSNorm,96,F2+F4,local-slice,position-scale,affine,II,L3,2.1,2026-11-30
+94,core_97,,Das_2023_TiDE,107,F2,global-instance,position-scale,affine,I,--,2.1,2026-11-30
+95,core_97,,Sakoe_1978_DTW,18,F5 (out-of-family),n/a (out-of-family),alignment (out-of-family),n/a (out-of-family),-,--,2.1,2026-11-30
+96,core_97,,Keogh_2005_DTWIndexing,19,F5 (out-of-family),n/a (out-of-family),alignment (out-of-family),n/a (out-of-family),-,--,2.1,2026-11-30
+97,core_97,,Salvador_2007_AccurateDTW,20,F5 (out-of-family),n/a (out-of-family),alignment (out-of-family),n/a (out-of-family),-,--,2.1,2026-11-30
+98,chinese_extension_25,01,ZHEXT01Zhou2025,9,F2,global-instance,position-scale,affine,III,L2,2.1-ext-final,2026-12-02
+99,chinese_extension_25,02,ZHEXT02Geng2026,10,F2,global-instance,position-scale,affine,III,L2,2.1-ext-final,2026-12-02
+100,chinese_extension_25,03,ZHEXT03Li2025,84,F2,global-instance,position-scale,affine,III,L2,2.1-ext-final,2026-12-02
+101,chinese_extension_25,07,ZHEXT07Feng2025,28,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+102,chinese_extension_25,08,ZHEXT08Liu2025,83,F2,global-instance,position-scale,affine,II,L2,2.1-ext-final,2026-12-02
+103,chinese_extension_25,11,ZHEXT11Chen2024,11,F2,global-instance,position-scale,affine,II,L2,2.1-ext-final,2026-12-02
+104,chinese_extension_25,17,ZHEXT17Zhen2022,29,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+105,chinese_extension_25,18,ZHEXT18Wang2022,30,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+106,chinese_extension_25,19,ZHEXT19Wu2022,59,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+107,chinese_extension_25,22,ZHEXT22Zhang2022,42,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+108,chinese_extension_25,25,ZHEXT25Wang2022,32,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+109,chinese_extension_25,28,ZHEXT28Xu2020,63,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+110,chinese_extension_25,29,ZHEXT29Wang2021,34,F1,component-level,trend-seasonal,component-recombination,III,L1,2.1-ext-final,2026-12-02
+111,chinese_extension_25,30,ZHEXT30Zhao2020,35,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+112,chinese_extension_25,31,ZHEXT31Wang2019,36,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+113,chinese_extension_25,32,ZHEXT32Zhang2019,37,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+114,chinese_extension_25,34,ZHEXT34Cao2018,38,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+115,chinese_extension_25,36,ZHEXT36Xu2018,43,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+116,chinese_extension_25,37,ZHEXT37Wang2018,39,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+117,chinese_extension_25,38,ZHEXT38Kang2018,62,F2,global-instance,trend-seasonal,state-recursion,I,L1,2.1-ext-final,2026-12-02
+118,chinese_extension_25,41,ZHEXT41Zhang2017,60,F1,component-level,trend-seasonal,component-recombination,III,L1,2.1-ext-final,2026-12-02
+119,chinese_extension_25,42,ZHEXT42Wang2016,61,F1,component-level,trend-seasonal,component-recombination,III,L1,2.1-ext-final,2026-12-02
+120,chinese_extension_25,46,ZHEXT46Li2015,31,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+121,chinese_extension_25,48,ZHEXT48Su2016,44,F1,component-level,trend-seasonal,component-recombination,III,L1,2.1-ext-final,2026-12-02
+122,chinese_extension_25,50,ZHEXT50Zhang2015,33,F1,component-level,trend-seasonal,component-recombination,III,L2,2.1-ext-final,2026-12-02
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5

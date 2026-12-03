@@ -53,4 +53,8 @@ All required fields clear the 0.6 threshold. The perfect replay value must be re
 
 ## Release conclusion
 
+<<<<<<< HEAD
 The v2 record is mechanically consistent with the revised manual. Public release should state that independent human inter-coder kappa is still pending. A future release must freeze a genuinely independent second-coder file before making an inter-coder reliability claim.
+=======
+The v2 record is mechanically consistent with the revised manual. Public release should state that independent human inter-coder kappa is still pending. A future release must freeze a genuinely independent second-coder file before making an inter-coder reliability claim.
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿location,old_value,new_value,authority,note
 Abstract: 72 / 23 / 3,72 / 23 / 3,72 / 23 / 3,corpus_audit/frozen_assignment_v2.csv,Verified unchanged against the v2 role census.
 body.tex §1.4 contribution 3: L1/L2/L3/L4,11 / 4 / 10 / 7,11 / 4 / 10 / 7,corpus_audit/frozen_assignment_v2.csv,Verified unchanged against the v2 layer census.
@@ -20,3 +21,27 @@ body.tex §7.3: historical crosswalk status,32 rows queued for row-level adjudic
 Supplementary Table A1: [38] Sulaiman_2022_ResidentialEMD Family,F3,F1,corpus_audit/frozen_assignment_v2.csv,External EMD preprocessing; implementation-locus rule.
 Supplementary Table A1: [50] Li_2023_HeatLoadMEMD Family,F3,F1,corpus_audit/frozen_assignment_v2.csv,External MEMD preprocessing; implementation-locus rule.
 Supplementary Table A1: [34] Ali_2019_ICEEMDANWave Axis 2,spectral-phase,trend-seasonal,corpus_audit/frozen_assignment_v2.csv,No explicit phase-bearing spectral object; explicit-spectral-content rule.
+=======
+﻿location,old_value,new_value,authority,note
+Abstract: 72 / 23 / 3,72 / 23 / 3,72 / 23 / 3,corpus_audit/frozen_assignment_v2.csv,Verified unchanged against the v2 role census.
+body.tex §1.4 contribution 3: L1/L2/L3/L4,11 / 4 / 10 / 7,11 / 4 / 10 / 7,corpus_audit/frozen_assignment_v2.csv,Verified unchanged against the v2 layer census.
+body.tex §2.1: 74 / 24,74 / 24,74 / 24,corpus_audit/frozen_assignment_v2.csv,Verified unchanged; 74 coordinate-bearing entries and 24 non-coordinate entries.
+body.tex §2.1: 20 / 3 / 1,20 / 3 / 1,20 / 3 / 1,corpus_audit/frozen_assignment_v2.csv,Verified unchanged; evidence / out-of-family / dual-role n/a markers.
+body.tex §2.1: dual=2,2,2,corpus_audit/frozen_assignment_v2.csv,Verified unchanged; F2+F4 dual-role count.
+body.tex Table 2: F1,22,24,corpus_audit/frozen_assignment_v2.csv,Recounted from family_v2; [38] and [50] move F3 -> F1.
+body.tex Table 2: F3,25,23,corpus_audit/frozen_assignment_v2.csv,Recounted from family_v2; [38] and [50] move F3 -> F1.
+body.tex Table 2: Axis 2 trend-seasonal,43,44,corpus_audit/frozen_assignment_v2.csv,Recounted from axis2_v2; [34] moves spectral-phase -> trend-seasonal.
+body.tex Table 2: Axis 2 spectral-phase,8,7,corpus_audit/frozen_assignment_v2.csv,Recounted from axis2_v2; [34] moves spectral-phase -> trend-seasonal.
+body.tex §2.4 / Table 1: layer marker --,66,66,corpus_audit/frozen_assignment_v2.csv,Verified unchanged against the v2 layer census.
+body.tex §4.4: F3 row denominator,25,23,corpus_audit/frozen_assignment_v2.csv,Recounted from the v2 F3 census.
+body.tex §4.4: preceding-group count,eleven,ten,corpus_audit/frozen_assignment_v2.csv,Recounted from the v2 F3 row split.
+body.tex §4.4: remaining-group count,fourteen,thirteen,corpus_audit/frozen_assignment_v2.csv,Recounted from the v2 F3 row split.
+body.tex §4.4: shared-coordinate count,Thirteen,Twelve,corpus_audit/frozen_assignment_v2.csv,Recounted from the v2 F3 row split.
+body.tex §4.4: total in remaining group,All fourteen,All thirteen,corpus_audit/frozen_assignment_v2.csv,Recounted from the v2 F3 row split.
+body.tex §2.4: crosswalk disposition,queued for row-level adjudication,All 32 adjudicated,corpus_audit/adjudication_table.csv,Replaced pending wording with the completed adjudication state.
+body.tex §2.4: boundary sentence,Four boundary cases,Six boundary cases,corpus_audit/coding_adjudication_targets.csv,Expanded to the six closed boundary cases and their v2 conclusions.
+body.tex §7.3: historical crosswalk status,32 rows queued for row-level adjudication,32 conflicts adjudicated; 25 aliases normalized; seven Layer cells retained,corpus_audit/adjudication_table.csv,Rewritten to the completed v2 status.
+Supplementary Table A1: [38] Sulaiman_2022_ResidentialEMD Family,F3,F1,corpus_audit/frozen_assignment_v2.csv,External EMD preprocessing; implementation-locus rule.
+Supplementary Table A1: [50] Li_2023_HeatLoadMEMD Family,F3,F1,corpus_audit/frozen_assignment_v2.csv,External MEMD preprocessing; implementation-locus rule.
+Supplementary Table A1: [34] Ali_2019_ICEEMDANWave Axis 2,spectral-phase,trend-seasonal,corpus_audit/frozen_assignment_v2.csv,No explicit phase-bearing spectral object; explicit-spectral-content rule.
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5

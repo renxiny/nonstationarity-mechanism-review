@@ -108,4 +108,8 @@ README.write_text(
     "`v2_1_counts.json` records source/output SHA-256 values and all derived counts.\n",
     encoding="utf-8",
 )
+<<<<<<< HEAD
 print(json.dumps(counts, ensure_ascii=False, indent=2))
+=======
+print(json.dumps(counts, ensure_ascii=False, indent=2))
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5

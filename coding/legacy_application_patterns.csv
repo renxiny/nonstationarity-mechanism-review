@@ -23,4 +23,8 @@ scripts/s4_ch03c.mjs,27,Ali_2020_CEEMDANRain,P1--P5,Script text carries the cons
 draft/ch03_decomposition.md,33,Li_2023_ParkingICEEMDAN,P1,Pattern P1 table,conflict_with_consolidated_row,pending_member_level_reconstruction
 draft/ch03_decomposition.md,56,Li_2023_ParkingICEEMDAN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
 scripts/s4_ch03c.mjs,27,Li_2023_ParkingICEEMDAN,P1--P5,Script text carries the consolidated row,not_member_level_resolved,pending_member_level_reconstruction
+<<<<<<< HEAD
 data/r21fix8_pre/manuscript_body.tex,270,Li_2023_ParkingICEEMDAN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+=======
+data/r21fix8_pre/manuscript_body.tex,270,Li_2023_ParkingICEEMDAN,P1--P5,Consolidated row gives no member-level assignment,not_member_level_resolved,pending_member_level_reconstruction
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5

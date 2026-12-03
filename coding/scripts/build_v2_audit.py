@@ -36,7 +36,11 @@ def parse_a1():
 def write_csv(path, fieldnames, rows):
     with path.open('w',encoding='utf-8',newline='') as f:
         w=csv.DictWriter(f,fieldnames=fieldnames,lineterminator='\n')
+<<<<<<< HEAD
         w.writeheader(); w.writerows(rows)
+=======
+        w.writeheader(); w.writerows(rows)
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5
 
 def change_row(r):
     v2=dict(r)
@@ -136,7 +140,11 @@ def rationale(ref, field, value):
           'L4':'The source contributes evaluation, leakage, benchmark, reproducibility or drift methodology.',
           '--':'The source contributes only a mechanism, algorithm or application example and satisfies none of L1-L4.'
         }[value]
+<<<<<<< HEAD
     raise ValueError((field,value))
+=======
+    raise ValueError((field,value))
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5
 
 def main():
     v1=parse_a1()
@@ -208,5 +216,10 @@ def main():
     print(json.dumps(counts,indent=2,ensure_ascii=False))
 
 if __name__=='__main__':
+<<<<<<< HEAD
     main()
 
+=======
+    main()
+
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5

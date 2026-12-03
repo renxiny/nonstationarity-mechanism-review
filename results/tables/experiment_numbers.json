@@ -2053,12 +2053,13 @@
       "definition": "missing checksum targets"
     },
     "elapsed_s": {
-      "value": 930.8,
+      "value": 48330.8,
       "source_files": [
-        "D:\\xuexi\\_fuxian_tmp\\deep\\output\\main_deep_v1_r30\\progress.log"
+        "D:\\xuexi\\_fuxian_tmp\\deep\\output\\main_deep_v1_r30\\progress.log",
+        "D:\\xuexi\\_fuxian_tmp\\deep\\output\\main_deep_v1_r30\\meta.json"
       ],
-      "filter": "final parallel run summary",
-      "definition": "wall-clock seconds"
+      "filter": "complete run; meta.json stores the user-confirmed total",
+      "definition": "total wall-clock seconds including interruption and resumed training"
     },
     "n_negative_units": {
       "value": 3,
@@ -2503,6 +2504,14 @@
       ],
       "filter": "DGP has a negative DGP-horizon effect for both models",
       "definition": "count of common negative DGPs"
+    },
+    "last_resume_elapsed_s": {
+      "value": 930.8,
+      "source_files": [
+        "D:\\xuexi\\_fuxian_tmp\\deep\\output\\main_deep_v1_r30\\progress.log"
+      ],
+      "filter": "final resumed segment",
+      "definition": "wall-clock seconds for the final resumed segment only"
     }
   },
   "deep_primary": {

@@ -36,4 +36,8 @@ for rnd,a,b,note in notes:
 out=ROOT/'corpus_audit/kappa_report.csv'
 with open(out,'w',encoding='utf-8',newline='') as fh:
     w=csv.DictWriter(fh,fieldnames=['round','field','n','po','pe','cohen_kappa','passes_0_6','comparison'],lineterminator='\n'); w.writeheader(); w.writerows(rows)
+<<<<<<< HEAD
 for r in rows: print(r)
+=======
+for r in rows: print(r)
+>>>>>>> 35388daf15c8950e80411e5022694b9cb81dcdc5
